@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Green Portal</string>
+    <string name="back">Πίσω</string>
+    <string name="coming_soon">Έρχεται σύντομα</string>
+
+    <string name="section_home">Αρχική</string>
+    <string name="section_news">Νέα</string>
+    <string name="section_roster">Ρόστερ</string>
+    <string name="section_standings">Βαθμολογία</string>
+    <string name="section_calendar">Πρόγραμμα</string>
+    <string name="section_about">Σχετικά</string>
+
+    <string name="error_loading">Δεν ήταν δυνατή η φόρτωση</string>
+    <string name="retry">Δοκιμάστε ξανά</string>
+    <string name="refresh">Ανανέωση</string>
+    <string name="offline_since">Χωρίς σύνδεση · Τελευταία ενημέρωση %1$s</string>
+    <string name="more_options">Περισσότερα</string>
+    <string name="share">Κοινοποίηση</string>
+    <string name="link_copied">Ο σύνδεσμος αντιγράφηκε</string>
+
+    <string name="news_all_sources">Όλα</string>
+    <string name="news_empty">Δεν υπάρχουν άρθρα</string>
+    <string name="just_now">μόλις τώρα</string>
+    <plurals name="minutes_ago">
+        <item quantity="one">πριν από %1$d λεπτό</item>
+        <item quantity="other">πριν από %1$d λεπτά</item>
+    </plurals>
+    <plurals name="hours_ago">
+        <item quantity="one">πριν από %1$d ώρα</item>
+        <item quantity="other">πριν από %1$d ώρες</item>
+    </plurals>
+    <plurals name="days_ago">
+        <item quantity="one">πριν από %1$d ημέρα</item>
+        <item quantity="other">πριν από %1$d ημέρες</item>
+    </plurals>
+
+    <string name="sport_football">Ποδόσφαιρο</string>
+    <string name="sport_basketball">Μπάσκετ</string>
+    <string name="roster_search">Όνομα ή αριθμός</string>
+    <string name="roster_search_clear">Καθαρισμός αναζήτησης</string>
+    <string name="roster_no_match">Δεν βρέθηκαν παίκτες</string>
+    <string name="roster_count">Παίκτες</string>
+    <string name="roster_greek_share">Έλληνες</string>
+    <string name="roster_median_age">Διάμεση ηλικία</string>
+    <string name="group_goalkeepers">Τερματοφύλακες</string>
+    <string name="group_defenders">Αμυντικοί</string>
+    <string name="group_midfielders">Μέσοι</string>
+    <string name="group_attackers">Επιθετικοί</string>
+    <string name="group_guards">Γκαρντ</string>
+    <string name="group_forwards">Φόργουορντ</string>
+    <string name="group_centers">Σέντερ</string>
+    <string name="group_other">Άλλοι</string>
+    <string name="player_number">Αριθμός</string>
+    <string name="player_position">Θέση</string>
+    <string name="player_nationality">Εθνικότητα</string>
+    <string name="player_age">Ηλικία</string>
+    <string name="player_height">Ύψος</string>
+    <string name="player_height_cm">%1$d εκ.</string>
+    <string name="player_foot">Πόδι</string>
+    <string name="player_value">Αξία</string>
+    <string name="player_contract">Λήξη συμβολαίου</string>
+    <string name="foot_right">Δεξί</string>
+    <string name="foot_left">Αριστερό</string>
+    <string name="foot_both">Και τα δύο</string>
+    <string name="position_goalkeeper">Τερματοφύλακας</string>
+    <string name="position_centre_back">Κεντρικός αμυντικός</string>
+    <string name="position_left_back">Αριστερός μπακ</string>
+    <string name="position_right_back">Δεξιός μπακ</string>
+    <string name="position_defensive_midfield">Αμυντικός μέσος</string>
+    <string name="position_central_midfield">Κεντρικός μέσος</string>
+    <string name="position_left_midfield">Αριστερός μέσος</string>
+    <string name="position_right_midfield">Δεξιός μέσος</string>
+    <string name="position_attacking_midfield">Επιθετικός μέσος</string>
+    <string name="position_left_winger">Αριστερός εξτρέμ</string>
+    <string name="position_right_winger">Δεξιός εξτρέμ</string>
+    <string name="position_centre_forward">Σέντερ φορ</string>
+    <string name="position_guard">Γκαρντ</string>
+    <string name="position_forward">Φόργουορντ</string>
+    <string name="position_power_forward">Πάουερ φόργουορντ</string>
+    <string name="position_center">Σέντερ</string>
+    <string name="position_forward_center">Φόργουορντ / Σέντερ</string>
+    <string name="country_argentina">Αργεντινή</string>
+    <string name="country_croatia">Κροατία</string>
+    <string name="country_denmark">Δανία</string>
+    <string name="country_france">Γαλλία</string>
+    <string name="country_germany">Γερμανία</string>
+    <string name="country_greece">Ελλάδα</string>
+    <string name="country_iceland">Ισλανδία</string>
+    <string name="country_italy">Ιταλία</string>
+    <string name="country_morocco">Μαρόκο</string>
+    <string name="country_netherlands">Ολλανδία</string>
+    <string name="country_nigeria">Νιγηρία</string>
+    <string name="country_north_macedonia">Βόρεια Μακεδονία</string>
+    <string name="country_spain">Ισπανία</string>
+    <string name="country_trinidad_and_tobago">Τρινιντάντ και Τομπάγκο</string>
+    <string name="country_united_states">ΗΠΑ</string>
+    <string name="country_uruguay">Ουρουγουάη</string>
+    <string name="country_zambia">Ζάμπια</string>
+
+    <string name="team_name">Παναθηναϊκός</string>
+    <string name="fixtures_upcoming">Επερχόμενοι</string>
+    <string name="fixtures_all">Όλοι</string>
+    <string name="fixtures_month">Μήνας</string>
+    <string name="fixtures_all_departments">Όλα</string>
+    <string name="fixtures_empty">Δεν υπάρχουν αγώνες</string>
+    <string name="fixtures_day_empty">Δεν υπάρχει αγώνας αυτή την ημέρα</string>
+    <string name="fixtures_next_game">Επόμενος αγώνας</string>
+    <string name="fixtures_updated">Τελευταία ενημέρωση %1$s</string>
+    <plurals name="fixtures_count">
+        <item quantity="one">%1$d αγώνας</item>
+        <item quantity="other">%1$d αγώνες</item>
+    </plurals>
+    <string name="fixtures_season">Σεζόν %1$s</string>
+    <string name="fixtures_tba">TBA</string>
+    <string name="fixtures_time_tba">Θα ανακοινωθεί</string>
+    <string name="fixtures_provisional">Προσωρινή ημερομηνία</string>
+    <string name="fixtures_today">Σήμερα</string>
+    <string name="fixtures_previous_month">Προηγούμενος μήνας</string>
+    <string name="fixtures_next_month">Επόμενος μήνας</string>
+    <string name="fixtures_home">Εντός έδρας</string>
+    <string name="fixtures_away">Εκτός έδρας</string>
+    <string name="game_date">Ημερομηνία</string>
+    <string name="game_time">Ώρα</string>
+    <string name="game_competition">Διοργάνωση</string>
+    <string name="game_round">Φάση</string>
+    <string name="game_team">Τμήμα</string>
+    <string name="game_ground">Έδρα</string>
+    <string name="game_venue">Γήπεδο</string>
+    <string name="add_to_calendar">Προσθήκη στο ημερολόγιο</string>
+    <string name="no_calendar_app">Δεν βρέθηκε εφαρμογή ημερολογίου</string>
+    <string name="open_map">Χάρτης</string>
+    <string name="open_match_page">Σελίδα αγώνα</string>
+    <string name="club_pae">ΠΑΕ</string>
+    <string name="club_kae">ΚΑΕ</string>
+    <string name="club_ao">Α.Ο.</string>
+    <string name="squad_men">Ανδρών</string>
+    <string name="squad_women">Γυναικών</string>
+    <string name="sport_amateur">Ερασιτέχνης</string>
+    <string name="competition_greek_cup">Κύπελλο Ελλάδας</string>
+    <string name="round_regular_season">Κανονική σεζόν</string>
+    <string name="round_qualifying">%1$sος προκριματικός γύρος (%2$sος αγώνας)</string>
+    <string name="round_playoffs">Play-Offs (%1$sος αγώνας)</string>
+    <string-array name="weekdays_short">
+        <item>Δευ</item>
+        <item>Τρί</item>
+        <item>Τετ</item>
+        <item>Πέμ</item>
+        <item>Παρ</item>
+        <item>Σάβ</item>
+        <item>Κυρ</item>
+    </string-array>
+    <string-array name="months">
+        <item>Ιανουάριος</item>
+        <item>Φεβρουάριος</item>
+        <item>Μάρτιος</item>
+        <item>Απρίλιος</item>
+        <item>Μάιος</item>
+        <item>Ιούνιος</item>
+        <item>Ιούλιος</item>
+        <item>Αύγουστος</item>
+        <item>Σεπτέμβριος</item>
+        <item>Οκτώβριος</item>
+        <item>Νοέμβριος</item>
+        <item>Δεκέμβριος</item>
+    </string-array>
+
+    <string name="about_description">Νέα, ρόστερ, βαθμολογίες και πρόγραμμα αγώνων του Παναθηναϊκού.</string>
+    <!-- Which of the two translations is on screen. -->
+    <string name="language_tag" translatable="false">el</string>
+    <string name="language">Γλώσσα</string>
+    <string name="language_automatic">Αυτόματα (γλώσσα συσκευής)</string>
+    <string name="theme">Θέμα</string>
+    <string name="theme_light">Φωτεινό</string>
+    <string name="theme_dark">Σκούρο</string>
+    <string name="theme_amoled">AMOLED (μαύρο)</string>
+    <string name="theme_dynamic">Δυναμικό (χρώματα συσκευής)</string>
+</resources>

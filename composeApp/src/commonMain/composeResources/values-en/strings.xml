@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Green Portal</string>
+    <string name="back">Back</string>
+    <string name="coming_soon">Coming soon</string>
+
+    <string name="section_home">Home</string>
+    <string name="section_news">News</string>
+    <string name="section_roster">Roster</string>
+    <string name="section_standings">Standings</string>
+    <string name="section_calendar">Fixtures</string>
+    <string name="section_about">About</string>
+
+    <string name="error_loading">Could not load</string>
+    <string name="retry">Try again</string>
+    <string name="refresh">Refresh</string>
+    <string name="offline_since">Offline · Last updated %1$s</string>
+    <string name="more_options">More options</string>
+    <string name="share">Share</string>
+    <string name="link_copied">Link copied</string>
+
+    <string name="news_all_sources">All</string>
+    <string name="news_empty">No articles</string>
+    <string name="just_now">just now</string>
+    <plurals name="minutes_ago">
+        <item quantity="one">%1$d minute ago</item>
+        <item quantity="other">%1$d minutes ago</item>
+    </plurals>
+    <plurals name="hours_ago">
+        <item quantity="one">%1$d hour ago</item>
+        <item quantity="other">%1$d hours ago</item>
+    </plurals>
+    <plurals name="days_ago">
+        <item quantity="one">%1$d day ago</item>
+        <item quantity="other">%1$d days ago</item>
+    </plurals>
+
+    <string name="sport_football">Football</string>
+    <string name="sport_basketball">Basketball</string>
+    <string name="roster_search">Name or number</string>
+    <string name="roster_search_clear">Clear search</string>
+    <string name="roster_no_match">No players found</string>
+    <string name="roster_count">Players</string>
+    <string name="roster_greek_share">Greek</string>
+    <string name="roster_median_age">Median age</string>
+    <string name="group_goalkeepers">Goalkeepers</string>
+    <string name="group_defenders">Defenders</string>
+    <string name="group_midfielders">Midfielders</string>
+    <string name="group_attackers">Attackers</string>
+    <string name="group_guards">Guards</string>
+    <string name="group_forwards">Forwards</string>
+    <string name="group_centers">Centers</string>
+    <string name="group_other">Others</string>
+    <string name="player_number">Number</string>
+    <string name="player_position">Position</string>
+    <string name="player_nationality">Nationality</string>
+    <string name="player_age">Age</string>
+    <string name="player_height">Height</string>
+    <string name="player_height_cm">%1$d cm</string>
+    <string name="player_foot">Foot</string>
+    <string name="player_value">Market value</string>
+    <string name="player_contract">Contract ends</string>
+    <string name="foot_right">Right</string>
+    <string name="foot_left">Left</string>
+    <string name="foot_both">Both</string>
+    <string name="position_goalkeeper">Goalkeeper</string>
+    <string name="position_centre_back">Centre-back</string>
+    <string name="position_left_back">Left-back</string>
+    <string name="position_right_back">Right-back</string>
+    <string name="position_defensive_midfield">Defensive midfielder</string>
+    <string name="position_central_midfield">Central midfielder</string>
+    <string name="position_left_midfield">Left midfielder</string>
+    <string name="position_right_midfield">Right midfielder</string>
+    <string name="position_attacking_midfield">Attacking midfielder</string>
+    <string name="position_left_winger">Left winger</string>
+    <string name="position_right_winger">Right winger</string>
+    <string name="position_centre_forward">Centre-forward</string>
+    <string name="position_guard">Guard</string>
+    <string name="position_forward">Forward</string>
+    <string name="position_power_forward">Power forward</string>
+    <string name="position_center">Center</string>
+    <string name="position_forward_center">Forward / Center</string>
+    <string name="country_argentina">Argentina</string>
+    <string name="country_croatia">Croatia</string>
+    <string name="country_denmark">Denmark</string>
+    <string name="country_france">France</string>
+    <string name="country_germany">Germany</string>
+    <string name="country_greece">Greece</string>
+    <string name="country_iceland">Iceland</string>
+    <string name="country_italy">Italy</string>
+    <string name="country_morocco">Morocco</string>
+    <string name="country_netherlands">Netherlands</string>
+    <string name="country_nigeria">Nigeria</string>
+    <string name="country_north_macedonia">North Macedonia</string>
+    <string name="country_spain">Spain</string>
+    <string name="country_trinidad_and_tobago">Trinidad and Tobago</string>
+    <string name="country_united_states">United States</string>
+    <string name="country_uruguay">Uruguay</string>
+    <string name="country_zambia">Zambia</string>
+
+    <string name="team_name">Panathinaikos</string>
+    <string name="fixtures_upcoming">Upcoming</string>
+    <string name="fixtures_all">All</string>
+    <string name="fixtures_month">Month</string>
+    <string name="fixtures_all_departments">All</string>
+    <string name="fixtures_empty">No games</string>
+    <string name="fixtures_day_empty">No game on this day</string>
+    <string name="fixtures_next_game">Next game</string>
+    <string name="fixtures_updated">Last updated %1$s</string>
+    <plurals name="fixtures_count">
+        <item quantity="one">%1$d game</item>
+        <item quantity="other">%1$d games</item>
+    </plurals>
+    <string name="fixtures_season">Season %1$s</string>
+    <string name="fixtures_tba">TBA</string>
+    <string name="fixtures_time_tba">To be announced</string>
+    <string name="fixtures_provisional">Provisional date</string>
+    <string name="fixtures_today">Today</string>
+    <string name="fixtures_previous_month">Previous month</string>
+    <string name="fixtures_next_month">Next month</string>
+    <string name="fixtures_home">Home</string>
+    <string name="fixtures_away">Away</string>
+    <string name="game_date">Date</string>
+    <string name="game_time">Time</string>
+    <string name="game_competition">Competition</string>
+    <string name="game_round">Stage</string>
+    <string name="game_team">Team</string>
+    <string name="game_ground">Ground</string>
+    <string name="game_venue">Venue</string>
+    <string name="add_to_calendar">Add to calendar</string>
+    <string name="no_calendar_app">No calendar app found</string>
+    <string name="open_map">Map</string>
+    <string name="open_match_page">Match page</string>
+    <string name="club_pae">Football club (PAE)</string>
+    <string name="club_kae">Basketball club (KAE)</string>
+    <string name="club_ao">Amateur club (AO)</string>
+    <string name="squad_men">Men</string>
+    <string name="squad_women">Women</string>
+    <string name="sport_amateur">Amateur</string>
+    <string name="competition_greek_cup">Greek Cup</string>
+    <string name="round_regular_season">Regular season</string>
+    <string name="round_qualifying">Qualifying round %1$s, leg %2$s</string>
+    <string name="round_playoffs">Play-offs, leg %1$s</string>
+    <string-array name="weekdays_short">
+        <item>Mon</item>
+        <item>Tue</item>
+        <item>Wed</item>
+        <item>Thu</item>
+        <item>Fri</item>
+        <item>Sat</item>
+        <item>Sun</item>
+    </string-array>
+    <string-array name="months">
+        <item>January</item>
+        <item>February</item>
+        <item>March</item>
+        <item>April</item>
+        <item>May</item>
+        <item>June</item>
+        <item>July</item>
+        <item>August</item>
+        <item>September</item>
+        <item>October</item>
+        <item>November</item>
+        <item>December</item>
+    </string-array>
+
+    <string name="about_description">Panathinaikos news, rosters, standings and fixtures.</string>
+    <!-- Which of the two translations is on screen. -->
+    <string name="language_tag" translatable="false">en</string>
+    <string name="language">Language</string>
+    <string name="language_automatic">Automatic (device language)</string>
+    <string name="theme">Theme</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_amoled">AMOLED (black)</string>
+    <string name="theme_dynamic">Dynamic (device colors)</string>
+</resources>

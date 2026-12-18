@@ -13,7 +13,7 @@ import {
   byStartAsc,
 } from './lib/time.mjs';
 import { toZonedParts } from './lib/format.mjs';
-import { buildMonthGrid, daysInMonth, firstWeekdayMondayFirst, parseStart } from '../utils/dates.js';
+import { carryOverPast } from './lib/merge.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -119,61 +119,33 @@ check('last season is dropped', !inCurrentSeason('2025-10-02T21:15', new Date('2
 check('next season is kept', inCurrentSeason('2027-04-15T21:15', new Date('2026-10-05')));
 
 
+section('Keeping past games across refreshes');
+
+{
+  const now = new Date('2026-12-17T12:00:00Z');
+  const game = (start, extra = {}) => ({
+    start, home: true, opponent: 'Άρης', competition: 'Super League',
+    source: { id: 'gazzetta-gr', url: 'u' }, conflict: false, ...extra,
+  });
+  const starts = (prev, fresh) => carryOverPast(prev, fresh, now).map((g) => g.start).join();
+
+  eq('a played game missing upstream is kept', starts([game('2026-12-06T17:30')], []), '2026-12-06T17:30');
+  eq('its source survives', carryOverPast([game('2026-12-06T17:30')], [], now)[0].sourceId, 'gazzetta-gr');
+  eq('a game dropped before it was played is not kept', starts([game('2026-12-20T17:30')], []), '');
+  eq('fresh data wins over the old copy', starts([game('2026-12-06T17:30')], [game('2026-12-06T18:00')]), '');
+  eq('a postponed game is not listed twice', starts([game('2026-12-16T17:30')], [game('2026-12-23T17:30')]), '');
+  eq('a later play-off repeat keeps the earlier game',
+    starts([game('2026-12-06T17:30')], [game('2027-04-10T17:30')]), '2026-12-06T17:30');
+  eq('last season is not kept', starts([game('2026-05-06T17:30')], []), '');
+}
+
+
 section('Naive-time invariants');
 
 check('isNaive accepts the shape we emit', isNaive('2026-10-02T21:15'));
 check('isNaive rejects a Z suffix', !isNaive('2026-10-02T21:15Z'));
 check('isNaive rejects a numeric offset', !isNaive('2026-10-02T21:15+02:00'));
 check('isNaive rejects seconds', !isNaive('2026-10-02T21:15:00'));
-
-const sample = parseStart('2026-10-02T21:15');
-eq('parseStart keeps the wall-clock hour', sample.hours, 21);
-eq('parseStart keeps the minutes', sample.minutes, 15);
-eq('parseStart produces a sortable day key', sample.key, 20261002);
-check('parseStart returns no Date object', !(sample instanceof Date));
-
-eq(
-  'rendering is independent of device offset',
-  '2026-10-02T21:15',
-  (() => {
-    const p = parseStart('2026-10-02T21:15');
-    return `${p.year}-${String(p.month).padStart(2, '0')}-${String(p.day).padStart(2, '0')}T${String(p.hours).padStart(2, '0')}:${String(p.minutes).padStart(2, '0')}`;
-  })()
-);
-
-
-section('Calendar grid');
-
-for (const [y, m, want, label] of [
-  [2026, 10, 31, 'Oct 2026'],
-  [2026, 2, 28, 'Feb 2026'],
-  [2028, 2, 29, 'Feb 2028 (leap)'],
-  [2027, 2, 28, 'Feb 2027'],
-  [2026, 12, 31, 'Dec 2026'],
-]) {
-  eq(`${label} has ${want} days`, daysInMonth(y, m), want);
-}
-
-check(
-  'week starts Monday',
-  firstWeekdayMondayFirst(2026, 10) === (new Date(2026, 9, 1).getDay() + 6) % 7
-);
-
-for (const [y, m] of [[2026, 10], [2027, 2], [2026, 12], [2027, 1]]) {
-  const weeks = buildMonthGrid(y, m);
-  check(
-    `${y}-${String(m).padStart(2, '0')} renders as full weeks of 7`,
-    weeks.every((r) => r.length === 7)
-  );
-  check(
-    `${y}-${String(m).padStart(2, '0')} contains exactly its own days`,
-    weeks.flat().filter((c) => !c.outside).length === daysInMonth(y, m)
-  );
-}
-
-eq('cursor steps forward across a year end', JSON.stringify(
-  (() => { const t = new Date(2026, 11, 1); return { y: t.getFullYear(), m: t.getMonth() + 1 }; })()
-), JSON.stringify({ y: 2026, m: 12 }));
 
 check('sorting by naive start is chronological', (() => {
   const rows = [{ start: '2026-07-30T21:30' }, { start: '2026-10-02T21:15' }, { start: '2026-07-23T21:00' }];
@@ -295,23 +267,12 @@ if (wantAsset && existsSync(assetPath)) {
       .every((g) => g.conflict === true)
   );
 
-  const orphans = games
-    .map((g) => ({ ...g, ...parseStart(g.start) }))
-    .filter((g) => {
-      const total = daysInMonth(g.year, g.month);
-      const cell = buildMonthGrid(g.year, g.month)
-        .flat()
-        .find((c) => !c.outside && c.day === Math.min(g.day, total));
-      return !cell;
-    });
-  check('every fixture is reachable from the calendar grid', orphans.length === 0, `${orphans.length} orphans`);
-
   console.log(`\n  ${games.length} games, season ${data.season}, generated ${data.generatedAt.slice(0, 10)}`);
   for (const s of data.sources || []) {
     console.log(`    ${s.ok ? 'ok  ' : 'FAIL'} ${s.id}: ${s.games}${s.error ? ` (${s.error})` : ''}`);
   }
 } else if (wantAsset) {
-  console.log('\n(assets/games.json not present — run `npm run build:games`)');
+  console.log('\n(assets/games.json not present — run `node scripts/build-games.mjs`)');
 }
 
 

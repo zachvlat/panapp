@@ -1,0 +1,19 @@
+{
+  "name": "green-portal-proxy",
+  "private": true,
+  "type": "module",
+  "engines": { "node": "24.x" },
+  "scripts": {
+    "compile": "tsc",
+    "test": "tsc && node --test \".out/test/*.test.js\"",
+    "dev": "tsc && node .out/dev.js"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^5.12.1",
+    "html-entities": "^2.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  }
+}

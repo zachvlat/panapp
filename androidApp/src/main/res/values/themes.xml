@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.GreenPortal" parent="android:Theme.Material.NoActionBar" />
+
+    <style name="Theme.GreenPortal.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#0B6623</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/splash_crest</item>
+        <item name="postSplashScreenTheme">@style/Theme.GreenPortal</item>
+    </style>
+</resources>

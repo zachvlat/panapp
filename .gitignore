@@ -1,35 +1,23 @@
-# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+# Gradle and Kotlin
+.gradle/
+.kotlin/
+build/
+local.properties
 
-# dependencies
+# IDE
+.idea/
+*.iml
+
+# Proxy
 node_modules/
+.env*.local
 
-# Expo
-.expo/
-dist/
-web-build/
-
-# Native
-*.orig.*
+# Signing keys
 *.jks
-*.p8
+*.keystore
 *.p12
 *.key
-*.mobileprovision
-
-# Metro
-.metro-health-check*
-
-# debug
-npm-debug.*
-yarn-debug.*
-yarn-error.*
+*.pem
 
 # macOS
 .DS_Store
-*.pem
-
-# local env files
-.env*.local
-
-# typescript
-*.tsbuildinfo

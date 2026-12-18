@@ -1,8 +1,8 @@
 {
   "season": "2026-27",
-  "generatedAt": "2026-10-05T11:26:54.401Z",
+  "generatedAt": "2026-12-17T11:33:59.658Z",
   "generator": "scripts/build-games.mjs",
-  "notice": "Generated file — do not edit by hand. Run `npm run build:games` to refresh.",
+  "notice": "Generated file — do not edit by hand. Run `node scripts/build-games.mjs` to refresh.",
   "sources": [
     {
       "id": "euroleague-api",
@@ -13,7 +13,7 @@
     {
       "id": "gazzetta-gr",
       "name": "Gazzetta.gr (πρόγραμμα ΠΑΕ)",
-      "games": 29,
+      "games": 13,
       "ok": true
     },
     {
@@ -263,8 +263,11 @@
       "venue": "ΤΕLEKOM CENTER ΑΘΗΝΑ",
       "start": "2026-10-08T21:15",
       "timeConfirmed": true,
-      "status": "scheduled",
-      "score": null,
+      "status": "played",
+      "score": {
+        "home": 92,
+        "away": 74
+      },
       "conflict": false,
       "source": {
         "id": "euroleague-api",
@@ -307,8 +310,11 @@
       "venue": null,
       "start": "2026-10-13T20:30",
       "timeConfirmed": true,
-      "status": "scheduled",
-      "score": null,
+      "status": "played",
+      "score": {
+        "home": 55,
+        "away": 72
+      },
       "conflict": false,
       "source": {
         "id": "euroleague-api",
@@ -316,25 +322,28 @@
       }
     },
     {
-      "id": "football-2026-10-15-h-x",
+      "id": "football-2026-10-15-h-borac",
       "order": 12,
       "department": "football",
       "sport": "football",
       "squad": "men",
       "club": "PAE",
       "competition": "Conference League",
-      "round": null,
+      "round": "League Phase",
       "home": true,
-      "opponent": "Μπόρατς Μπάνια Λούκα",
+      "opponent": "Borac",
       "venue": "Ολυμπιακό Στάδιο Αθηνών «Σπύρος Λούης» (ΟΑΚΑ)",
       "start": "2026-10-15T19:45",
       "timeConfirmed": true,
-      "status": "scheduled",
-      "score": null,
+      "status": "played",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
       "conflict": false,
       "source": {
-        "id": "gazzetta-gr",
-        "url": "https://www.gazzetta.gr/football/conference-league/live-panathinaikos-mporats-mpania-loyka-15-10-2026"
+        "id": "uefa-v5",
+        "url": "https://match.uefa.com/v5/matches?matchId=2050313"
       }
     },
     {
@@ -351,8 +360,11 @@
       "venue": "ΤΕLEKOM CENTER ΑΘΗΝΑ",
       "start": "2026-10-16T21:15",
       "timeConfirmed": true,
-      "status": "scheduled",
-      "score": null,
+      "status": "played",
+      "score": {
+        "home": 81,
+        "away": 91
+      },
       "conflict": false,
       "source": {
         "id": "euroleague-api",
@@ -382,25 +394,28 @@
       }
     },
     {
-      "id": "football-2026-10-22-a-x",
+      "id": "football-2026-10-22-a-kairat-almaty",
       "order": 15,
       "department": "football",
       "sport": "football",
       "squad": "men",
       "club": "PAE",
       "competition": "Conference League",
-      "round": null,
+      "round": "League Phase",
       "home": false,
-      "opponent": "Καϊράτ Αλμάτι",
+      "opponent": "Kairat Almaty",
       "venue": null,
       "start": "2026-10-22T17:30",
       "timeConfirmed": true,
-      "status": "scheduled",
-      "score": null,
+      "status": "played",
+      "score": {
+        "home": 1,
+        "away": 5
+      },
       "conflict": true,
       "source": {
-        "id": "gazzetta-gr",
-        "url": "https://www.gazzetta.gr/football/conference-league/live-kairat-almati-panathinaikos-22-10-2026"
+        "id": "uefa-v5",
+        "url": "https://match.uefa.com/v5/matches?matchId=2050336"
       }
     },
     {
@@ -417,8 +432,11 @@
       "venue": "ΤΕLEKOM CENTER ΑΘΗΝΑ",
       "start": "2026-10-22T21:15",
       "timeConfirmed": true,
-      "status": "scheduled",
-      "score": null,
+      "status": "played",
+      "score": {
+        "home": 85,
+        "away": 79
+      },
       "conflict": true,
       "source": {
         "id": "euroleague-api",
@@ -461,8 +479,11 @@
       "venue": "ΤΕLEKOM CENTER ΑΘΗΝΑ",
       "start": "2026-10-27T21:15",
       "timeConfirmed": true,
-      "status": "scheduled",
-      "score": null,
+      "status": "played",
+      "score": {
+        "home": 80,
+        "away": 75
+      },
       "conflict": false,
       "source": {
         "id": "euroleague-api",
@@ -505,8 +526,11 @@
       "venue": null,
       "start": "2026-10-30T20:30",
       "timeConfirmed": true,
-      "status": "scheduled",
-      "score": null,
+      "status": "played",
+      "score": {
+        "home": 83,
+        "away": 68
+      },
       "conflict": false,
       "source": {
         "id": "euroleague-api",
@@ -549,8 +573,11 @@
       "venue": null,
       "start": "2026-11-04T20:45",
       "timeConfirmed": true,
-      "status": "scheduled",
-      "score": null,
+      "status": "played",
+      "score": {
+        "home": 112,
+        "away": 115
+      },
       "conflict": false,
       "source": {
         "id": "euroleague-api",
@@ -558,25 +585,28 @@
       }
     },
     {
-      "id": "football-2026-11-05-h-x",
+      "id": "football-2026-11-05-h-cska-sofia",
       "order": 23,
       "department": "football",
       "sport": "football",
       "squad": "men",
       "club": "PAE",
       "competition": "Conference League",
-      "round": null,
+      "round": "League Phase",
       "home": true,
-      "opponent": "ΤΣΣΚΑ Σόφιας",
+      "opponent": "CSKA Sofia",
       "venue": "Ολυμπιακό Στάδιο Αθηνών «Σπύρος Λούης» (ΟΑΚΑ)",
       "start": "2026-11-05T22:00",
       "timeConfirmed": true,
-      "status": "scheduled",
-      "score": null,
+      "status": "played",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
       "conflict": false,
       "source": {
-        "id": "gazzetta-gr",
-        "url": "https://www.gazzetta.gr/football/conference-league/live-panathinaikos-tsska-sofias-05-11-2026"
+        "id": "uefa-v5",
+        "url": "https://match.uefa.com/v5/matches?matchId=2050350"
       }
     },
     {
@@ -615,8 +645,11 @@
       "venue": "ΤΕLEKOM CENTER ΑΘΗΝΑ",
       "start": "2026-11-13T21:15",
       "timeConfirmed": true,
-      "status": "scheduled",
-      "score": null,
+      "status": "played",
+      "score": {
+        "home": 74,
+        "away": 76
+      },
       "conflict": false,
       "source": {
         "id": "euroleague-api",
@@ -637,8 +670,11 @@
       "venue": null,
       "start": "2026-11-17T21:00",
       "timeConfirmed": true,
-      "status": "scheduled",
-      "score": null,
+      "status": "played",
+      "score": {
+        "home": 84,
+        "away": 79
+      },
       "conflict": false,
       "source": {
         "id": "euroleague-api",
@@ -659,8 +695,11 @@
       "venue": null,
       "start": "2026-11-19T20:00",
       "timeConfirmed": true,
-      "status": "scheduled",
-      "score": null,
+      "status": "played",
+      "score": {
+        "home": 72,
+        "away": 87
+      },
       "conflict": false,
       "source": {
         "id": "euroleague-api",
@@ -703,8 +742,11 @@
       "venue": null,
       "start": "2026-11-24T20:30",
       "timeConfirmed": true,
-      "status": "scheduled",
-      "score": null,
+      "status": "played",
+      "score": {
+        "home": 83,
+        "away": 86
+      },
       "conflict": false,
       "source": {
         "id": "euroleague-api",
@@ -712,25 +754,28 @@
       }
     },
     {
-      "id": "football-2026-11-26-a-x",
+      "id": "football-2026-11-26-a-nordsj-lland",
       "order": 30,
       "department": "football",
       "sport": "football",
       "squad": "men",
       "club": "PAE",
       "competition": "Conference League",
-      "round": null,
+      "round": "League Phase",
       "home": false,
-      "opponent": "Νόρντζελαντ",
+      "opponent": "Nordsjælland",
       "venue": null,
       "start": "2026-11-26T22:00",
       "timeConfirmed": true,
-      "status": "scheduled",
-      "score": null,
+      "status": "played",
+      "score": {
+        "home": 3,
+        "away": 2
+      },
       "conflict": false,
       "source": {
-        "id": "gazzetta-gr",
-        "url": "https://www.gazzetta.gr/football/conference-league/live-norntzelant-panathinaikos-26-11-2026"
+        "id": "uefa-v5",
+        "url": "https://match.uefa.com/v5/matches?matchId=2050375"
       }
     },
     {
@@ -791,8 +836,11 @@
       "venue": null,
       "start": "2026-12-04T20:00",
       "timeConfirmed": true,
-      "status": "scheduled",
-      "score": null,
+      "status": "played",
+      "score": {
+        "home": 72,
+        "away": 84
+      },
       "conflict": false,
       "source": {
         "id": "euroleague-api",
@@ -822,25 +870,28 @@
       }
     },
     {
-      "id": "football-2026-12-10-a-x",
+      "id": "football-2026-12-10-a-freiburg",
       "order": 35,
       "department": "football",
       "sport": "football",
       "squad": "men",
       "club": "PAE",
       "competition": "Conference League",
-      "round": null,
+      "round": "League Phase",
       "home": false,
-      "opponent": "Φράιμπουργκ",
+      "opponent": "Freiburg",
       "venue": null,
       "start": "2026-12-10T19:45",
       "timeConfirmed": true,
-      "status": "scheduled",
-      "score": null,
+      "status": "played",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
       "conflict": false,
       "source": {
-        "id": "gazzetta-gr",
-        "url": "https://www.gazzetta.gr/football/conference-league/live-fraimpoyrgk-panathinaikos-10-12-2026"
+        "id": "uefa-v5",
+        "url": "https://match.uefa.com/v5/matches?matchId=2050381"
       }
     },
     {
@@ -857,8 +908,11 @@
       "venue": "ΤΕLEKOM CENTER ΑΘΗΝΑ",
       "start": "2026-12-11T21:15",
       "timeConfirmed": true,
-      "status": "scheduled",
-      "score": null,
+      "status": "played",
+      "score": {
+        "home": 83,
+        "away": 76
+      },
       "conflict": false,
       "source": {
         "id": "euroleague-api",
@@ -901,8 +955,11 @@
       "venue": "ΤΕLEKOM CENTER ΑΘΗΝΑ",
       "start": "2026-12-16T21:15",
       "timeConfirmed": true,
-      "status": "scheduled",
-      "score": null,
+      "status": "played",
+      "score": {
+        "home": 91,
+        "away": 103
+      },
       "conflict": false,
       "source": {
         "id": "euroleague-api",
@@ -972,7 +1029,7 @@
       "conflict": false,
       "source": {
         "id": "gazzetta-gr",
-        "url": "https://www.gazzetta.gr/football/stoiximan-super-league/live-panathinaikos-iraklis-20-12-2026"
+        "url": "https://www.gazzetta.gr/football/super-league/live-panathinaikos-iraklis-20-12-2026"
       }
     },
     {
@@ -1031,7 +1088,7 @@
       "home": false,
       "opponent": "Maccabi",
       "venue": null,
-      "start": "2027-01-07T18:00",
+      "start": "2027-01-07T19:20",
       "timeConfirmed": true,
       "status": "scheduled",
       "score": null,
@@ -1060,7 +1117,7 @@
       "conflict": false,
       "source": {
         "id": "gazzetta-gr",
-        "url": "https://www.gazzetta.gr/football/stoiximan-super-league/live-asteras-tripolis-panathinaikos-10-01-2027"
+        "url": "https://www.gazzetta.gr/football/super-league/live-asteras-tripolis-panathinaikos-10-01-2027"
       }
     },
     {
@@ -1126,7 +1183,7 @@
       "conflict": false,
       "source": {
         "id": "gazzetta-gr",
-        "url": "https://www.gazzetta.gr/football/stoiximan-super-league/live-ofi-panathinaikos-16-01-2027"
+        "url": "https://www.gazzetta.gr/football/super-league/live-ofi-panathinaikos-16-01-2027"
       }
     },
     {
@@ -1170,7 +1227,7 @@
       "conflict": false,
       "source": {
         "id": "gazzetta-gr",
-        "url": "https://www.gazzetta.gr/football/stoiximan-super-league/live-panathinaikos-atromitos-athinvn-23-01-2027"
+        "url": "https://www.gazzetta.gr/football/super-league/live-panathinaikos-atromitos-athinvn-23-01-2027"
       }
     },
     {
@@ -1214,7 +1271,7 @@
       "conflict": false,
       "source": {
         "id": "gazzetta-gr",
-        "url": "https://www.gazzetta.gr/football/stoiximan-super-league/live-panathinaikos-olympiakos-30-01-2027"
+        "url": "https://www.gazzetta.gr/football/super-league/live-panathinaikos-olympiakos-30-01-2027"
       }
     },
     {
@@ -1280,7 +1337,7 @@
       "conflict": false,
       "source": {
         "id": "gazzetta-gr",
-        "url": "https://www.gazzetta.gr/football/stoiximan-super-league/live-aris-panathinaikos-06-02-2027"
+        "url": "https://www.gazzetta.gr/football/super-league/live-aris-panathinaikos-06-02-2027"
       }
     },
     {
@@ -1324,7 +1381,7 @@
       "conflict": false,
       "source": {
         "id": "gazzetta-gr",
-        "url": "https://www.gazzetta.gr/football/stoiximan-super-league/live-panathinaikos-kalamata-13-02-2027"
+        "url": "https://www.gazzetta.gr/football/super-league/live-panathinaikos-kalamata-13-02-2027"
       }
     },
     {
@@ -1346,7 +1403,7 @@
       "conflict": false,
       "source": {
         "id": "gazzetta-gr",
-        "url": "https://www.gazzetta.gr/football/stoiximan-super-league/live-panaitolikos-panathinaikos-20-02-2027"
+        "url": "https://www.gazzetta.gr/football/super-league/live-panaitolikos-panathinaikos-20-02-2027"
       }
     },
     {
@@ -1368,7 +1425,7 @@
       "conflict": false,
       "source": {
         "id": "gazzetta-gr",
-        "url": "https://www.gazzetta.gr/football/stoiximan-super-league/live-panathinaikos-volos-elabet-27-02-2027"
+        "url": "https://www.gazzetta.gr/football/super-league/live-panathinaikos-volos-elabet-27-02-2027"
       }
     },
     {
@@ -1412,7 +1469,7 @@
       "conflict": false,
       "source": {
         "id": "gazzetta-gr",
-        "url": "https://www.gazzetta.gr/football/stoiximan-super-league/live-kifisia-panathinaikos-06-03-2027"
+        "url": "https://www.gazzetta.gr/football/super-league/live-kifisia-panathinaikos-06-03-2027"
       }
     },
     {
@@ -1478,7 +1535,7 @@
       "conflict": false,
       "source": {
         "id": "gazzetta-gr",
-        "url": "https://www.gazzetta.gr/football/stoiximan-super-league/live-panathinaikos-levadeiakos-13-03-2027"
+        "url": "https://www.gazzetta.gr/football/super-league/live-panathinaikos-levadeiakos-13-03-2027"
       }
     },
     {
@@ -1522,7 +1579,7 @@
       "conflict": false,
       "source": {
         "id": "gazzetta-gr",
-        "url": "https://www.gazzetta.gr/football/stoiximan-super-league/live-aek-panathinaikos-20-03-2027"
+        "url": "https://www.gazzetta.gr/football/super-league/live-aek-panathinaikos-20-03-2027"
       }
     },
     {

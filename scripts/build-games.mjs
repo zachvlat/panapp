@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 
-import { writeFile, mkdir } from 'node:fs/promises';
+import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 
@@ -8,6 +8,7 @@ import * as euroleague from './sources/euroleague.mjs';
 import * as uefa from './sources/uefa.mjs';
 import * as gazzetta from './sources/gazzetta.mjs';
 import { byStartAsc, currentSeasonStart, inCurrentSeason } from './lib/time.mjs';
+import { carryOverPast, dedupeKey } from './lib/merge.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(HERE, '..');
@@ -15,19 +16,13 @@ const OUT = path.join(ROOT, 'assets', 'games.json');
 
 const SOURCES = [euroleague, gazzetta, uefa];
 
-function dedupeKey(g) {
-  return [g.start.slice(0, 10), g.home ? 'H' : 'A', competitionFamily(g.competition)].join('|');
-}
-
-function competitionFamily(name) {
-  const s = String(name || '').toLowerCase();
-  if (s.includes('conference')) return 'conference';
-  if (s.includes('europa')) return 'europa';
-  if (s.includes('champions')) return 'champions';
-  if (s.includes('super league') || s.includes('slgr')) return 'slgr';
-  if (s.includes('κυπελλο')) return 'greekcup';
-  if (s.includes('euroleague')) return 'euroleague';
-  return s;
+async function previousGames() {
+  try {
+    return JSON.parse(await readFile(OUT, 'utf8')).games;
+  } catch (err) {
+    if (err.code === 'ENOENT') return [];
+    throw err;
+  }
 }
 
 async function main() {
@@ -81,8 +76,11 @@ async function main() {
     byKey.set(key, g);
   }
 
+  const carried = carryOverPast(await previousGames(), [...byKey.values()]);
+  if (carried.length) log(`  ${carried.length} past games kept from the previous file\n`);
+
   const seasonStart = currentSeasonStart();
-  const all = [...byKey.values()];
+  const all = [...byKey.values(), ...carried];
   const games = all.filter((g) => inCurrentSeason(g.start)).sort(byStartAsc);
   const dropped = all.length - games.length;
   if (dropped > 0) {
@@ -124,7 +122,7 @@ async function main() {
     generatedAt: new Date().toISOString(),
     generator: 'scripts/build-games.mjs',
     notice:
-      'Generated file — do not edit by hand. Run `npm run build:games` to refresh.',
+      'Generated file — do not edit by hand. Run `node scripts/build-games.mjs` to refresh.',
     sources: results,
     games: games.map((g, i) => ({
       id: `${g.department}-${g.start.slice(0, 10)}-${g.home ? 'h' : 'a'}-${slug(g.opponent)}`,
