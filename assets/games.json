@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "generatedAt": "2026-12-18T19:16:59.721Z",
+  "generatedAt": "2026-12-18T22:51:11.741Z",
   "generator": "scripts/build-games.mjs",
   "notice": "Generated file — do not edit by hand. Run `node scripts/build-games.mjs` to refresh.",
   "sources": [
@@ -1005,8 +1005,11 @@
       "venue": null,
       "start": "2026-12-18T20:00",
       "timeConfirmed": true,
-      "status": "scheduled",
-      "score": null,
+      "status": "played",
+      "score": {
+        "home": 70,
+        "away": 85
+      },
       "conflict": false,
       "source": {
         "id": "euroleague-api",
