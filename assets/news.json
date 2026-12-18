@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T08:09:41.630Z",
+  "generatedAt": "2026-12-18T10:24:31.932Z",
   "generator": "scripts/build-news.mjs",
   "notice": "Generated file. Do not edit by hand; run the build:news npm script to refresh.",
   "sources": [
@@ -7,21 +7,21 @@
       "id": "gazzetta",
       "name": "Gazzetta",
       "url": "https://www.gazzetta.gr",
-      "items": 44,
+      "items": 42,
       "ok": true
     },
     {
       "id": "sdna",
       "name": "SDNA",
       "url": "https://www.sdna.gr",
-      "items": 3,
+      "items": 4,
       "ok": true
     },
     {
       "id": "athletiko",
       "name": "Athletiko",
       "url": "https://www.athletiko.gr",
-      "items": 23,
+      "items": 18,
       "ok": true
     },
     {
@@ -35,11 +35,182 @@
       "id": "prasinoforos",
       "name": "Prasinoforos",
       "url": "https://prasinoforos.gr",
-      "items": 10,
-      "ok": true
+      "items": 0,
+      "ok": false
     }
   ],
   "items": [
+    {
+      "id": "aebbe65756fae8a4",
+      "sourceId": "monobala",
+      "title": "Παναθηναϊκός: Δεν πήγε στην οκτάδα, αλλά κέρδισε κάτι πολύ μεγαλύτερο από έναν βαθμό",
+      "summary": "Ο Παναθηναϊκός δεν κατάφερε να πάρει τη νίκη που θα τον έστελνε απευθείας στους «16», όμως απέναντι στην Μπράιτον έδειξε χαρακτήρα",
+      "url": "https://monobala.gr/panathinaikos-den-pire-tin-oktada-alla-kerdise-kati-poly-megalytero-apo-enan-vathmo/",
+      "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/pao-3.jpg",
+      "publishedAt": "2026-12-18T10:17:16.000Z"
+    },
+    {
+      "id": "c0dabf09c791d82c",
+      "sourceId": "athletiko",
+      "title": "«Ενισχυμένη» Πράσινη αντίδραση στο Μόναχο – Ερυθρόλευκο Bet Builder με Παρτίζαν",
+      "summary": "Με διαφορετική ψυχολογία, αλλά με την ίδια δίψα για νίκη, Παναθηναϊκός και Ολυμπιακός ολοκληρώνουν απόψε τις υποχρεώσεις τους στη «διαβολοβδομάδα» της...",
+      "url": "https://www.athletiko.gr/enischymeni-prasini-antidrasi-sto-monacho-erythroleyko-bet-builder-me-partizan-123332",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/olympiakos-2-bc-lVZxO.png",
+      "publishedAt": "2026-12-18T10:17:00.000Z"
+    },
+    {
+      "id": "2bd81fafb6f69321",
+      "sourceId": "athletiko",
+      "title": "Στη διάθεση του κόσμου τα εισιτήρια του Παναθηναϊκός-Δόξα Λευκάδας - Από 10 ευρώ οι τιμές",
+      "summary": "Στη διάθεση του κόσμου τέθηκαν τα μεμονωμένα εισιτήρια για τον εντός έδρας αγώνα του Παναθηναϊκού απέναντι στη Δόξα Λευκάδας, την Κυριακή 20 ...",
+      "url": "https://www.athletiko.gr/sti-diathesi-toy-kosmoy-ta-eisitiria-toy-panathinaikos-doxa-leykadas-apo-10-eyro-oi-times-123329",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/46/5373140.jpg?crop=2048,1152,0,0",
+      "publishedAt": "2026-12-18T10:15:00.000Z"
+    },
+    {
+      "id": "f7560796ef057f26",
+      "sourceId": "sdna",
+      "title": "Παναθηναϊκός: «Πέταξε» για Μόναχο ο Φρανσίσκο",
+      "summary": "Κανονικά στη διάθεση του Παναθηναϊκού Aktor για το αποψινό παιχνίδι με την Μπάγερν στο Μόναχο θα βρίσκεται ο Σιλβέν Φρανσίσκο, ο οποίος «πέταξε»...",
+      "url": "https://www.sdna.gr/mpasket/1497964_panathinaikos-petaxe-gia-monaho-o-fransisko",
+      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/francisco4606.jpg?itok=CNKP9Av5",
+      "publishedAt": "2026-12-18T10:13:01.000Z"
+    },
+    {
+      "id": "21c7b3081dca14c4",
+      "sourceId": "sdna",
+      "title": "Παναθηναϊκός: Σε κυκλοφορία τα εισιτήρια της αναμέτρησης με τη Δόξα Λευκάδας Elabet",
+      "summary": "Στη διάθεση των φίλων του Παναθηναϊκού Aktor τέθηκαν από σήμερα τα εισιτήρια του αγώνα με τη Δόξα Λευκάδας Elabet την Κυριακή (20/12, 20:00), για την...",
+      "url": "https://www.sdna.gr/mpasket/1497962_panathinaikos-se-kykloforia-ta-eisitiria-tis-anametrisis-me-ti-doxa-leykadas-elabet",
+      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/paobc-fans4953.jpg?itok=p-W2PB3z",
+      "publishedAt": "2026-12-18T10:07:03.000Z"
+    },
+    {
+      "id": "553033683257080c",
+      "sourceId": "athletiko",
+      "title": "Ο Ναν μπήκε σε aggressive mode με το «καλημέρα» στο Μόναχο",
+      "summary": "Κατά την αναχώρηση του Παναθηναϊκού για το Μόναχο ήταν λακωνικός. Ο Κέντρικ Ναν έδειξε από την πρώτη στιγμή πως έχει τα μάτια του στον στόχο και αυτός...",
+      "url": "https://www.athletiko.gr/o-nan-mpike-se-aggressive-mode-me-to-kalimera-sto-monacho-123277",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/7210192.jpg?crop=2048,1152,0,0",
+      "publishedAt": "2026-12-18T10:00:00.000Z"
+    },
+    {
+      "id": "f51ee2abb70dc934",
+      "sourceId": "sdna",
+      "title": "Κύπελλο Γυναικών: Κόντρα στον Αστέρα ο Παναθηναϊκός, «βατές» αποστολές για ΑΕΚ και ΠΑΟΚ",
+      "summary": "Το ζευγάρι Παναθηναϊκός - Αστέρας προέκυψε από τη σημερινή κλήρωση του Κυπέλλου Γυναικών, με τον ΠΑΟΚ να αντιμετωπίζει τον Πύργο και την ΑΕΚ τον ΝΠΣ...",
+      "url": "https://www.sdna.gr/podosfairo/1497957_kypello-gynaikon-kontra-ston-astera-o-panathinaikos-bates-apostoles-gia-aek-kai",
+      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/Stigmiotypo%20othonis%202026-12-18%20115614.png?itok=k6Vd2Ucn",
+      "publishedAt": "2026-12-18T09:58:00.000Z"
+    },
+    {
+      "id": "97f964060a8accdb",
+      "sourceId": "athletiko",
+      "title": "Μέχρι πού μπορεί να φτάσει ο Παναθηναϊκός στο Conference League - Οι πιθανότητες ακόμη και για το τρόπαιο",
+      "summary": "Ο Παναθηναϊκός ολοκλήρωσε τις υποχρεώσεις του στη League Phase του Conference League καταλαμβάνοντας τη 13η θέση της βαθμολογικής κατάταξης και πλέον ...",
+      "url": "https://www.athletiko.gr/mechri-poy-mporei-na-ftasei-o-panathinaikos-sto-conference-league-oi-pithanotites-akomi-kai-gia-to-tropaio-123325",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/5506645-07xFX.jpg?crop=2048,1152,1,0",
+      "publishedAt": "2026-12-18T09:56:00.000Z"
+    },
+    {
+      "id": "549b7ef244e0556a",
+      "sourceId": "gazzetta",
+      "title": "Παναθηναϊκός, Απόλλων Σμύρνης: Έμαθαν τους αντιπάλους για τη φάση των «16»",
+      "summary": "Ο Παναθηναϊκός θα αντιμετωπίσει τη Χόνβεντ. Κόντρα στο Ανόβερο ο Απόλλων Σμύρνης.",
+      "url": "https://www.gazzetta.gr/basketball/len-euro-cup/2596209/panathinaikos-apollon-smyrnis-emathan-toys-antipaloys-gia-ti-fasi",
+      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/pao_apollon_intime.jpg?itok=vVhs0Twi",
+      "publishedAt": "2026-12-18T09:37:54.000Z"
+    },
+    {
+      "id": "cf406c908573697a",
+      "sourceId": "sdna",
+      "title": "Παναθηναϊκός: Νέα υπηρεσία για τη μεταβίβαση εισιτηρίων διαρκείας",
+      "summary": "Τη δυνατότητα να μεταβιβάζουν το εισιτήριο διαρκείας τους μέσω της εφαρμογής Gov.gr Wallet θα έχουν πλέον οι φίλοι του Τριφυλλιού.",
+      "url": "https://www.sdna.gr/podosfairo/1497949_panathinaikos-nea-ypiresia-gia-ti-metabibasi-eisitirion-diarkeias",
+      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/pao%20oaka%20kosmos%20opadoi%205506142.jpg?itok=SPzKSbtR",
+      "publishedAt": "2026-12-18T09:26:36.000Z"
+    },
+    {
+      "id": "c629baa9bba187ed",
+      "sourceId": "gazzetta",
+      "title": "Μπάγερν - Παναθηναϊκός: Οι αδυναμίες των Βαυαρών και τα όσα χάνουν οι «πράσινοι» από την επίδραση του Χέιζ-Ντέιβις",
+      "summary": "Ο Παναθηναϊκός φιλοξενείται στο Μόναχο από την Μπάγερν και το Gazzetta στέκεται στα «συν» και τα «πλην» των δύο ομάδων ενόψει της αποψινής αναμέτρησης (18/12, 21:00), στέκεται στα δυνατά σημεία των Βαυαρών, ενώ εξηγεί το τι χάνουν οι «πράσινοι» από την απουσία του Νάιτζελ Χέιζ-Ντέιβις.",
+      "url": "https://www.gazzetta.gr/basketball/euroleague/2596193/mpagern-panathinaikos-oi-adynamies-ton-bayaron-kai-ta-osa-hanoyn-oi",
+      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/hayes_davis_intime_7.jpg?itok=Ln2ujLir",
+      "publishedAt": "2026-12-18T09:15:00.000Z"
+    },
+    {
+      "id": "95d1e21fd27232b4",
+      "sourceId": "athletiko",
+      "title": "Εντεκα σερί ευρωπαϊκά παιχνίδια του Παναθηναϊκού στο «σπίτι» του χωρίς ήττα",
+      "summary": "Εκείνη η... απίθανη ήττα απ’ τους Γκόου Αχέντ Ιγκλς στο ΟΑΚΑ, στις 2 Οκτωβρίου 2025, για τη 2η αγωνιστική της League Phase του Europa League όταν το ...",
+      "url": "https://www.athletiko.gr/enteka-seri-efropaika-paichnidia-toy-panathinaikou-sto-spiti-toy-choris-itta-123300",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/5506602.jpg?crop=2048,1152,0,63",
+      "publishedAt": "2026-12-18T09:15:00.000Z"
+    },
+    {
+      "id": "3748cec3b91439b3",
+      "sourceId": "gazzetta",
+      "title": "Παναθηναϊκός: Ενεργοποιήθηκε η δυνατότητα μεταβίβασης των εισιτηρίων διαρκείας",
+      "summary": "Ο Παναθηναϊκός ανακοίνωσε πως από σήμερα τίθεται στη διάθεση των οπαδών του η δυνατότητα να μεταβιβάσουν το εισιτήριο διαρκείας τους. Αναλυτικά οι προϋποθέσεις.",
+      "url": "https://www.gazzetta.gr/football/superleague/2596204/panathinaikos-energopoiithike-i-dynatotita-metabibasis-ton-eisitirion",
+      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/panathinaikos_kosmos_intime_8.jpg?itok=cDkj_wdf",
+      "publishedAt": "2026-12-18T09:09:01.000Z"
+    },
+    {
+      "id": "26634e08efdb6adf",
+      "sourceId": "athletiko",
+      "title": "Νέα δυνατότητα για τους κατόχους διαρκείας του Παναθηναϊκού - Πώς θα μπορούν να μεταβιβάζουν τη θέση τους",
+      "summary": "Μία νέα υπηρεσία τίθεται στη διάθεση των κατόχων εισιτηρίων διαρκείας του Παναθηναϊκού από την Παρασκευή (18/12), δίνοντάς τους τη δυνατότητα να ...",
+      "url": "https://www.athletiko.gr/nea-dynatotita-gia-toys-katochoys-diarkeias-toy-panathinaikoy-pos-tha-mporoyn-na-metavivazoyn-ti-thesi-toys-123318",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/7176164.JPG",
+      "publishedAt": "2026-12-18T09:08:00.000Z"
+    },
+    {
+      "id": "c3395b2d059fa1cc",
+      "sourceId": "monobala",
+      "title": "Παναθηναϊκός: Νέα δυνατότητα για τα εισιτήρια διαρκείας – Πώς θα γίνεται η μεταβίβαση μέσω Gov.gr Wallet",
+      "summary": "Η ΠΑΕ Παναθηναϊκός ενεργοποιεί μια νέα δυνατότητα για τους κατόχους διαρκείας, επιτρέποντάς τους να παραχωρούν τη θέση τους σε άλλον φίλαθλο",
+      "url": "https://monobala.gr/panathinaikos-nea-dynatotita-gia-ta-eisitiria-diarkeias-pos-tha-ginetai-i-metavivasi-meso-gov-gr-wallet/",
+      "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/%CF%80%CE%B1%CE%BF-5.jpg",
+      "publishedAt": "2026-12-18T09:06:13.000Z"
+    },
+    {
+      "id": "b4fcba2daf394fb7",
+      "sourceId": "monobala",
+      "title": "Ο προπονητής της Μίντιλαντ «ψήφισε» Παναθηναϊκό – Ο λόγος που θέλει τους «πράσινους»",
+      "summary": "Η ομάδα της Δανίας περιμένει να μάθει τον αντίπαλό της στα playoffs και ο προπονητής της δεν έκρυψε την προτίμησή του",
+      "url": "https://monobala.gr/o-proponitis-tis-mintilant-psifise-panathinaiko-o-logos-pou-thelei-tous-prasinous/",
+      "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/%CE%9C%CE%AF%CE%BD%CF%84%CE%B9%CE%BB%CE%B1%CE%BD%CF%84.jpg",
+      "publishedAt": "2026-12-18T08:52:50.000Z"
+    },
+    {
+      "id": "5151f8a50629d9e2",
+      "sourceId": "athletiko",
+      "title": "Ο προπονητής της Μίντιλαντ θέλει Παναθηναϊκό στα playoffs του Conference League: «Ελπίζω να αντιμετωπίσω τον Νίστρουπ»",
+      "summary": "Ο Παναθηναϊκός ολοκλήρωσε τις υποχρεώσεις του στη League Phase του Conference League καταλαμβάνοντας τη 13η θέση της βαθμολογικής κατάταξης και πλέον ...",
+      "url": "https://www.athletiko.gr/o-proponitis-tis-mintilant-thelei-panathinaiko-sta-playoffs-toy-conference-league-elpizo-na-antimetopiso-ton-nistroyp-123315",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/5506564.jpg?crop=2048,1152,2,0",
+      "publishedAt": "2026-12-18T08:32:00.000Z"
+    },
+    {
+      "id": "ea1dc75db2c3ff9f",
+      "sourceId": "monobala",
+      "title": "Από τα playoffs μέχρι την κούπα: Πού βρίσκεται ο Παναθηναϊκός ανάμεσα στα φαβορί του Conference League",
+      "summary": "Οι προσομοιώσεις δίνουν στους «πράσινους» σημαντικές πιθανότητες να συνεχίσουν στη διοργάνωση",
+      "url": "https://monobala.gr/apo-ta-playoffs-mechri-tin-koupa-pou-vrisketai-o-panathinaikos-anamesa-sta-favori-tou-conference-league/",
+      "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/PANATHINAIKOS-8.jpg",
+      "publishedAt": "2026-12-18T08:21:56.000Z"
+    },
+    {
+      "id": "94f75f252815082b",
+      "sourceId": "athletiko",
+      "title": "Τα εισιτήρια που «έκοψε» ο Παναθηναϊκός με την Μπράιτον και η λίστα της τετραετίας",
+      "summary": "Η ευρωπαϊκή «επιστροφή» του Παναθηναϊκού το καλοκαίρι του 2022 συνοδεύτηκε απ’ την αναβίωση μεγάλων βραδιών και την επιστροφή του κόσμου του στις...",
+      "url": "https://www.athletiko.gr/ta-eisitiria-poy-ekopse-o-panathinaikos-me-tin-mpraiton-kai-i-lista-tis-tetraetias-123299",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/7212050.jpg?crop=2048,1151,0,105",
+      "publishedAt": "2026-12-18T08:15:00.000Z"
+    },
     {
       "id": "8dda192085a25d40",
       "sourceId": "gazzetta",
@@ -57,15 +228,6 @@
       "url": "https://www.gazzetta.gr/football/europa-conference-league/2596173/panathinaikos-i-pistopoiisi-tis-megalis-proodoy-ki-ekeina",
       "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/panathinaikos_kosmos_neestrup_pano_intime.jpg?itok=fqXkNebi",
       "publishedAt": "2026-12-18T08:00:00.000Z"
-    },
-    {
-      "id": "d9e880f584c238e3",
-      "sourceId": "sdna",
-      "title": "Στο σημερινό Center Fox Πανάθα προς \"16\", Ολυμπιακός στην UEFA κατά ΕΠΟ, η Νέα Τούμπα και η διπλή μάχη στην Ευρωλίγκα",
-      "summary": "Δείτε στη σημερινή εκπομπή με τους Βασίλη Βέργη και Γιάννη Σερέτη, τον απόηχο του αγώνα του Παναθηναϊκού με την Μπράιτον και όλο το ρεπορτάζ για τον...",
-      "url": "https://www.sdna.gr/genikes-eidiseis/1497914_sto-simerino-center-fox-panatha-pros-16-olympiakos-stin-uefa-kata-epo-i",
-      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/Centerfox-YOUTUBE_18-12.jpg?itok=Zzs8Yz1c",
-      "publishedAt": "2026-12-18T07:55:03.000Z"
     },
     {
       "id": "017193799318cc7f",
@@ -118,7 +280,7 @@
       "title": "«Μέσα» ο Βεζένκοφ και δύο απρόοπτα στον Παναθηναϊκό - Το ιατρικό δελτίο της EuroLeague",
       "summary": "Η 18η αγωνιστική της EuroLeague συνεχίζεται την Παρασκευή (18/12) με... διπλό ελληνικό ενδιαφέρον, καθώς ο Ολυμπιακός υποδέχεται την Παρτίζαν στην ...",
       "url": "https://www.athletiko.gr/mesa-o-vezenkof-kai-dyo-aproopta-ston-panathinaiko-to-iatriko-deltio-tis-euroleague-123301",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/7125119.jpg?crop=2048,1152,0,31",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/48/7192043-OUV3y.jpg?crop=2048,1152,0,79",
       "publishedAt": "2026-12-18T07:12:00.000Z"
     },
     {
@@ -158,15 +320,6 @@
       "publishedAt": "2026-12-18T06:45:00.000Z"
     },
     {
-      "id": "cab9338bbb069226",
-      "sourceId": "sdna",
-      "title": "Αυτή η ομάδα έχει παρόν και ακόμη σπουδαιότερο μέλλον",
-      "summary": "Ο Παναθηναϊκός στάθηκε όρθιος για δεύτερο σερί ματς επιπέδου Champions League και αυτή τη φορά πήρε αποτέλεσμα για τον κόσμο του που έγινε… viral...",
-      "url": "https://www.sdna.gr/podosfairo/1497893_ayti-i-omada-ehei-paron-kai-akomi-spoydaiotero-mellon",
-      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/panatha6730.jpg?itok=h_5bQkpp",
-      "publishedAt": "2026-12-18T06:37:02.000Z"
-    },
-    {
       "id": "ee83ff72cea3c1d5",
       "sourceId": "gazzetta",
       "title": "Αθλητικές μεταδόσεις σήμερα: Το ΟΣΦΠ-Παρτίζαν, το Μπάγερν-ΠΑΟ, οι Galacticos και το Gazz Floor",
@@ -192,15 +345,6 @@
       "url": "https://monobala.gr/to-xechoristo-doro-tou-panathinaikou-ston-thrylo-tis-mantsester-giounaitent-rio-ferntinant/",
       "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/rio.jpg",
       "publishedAt": "2026-12-18T06:20:38.000Z"
-    },
-    {
-      "id": "12290da69219f073",
-      "sourceId": "sdna",
-      "title": "Euroleague: Θέλει να χτίσει σερί ο Ολυμπιακός - Ψάχνει την επιστροφή στις νίκες ο Παναθηναϊκός",
-      "summary": "Με έξι αναμετρήσεις ολοκληρώνεται σήμερα (18/12) η 18η αγωνιστική της Euroleague, με το ελληνικό ενδιαφέρον να επικεντρώνεται στις αναμετρήσεις του...",
-      "url": "https://www.sdna.gr/mpasket/1497746_euroleague-thelei-na-htisei-seri-o-olympiakos-psahnei-tin-epistrofi-stis-nikes-o",
-      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/ss1ss1dd1ee1ss1.png?itok=1VRgjIu4",
-      "publishedAt": "2026-12-18T06:20:06.000Z"
     },
     {
       "id": "10b9eeab84ecfd9f",
@@ -248,42 +392,6 @@
       "publishedAt": "2026-12-18T05:58:00.000Z"
     },
     {
-      "id": "07276bf30b5de333",
-      "sourceId": "athletiko",
-      "title": "Μπάγερν - Παναθηναϊκός Live 18-12-26",
-      "summary": null,
-      "url": "https://www.athletiko.gr/mpaghern-panathinaikos-live-18-12-26-123283",
-      "imageUrl": "https://cdn.athletiko.gr/_athletiko/images/img_placeholder.webp",
-      "publishedAt": "2026-12-18T05:57:00.000Z"
-    },
-    {
-      "id": "9ba4899175723f1d",
-      "sourceId": "athletiko",
-      "title": "Μπάγερν Μονάχου - Παναθηναϊκός: Η ώρα και το κανάλι του αγώνα",
-      "summary": "Ο Παναθηναϊκός καλείται να αφήσει πίσω του την ήττα από τον Ερυθρό Αστέρα στο Τ-Center και ταξίδεψε στο Μόναχο για να κοντραριστεί με την Μπάγερν...",
-      "url": "https://www.athletiko.gr/mpagern-monachoy-panathinaikos-i-ora-kai-to-kanali-toy-agona-123250",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/48/7201504.jpg?crop=2048,1152,0,0",
-      "publishedAt": "2026-12-18T05:30:00.000Z"
-    },
-    {
-      "id": "bb0061431d8396cb",
-      "sourceId": "athletiko",
-      "title": "Γιαννακόπουλος: «Δεν έχετε πρόβλημα με τις καταγγελίες, έχετε όταν δεν είστε εσείς αυτοί που τις κάνουν»",
-      "summary": "«Πόλεμος» ανακοινώσεων έχει ανοίξει ανάμεσα σε ΚΑΕ Παναθηναϊκός και ΚΑΕ Ολυμπιακός, με αφορμή τις εκατέρωθεν καταγγελίες ανάμεσα στις δυο πλευρές. Οι ...",
-      "url": "https://www.athletiko.gr/giannakopoylos-den-echete-provlima-me-tis-kataggelies-echete-otan-den-eiste-eseis-aytoi-poy-tis-kanoyn-123274",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/7208669.jpg",
-      "publishedAt": "2026-12-17T23:39:00.000Z"
-    },
-    {
-      "id": "a090fce0c22f23ea",
-      "sourceId": "athletiko",
-      "title": "Γκρος για το γκολ που ακυρώθηκε: «Ο διαιτητής μου είπε ότι δεν έκανε λάθος»",
-      "summary": "Ο Παναθηναϊκός και η Μπράιτον αναδείχθηκαν ισόπαλοι 1-1 στο ΟΑΚΑ για την τελευταία αγωνιστική της League Phase του Conference League, σε μια ...",
-      "url": "https://www.athletiko.gr/xespase-kata-toy-var-o-archigos-tis-mpraiton-afairei-to-synaisthima-kai-ti-chara-apo-to-podosfairo-123273",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/stighmiotipo-othonis-2026-12-18-012631.png",
-      "publishedAt": "2026-12-17T23:29:00.000Z"
-    },
-    {
       "id": "a3588a8d54caa6f6",
       "sourceId": "monobala",
       "title": "Νίστρουπ: «Εμπιστεύομαι τον Κοτσόλη για τις μεταγραφές – Δεν έχω λόγια για τον κόσμο»",
@@ -291,24 +399,6 @@
       "url": "https://monobala.gr/nistroup-ebistevomai-ton-kotsoli-gia-tis-metagrafes-den-echo-logia-gia-ton-kosmo/",
       "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/5506520.jpg",
       "publishedAt": "2026-12-17T23:25:18.000Z"
-    },
-    {
-      "id": "98fda3fe127a847c",
-      "sourceId": "athletiko",
-      "title": "«Παναθηναϊκός και Μπόκα Τζούνιορς για Τιάγκο Παλάσιος» - Πόσα χρήματα ζητάει η Εστουντιάντες",
-      "summary": "Το όνομα του Τιάγκο Παλάσιος έχει επανέλθει εδώ και αρκετές ημέρες στο μεταγραφικό προσκήνιο του Παναθηναϊκού, με τους Αργεντινούς να συνδέουν εκ...",
-      "url": "https://www.athletiko.gr/panathinaikos-kai-mpoka-tzoyniors-gia-tiagko-palasios-posa-chrimata-zitaei-i-estoyntiantes-123271",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/imago1086653454h.jpg?crop=2048,1152,0,0",
-      "publishedAt": "2026-12-17T23:23:00.000Z"
-    },
-    {
-      "id": "2a1e893221f62346",
-      "sourceId": "athletiko",
-      "title": "Αγωνία για Λιβάι στον Παναθηναϊκό - Πότε θα υποβληθεί σε μαγνητική",
-      "summary": "Ο Παναθηναϊκός αναδείχθηκε ισόπαλος με την Μπράιτον στο ΟΑΚΑ (1-1) για την τελευταία αγωνιστική της League Phase του Conference League και πλέον ...",
-      "url": "https://www.athletiko.gr/agonia-gia-livai-ston-panathinaiko-pote-tha-ypovlithei-se-magnitiki-123272",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/7212139.jpg?crop=2048,1152,0,0",
-      "publishedAt": "2026-12-17T23:18:00.000Z"
     },
     {
       "id": "e0e725cdf78cf79d",
@@ -320,24 +410,6 @@
       "publishedAt": "2026-12-17T23:08:55.000Z"
     },
     {
-      "id": "1da37686b5c51229",
-      "sourceId": "athletiko",
-      "title": "Πελίστρι: «Χαρούμενος για το γκολ μου - Είναι ομαδική η προσπάθεια»",
-      "summary": "Ο Φακούντο Πελίστρι επέστρεψε στις καλές εμφανίσεις με τον Παναθηναϊκό, διαμορφώνοντας το τελικό 1-1 στην αναμέτρηση με την Μπράιτον στο ΟΑΚΑ για την ...",
-      "url": "https://www.athletiko.gr/pelistri-charoymenos-gia-to-gkol-moy-einai-omadiki-i-prospatheia-123270",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/7212123.jpg?crop=1920,1080,0,0",
-      "publishedAt": "2026-12-17T23:00:00.000Z"
-    },
-    {
-      "id": "9b38a19a31896885",
-      "sourceId": "athletiko",
-      "title": "Νίστρουπ: «Είμαι πολύ ικανοποιημένος, η οκτάδα χάθηκε στη Δανία» - Τι είπε για τα μεταγραφικά",
-      "summary": "Ικανοποιημένος από την εμφάνιση του Παναθηναϊκού απέναντι στην Μπράιτον, αλλά και από την πρόοδο που έχει σημειώσει η ομάδα του στη διάρκεια της ...",
-      "url": "https://www.athletiko.gr/nistroyp-i-oktada-chathike-sti-nortzelant-ti-ipe-ghia-ti-katastasi-toy-livai-gkarsia-123269",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/5506672.jpg?crop=2048,1151,0,105",
-      "publishedAt": "2026-12-17T23:00:00.000Z"
-    },
-    {
       "id": "f6651f22decfa29b",
       "sourceId": "gazzetta",
       "title": "Παναθηναϊκός - Μπράιτον 1-1: Ο Τεττέη χάρηκε με Πελίστρι",
@@ -345,15 +417,6 @@
       "url": "https://www.gazzetta.gr/football/europa-conference-league/2596129/panathinaikos-mpraiton-1-1-o-tettei-harike-me-pelistri",
       "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/tetteh.jpg?itok=0gy7rKi0",
       "publishedAt": "2026-12-17T22:57:12.000Z"
-    },
-    {
-      "id": "b6800c9d37757551",
-      "sourceId": "athletiko",
-      "title": "Παναθηναϊκός - Μπράιτον 1-1: Τα highlights της ισοπαλίας στο ΟΑΚΑ",
-      "summary": "Ο Παναθηναϊκός αναδείχθηκε ισόπαλος 1-1 με την Μπράιτον για την 6η και τελευταία αγωνιστική της League Phase του Conference League.Ο Κωστούλας βρήκε ...",
-      "url": "https://www.athletiko.gr/panathinaikos-mpraiton-1-1-ta-highlights-tis-isopalias-sto-oaka-123266",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/7212112.jpg?crop=2048,1151,0,107",
-      "publishedAt": "2026-12-17T22:56:00.000Z"
     },
     {
       "id": "72514fd4aaf0a298",
@@ -401,15 +464,6 @@
       "publishedAt": "2026-12-17T22:37:46.000Z"
     },
     {
-      "id": "d7eae4d5824b5f9b",
-      "sourceId": "athletiko",
-      "title": "Αποθέωσε Παναθηναϊκό ο Χιούρτσελερ: «Θα πάει μακριά στη διοργάνωση - Έχει εντυπωσιακό στυλ παιχνιδιού»",
-      "summary": "Ο Παναθηναϊκός κοίταξε στα μάτια την Μπράιτον στο ΟΑΚΑ και απέσπασε την ισοπαλία (1-1) στην έκτη και τελευταία αγωνιστική της League Phase του ...",
-      "url": "https://www.athletiko.gr/apotheose-panathinaiko-o-chioyrtseler-tha-paei-makria-sti-diorganosi-echei-entyposiako-styl-paichnidioy-123264",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/5506356.jpg?crop=2048,1152,0,0",
-      "publishedAt": "2026-12-17T22:37:00.000Z"
-    },
-    {
       "id": "7955c33b995df431",
       "sourceId": "gazzetta",
       "title": "Νίστρουπ: «Αποδείξαμε την αξία μας, είμαστε 100 φορές καλύτεροι σε σχέση με τα προκριματικά»",
@@ -437,15 +491,6 @@
       "publishedAt": "2026-12-17T22:33:35.000Z"
     },
     {
-      "id": "e03792b359f9d423",
-      "sourceId": "athletiko",
-      "title": "Τεττέη: «Φανταστικός παίκτης ο Πελίστρι, του είπα πριν το παιχνίδι ότι θα του κάνω ασίστ και το κατάφερε»",
-      "summary": "Ο Παναθηναϊκός βρήκε απάντηση στο γκολ του Μπάμπη Κωστούλα χάρη στην εξαιρετική συνεργασία των Ανδρέα Τεττέη και Φακούντο Πελίστρι, στην αναμέτρηση ...",
-      "url": "https://www.athletiko.gr/tettei-fantastikos-paiktis-o-pelistri-toy-eipa-prin-to-paichnidi-oti-tha-toy-kano-asist-kai-to-katafere-123262",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/7212138.jpg?crop=2048,1152,0,0",
-      "publishedAt": "2026-12-17T22:33:00.000Z"
-    },
-    {
       "id": "2647d787f39e833a",
       "sourceId": "monobala",
       "title": "Παναθηναϊκός: «Έπιασε» τον ΠΑΟΚ μετά την ισοπαλία κόντρα στη Μπράιτον",
@@ -455,15 +500,6 @@
       "publishedAt": "2026-12-17T22:26:51.000Z"
     },
     {
-      "id": "dd5d9afe6b25b643",
-      "sourceId": "prasinoforos",
-      "title": "Τεττέη: «Αυτό που είπα στον Πελίστρι πριν το ματς με τη Μπράιτον»",
-      "summary": "Ο Ανδρέας Τεττέη μίλησε για την ασίστ του στο γκολ του Πελίστρι απέναντι στην Μπράιτον, αποθέωσε τον Ουρουγουανό και αναφέρθηκε στη συνεργασία του με τον Ιμράν Λούζα. Καθοριστική ήταν η συμβολή του Ανδρέα Τεττέη στην ισοπαλία του Παναθηναϊκού με την Μπράιτον (1-1), καθώς ο Έλληνας επιθετικός…",
-      "url": "https://prasinoforos.gr/tettei-ayto-poy-eipa-ston-pelistri-prin-to-mats-me-ti-mpraiton/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T22:25:06.000Z"
-    },
-    {
       "id": "6ff38b1e55765304",
       "sourceId": "monobala",
       "title": "Νίστρουπ: «Αποδείξαμε την αξία μας – Ήμασταν 100 φορές καλύτεροι από τα προκριματικά»",
@@ -471,24 +507,6 @@
       "url": "https://monobala.gr/nistroup-apodeixame-tin-axia-mas-imastan-100-fores-kalyteroi-apo-ta-prokrimatika/",
       "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/%CE%9D%CE%AF%CF%83%CF%84%CF%81%CE%BF%CF%85%CF%80-2-1.jpg",
       "publishedAt": "2026-12-17T22:24:09.000Z"
-    },
-    {
-      "id": "1044d17395ceb4fe",
-      "sourceId": "athletiko",
-      "title": "Νίστρουπ: «Ξέρουμε τον δρόμο μας από δω και πέρα - Είχαμε εξαιρετική εικόνα στην League Phase»",
-      "summary": "O Παναθηναϊκός κατέβαλε υπερπροσπάθεια στον αγωνιστικό χώρο του ΟΑΚΑ, όμως δεν κατάφερε να πετύχει την ανατροπή, μένοντας στο 1-1 με την Μπράιτον για ...",
-      "url": "https://www.athletiko.gr/nistroyp-xeroyme-ton-dromo-mas-apo-do-kai-pera-eichame-exairetiki-eikona-stin-league-phase-123263",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/7212171.jpg?crop=2048,1152,0,0",
-      "publishedAt": "2026-12-17T22:24:00.000Z"
-    },
-    {
-      "id": "7198102895d445aa",
-      "sourceId": "prasinoforos",
-      "title": "Νίστρουπ: «Το παιχνίδι με τη Νόρτζελαντ μάς κόστισε τη θέση στην οκτάδα»",
-      "summary": "Ο προπονητής του Παναθηναϊκού, Τζέικομπ Νίστρουπ μίλησε αμέσως μετά το τέλος της αναμέτρησης στο ΟΑΚΑ κόντρα στην Μπράιτον. Οι δηλώσεις του Είμαι ικανοποιημένος. Πάθαμε ένα μικρό σοκ στο πρώτο μέρος από την ένταση που έπαιζε ο αντίπαλός μας, αλλά στο δεύτερο μέρος ανεβήκαμε και στα πρώτα 37′…",
-      "url": "https://prasinoforos.gr/nistroyp-to-paichnidi-me-ti-nortzelant-mas-kostise-tin-thesi-stin-oktada/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T22:20:10.000Z"
     },
     {
       "id": "957247fd6a98ce6c",
@@ -509,15 +527,6 @@
       "publishedAt": "2026-12-17T22:15:55.000Z"
     },
     {
-      "id": "e8df88dfc21e765c",
-      "sourceId": "prasinoforos",
-      "title": "Ο Παναθηναϊκός ξεπέρασε τα 7 εκατ. ευρώ έσοδα από το Conference League",
-      "summary": "Η ισοπαλία με την Μπράιτον δεν έφερε στον Παναθηναϊκό την απευθείας πρόκριση στους «16» του Conference League, ωστόσο η φετινή ευρωπαϊκή του πορεία έχει ήδη αποφέρει σημαντικά οικονομικά οφέλη.",
-      "url": "https://prasinoforos.gr/o-panathinaikos-xeperase-ta-7-ekat-eyro-esoda-apo-to-conference-league/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T22:15:08.000Z"
-    },
-    {
       "id": "b797977e32056471",
       "sourceId": "gazzetta",
       "title": "Πελίστρι: «Χαρούμενος για το γκολ μου, είναι ομαδική η προσπάθεια»",
@@ -527,24 +536,6 @@
       "publishedAt": "2026-12-17T22:12:12.000Z"
     },
     {
-      "id": "13a5dd619198c0e4",
-      "sourceId": "athletiko",
-      "title": "Η βαθμολογία της EuroLeague πριν τα ματς Ολυμπιακού και Παναθηναϊκού",
-      "summary": "Το πρώτο... πιάτο της 18ης αγωνιστικής της EuroLeague «σερβιρίστηκε» με τέσσερις συναρπαστικές αναμετρήσεις, το βράδυ της Πέμπτης 17/12, οι ...",
-      "url": "https://www.athletiko.gr/i-vathmologia-tis-euroleague-prin-ta-mats-olympiakoy-kai-panathinaikoy-123230",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/48/7201361.jpg?crop=2048,1151,0,107",
-      "publishedAt": "2026-12-17T22:10:00.000Z"
-    },
-    {
-      "id": "ea78a8bf22085d9d",
-      "sourceId": "prasinoforos",
-      "title": "Πελίστρι: «Δίκαιο αποτέλεσμα η ισοπαλία»",
-      "summary": "Ο Φακούντο Πελίστρι μίλησε αμέσως μετά το τέλος του παιχνιδιού του Παναθηναϊκού με τη Μπράιτον στο ΟΑΚΑ.",
-      "url": "https://prasinoforos.gr/pelistri-dikaio-apotelesma-i-isopalia/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T22:09:08.000Z"
-    },
-    {
       "id": "d423d85726d19a04",
       "sourceId": "monobala",
       "title": "Παναθηναϊκός: Πώς διαμορφώνεται το πρόγραμμα με τα play off του Conference",
@@ -552,15 +543,6 @@
       "url": "https://monobala.gr/panathinaikos-pos-diamorfonetai-to-programma-me-ta-play-off-tou-conference/",
       "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/5506713.jpg",
       "publishedAt": "2026-12-17T22:08:09.000Z"
-    },
-    {
-      "id": "9ebb0e6dd0074410",
-      "sourceId": "prasinoforos",
-      "title": "Oι πιθανοί αντίπαλοι στα playoffs του Conference League – Όλες οι ημερομηνίες",
-      "summary": "Ο Παναθηναϊκός τερμάτισε στη 13η θέση της League Phase του Conference League και έχει πλέον εικόνα για τις ομάδες που θα βρεθούν στο δρόμο του.",
-      "url": "https://prasinoforos.gr/oi-pithanoi-antipaloi-sta-playoffs-toy-conference-league-oles-oi-imerominies/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T22:02:50.000Z"
     },
     {
       "id": "c3a28846bd1fd101",
@@ -626,15 +608,6 @@
       "publishedAt": "2026-12-17T21:58:13.000Z"
     },
     {
-      "id": "bdc31d1e4f0d6de7",
-      "sourceId": "prasinoforos",
-      "title": "«Πάλεψε» σαν Panathinaikos!",
-      "summary": "Ο Παναθηναϊκός αναδείχτηκε ισόπαλος (1-1) με την Μπράιτον στα πλαίσια της 6ης αγωνιστικής της League Phase του Conference League. Οι «πράσινοι», έχοντας τη συμπαράσταση περίπου 50.000 φιλάθλων τους, βρέθηκαν πίσω στο σκορ από το γκολ του Μπάμπη Κωστούλα, όμως ανέβασαν την απόδοσή τους στο δεύτερο…",
-      "url": "https://prasinoforos.gr/palepse-san-panathinaikos/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T21:57:35.000Z"
-    },
-    {
       "id": "8b58e62a844125c2",
       "sourceId": "gazzetta",
       "title": "Παναθηναϊκός: Οι πιθανοί αντίπαλοι στα playoffs και στους «16»",
@@ -651,15 +624,6 @@
       "url": "https://monobala.gr/ta-esoda-tou-panathinaikou-sto-conference-league-meta-to-mats-me-tin-braiton/",
       "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/7212054-1.jpg",
       "publishedAt": "2026-12-17T21:56:40.000Z"
-    },
-    {
-      "id": "632b9be3c215e371",
-      "sourceId": "prasinoforos",
-      "title": "Η θέση του Παναθηναϊκού στη League Phase του Conference League",
-      "summary": "Η βαθμολογία της League Phase του UEFA Conference League μετά το ματς του Παναθηναϊκού για την 6η αγωνιστική.",
-      "url": "https://prasinoforos.gr/conference-league-i-thesi-toy-panathinaikoy-sti-league-phase/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T21:56:28.000Z"
     },
     {
       "id": "0868b93cb2a9f1fb",
@@ -905,24 +869,6 @@
       "publishedAt": "2026-12-17T20:00:56.000Z"
     },
     {
-      "id": "006dafdc18cdc8cd",
-      "sourceId": "prasinoforos",
-      "title": "Το μήνυμα των οργανωμένων οπαδών του Παναθηναϊκού προς τον Νίστρουπ!",
-      "summary": "Οι οργανωμένοι οπαδοί του Παναθηναϊκού έστειλαν μέσω πανό στο ΟΑΚΑ, το δικό τους μήνυμα προς τον Τζέικομπ Νίστρουπ. Μετά το τέλος του ματς με τον ΠΑΟΚ, ο Δανός τεχνικός στις δηλώσεις του είχε πει πως δεν του… καίγεται καρφί για το αν ο Παναθηναϊκός έπαιζε με 11 παίκτες έναντι 10 παικτών του ΠΑΟΚ,…",
-      "url": "https://prasinoforos.gr/to-minyma-ton-organomenon-opadon-toy-panathinaikoy-pros-ton-nistroyp/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T20:00:54.000Z"
-    },
-    {
-      "id": "9f911dd5b613b215",
-      "sourceId": "prasinoforos",
-      "title": "Η ενδεκάδα του Παναθηναϊκού κόντρα στην Μπράιτον",
-      "summary": "Δείτε τις επιλογές του Τζέικομπ Νίστρουπ για την αποψινή (17/12 22.00) αναμέτρηση του Παναθηναϊκού κόντρα στη Μπράιτον.",
-      "url": "https://prasinoforos.gr/i-endekada-toy-panathinaikoy-kontra-stin-mpraiton/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T19:24:06.000Z"
-    },
-    {
       "id": "4f4eb471fc8669b7",
       "sourceId": "gazzetta",
       "title": "Παναθηναϊκός: «Καταφέραμε και ολοκληρώσαμε την καταμέτρηση των καταγγελιών της κόκκινης ΚΑΕ! 96 κατά ημών και Γιαννακόπουλου»",
@@ -930,15 +876,6 @@
       "url": "https://www.gazzetta.gr/basketball/euroleague/2596073/panathinaikos-kataferame-kai-oloklirosame-tin-katametrisi-ton",
       "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-11/giannakopoulos.jpg?itok=pjEB0ktC",
       "publishedAt": "2026-12-17T19:18:34.000Z"
-    },
-    {
-      "id": "ab9b8e1bcda45c9e",
-      "sourceId": "prasinoforos",
-      "title": "Αιχμηρή ανακοίνωση – απάντηση του Παναθηναϊκού προς τον Ολυμπιακό",
-      "summary": "Η ΚΑΕ Παναθηναϊκός εξέδωσε ανακοίνωση με αιχμές κατά του Ολυμπιακού, κάνοντας λόγο για 96 καταγγελίες εναντίον της και του Δημήτρη Γιαννακόπουλου.",
-      "url": "https://prasinoforos.gr/aichmiri-anakoinosi-apantisi-toy-panathinaikoy-pros-ton-olympiako/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T19:18:01.000Z"
     },
     {
       "id": "6c51085148ef2b31",
@@ -1013,24 +950,6 @@
       "publishedAt": "2026-12-17T16:54:35.000Z"
     },
     {
-      "id": "2f0c8bfa7bc6f87b",
-      "sourceId": "gazzetta",
-      "title": "Κρις Τζόουνς: Βλέπει Ολυμπιακό και Παναθηναϊκό και αφηνιάζει, τα μεγάλα σόου του κόντρα στους «αιώνιους»",
-      "summary": "Ο Κρις Τζόουνς ήταν ο πρωταγωνιστής για τον Ερυθρό Αστέρα στη νίκη των Σέρβων επί του Παναθηναϊκού στο «T-Center», ωστόσο για τον Αμερικανό γκαρντ δεν ήταν η πρώτη φορά που... πληγώνει ελληνική ομάδα.",
-      "url": "https://www.gazzetta.gr/basketball/euroleague/2596042/kris-tzooyns-blepei-olympiako-kai-panathinaiko-kai-afiniazei-ta",
-      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/chris_jones_eurokinisi_0.jpg?itok=CYqo57AT",
-      "publishedAt": "2026-12-17T16:49:47.000Z"
-    },
-    {
-      "id": "14431d978c3c37f1",
-      "sourceId": "gazzetta",
-      "title": "Μπάγερν Μονάχου: Μέσα ο Λούτσιτς ενόψει Παναθηναϊκού",
-      "summary": "Στη διάθεση του Άντον Γκαβέλ θα είναι ο Βλάντιμιρ Λούτσιτς ενόψει του αυριανού αγώνα (18/12, 21:00, LIVE στο Gazzetta) της Μπάγερν Μονάχου με τον Παναθηναϊκό για την 18η αγωνιστική της EuroLeague.",
-      "url": "https://www.gazzetta.gr/basketball/euroleague/2596038/mpagern-monahoy-mesa-o-loytsits-enopsei-panathinaikoy",
-      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/lucic.jpg?itok=oYkwXSHM",
-      "publishedAt": "2026-12-17T16:32:15.000Z"
-    },
-    {
       "id": "0c0f7567009ddb9a",
       "sourceId": "monobala",
       "title": "Τι ξάφνιασε τον Άγγλο δημοσιογράφο πριν από το Παναθηναϊκός – Μπράιτον! Τα πέντε σημεία",
@@ -1038,15 +957,6 @@
       "url": "https://monobala.gr/ti-xafniase-ton-anglo-dimosiografo-prin-apo-to-panathinaikos-braiton-ta-pente-simeia/",
       "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/nistroup-4.jpg",
       "publishedAt": "2026-12-17T15:49:25.000Z"
-    },
-    {
-      "id": "5fae2fdf7d29cf07",
-      "sourceId": "gazzetta",
-      "title": "Παναθηναϊκός: Χαμός με τα εισιτήρια για το ματς με τη Μπράιτον, άνοιξε κι άλλη θύρα",
-      "summary": "Ο Παναθηναϊκός προχώρησε στο άνοιγμα μίας επιπλέον θύρας για να καλύψει τις ανάγκες των οπαδών του για τον αγώνα με τη Μπράιτον, με τον στόχο των 50.000 να μοιάζει κάτι παραπάνω από εφικτός.",
-      "url": "https://www.gazzetta.gr/football/europa-conference-league/2596025/panathinaikos-hamos-me-ta-eisitiria-gia-mats-me-ti",
-      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/panathinaikos_kosmos_intime_2.jpg?itok=Yf5KjBGn",
-      "publishedAt": "2026-12-17T15:43:32.000Z"
     },
     {
       "id": "fa5e8443240ed2aa",
@@ -1058,15 +968,6 @@
       "publishedAt": "2026-12-17T15:27:18.000Z"
     },
     {
-      "id": "6d3624672fafeea8",
-      "sourceId": "gazzetta",
-      "title": "Γκαβέλ: «Ο Παναθηναϊκός έχει ένα εξαιρετικό ρόστερ»",
-      "summary": "Οι δηλώσεις του Άντον Γκαβέλ ενόψει του αυριανού αγώνα (18/12, 21:00, LIVE στο Gazzetta) της Μπάγερν Μονάχου με τον Παναθηναϊκό για την 18η αγωνιστική της EuroLeague.",
-      "url": "https://www.gazzetta.gr/basketball/euroleague/2596003/gkabel-o-panathinaikos-ehei-ena-exairetiko-roster",
-      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/gavel.jpg?itok=lHMDuGVB",
-      "publishedAt": "2026-12-17T15:02:44.000Z"
-    },
-    {
       "id": "5c283923ea042e90",
       "sourceId": "monobala",
       "title": "«Στη λίστα του Παναθηναϊκού ο Αλ-Χαμλάουι» – Τι αναφέρουν οι Ρουμάνοι",
@@ -1074,15 +975,6 @@
       "url": "https://monobala.gr/sti-lista-tou-panathinaikou-o-al-chamlaoui-ti-anaferoun-oi-roumanoi/",
       "imageUrl": "https://monobala.gr/wp-content/uploads/2026/11/al-hamlawi.jpg",
       "publishedAt": "2026-12-17T14:57:23.000Z"
-    },
-    {
-      "id": "737825a55f731020",
-      "sourceId": "gazzetta",
-      "title": "Ναν: «Δουλειά της αρχικής πεντάδας να δίνει τον τόνο στην επίθεση»",
-      "summary": "Οι δηλώσεις του Κέντρικ Ναν ενόψει του αυριανού αγώνα του Παναθηναϊκού (18/12, 21:00, LIVE στο Gazzetta) με την Μπάγερν στο Μόναχο για την 18η αγωνιστική της EuroLeague.",
-      "url": "https://www.gazzetta.gr/basketball/euroleague/2595994/nan-prepei-na-epanerthoyme-stis-nikes",
-      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/nunn_1.jpg?itok=fYl0_ELX",
-      "publishedAt": "2026-12-17T14:37:32.000Z"
     },
     {
       "id": "0da87d6e230a92f7",
@@ -1146,42 +1038,6 @@
       "url": "https://monobala.gr/kostoulas-giati-den-egine-sybaiktis-me-konstantelia-kai-karetsa-i-apokalypsi-gia-ton-olybiako/",
       "imageUrl": "https://monobala.gr/wp-content/uploads/2026/05/kostoulas-1.jpg",
       "publishedAt": "2026-12-17T09:35:10.000Z"
-    },
-    {
-      "id": "c7846a70446a994d",
-      "sourceId": "monobala",
-      "title": "Ο παίκτης που μπορεί να κάνει τη ζημιά στον Παναθηναϊκό – Τα έξι γκολ και οι ασίστ του Οσμάν!",
-      "summary": "«Μου αρέσει πολύ να παίζω μαζί του. Μιλάμε αρκετά και εκείνος ακούει πολύ»",
-      "url": "https://monobala.gr/o-paiktis-pou-borei-na-kanei-ti-zimia-ston-panathinaiko-ta-exi-gkol-kai-oi-asist-tou-osman/",
-      "imageUrl": "https://monobala.gr/wp-content/uploads/2026/10/brighton-1.jpg",
-      "publishedAt": "2026-12-17T09:13:48.000Z"
-    },
-    {
-      "id": "760bb504417eaf77",
-      "sourceId": "monobala",
-      "title": "Παναθηναϊκός: Θέλει να πάει κόντρα στην παράδοση με τις αγγλικές ομάδες",
-      "summary": "Ο Παναθηναϊκός δεν τα πάει καλά με ομάδες από το Νησί",
-      "url": "https://monobala.gr/panathinaikos-thelei-na-paei-kontra-stin-paradosi-me-tis-anglikes-omades/",
-      "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/panathinaikos-11.jpg",
-      "publishedAt": "2026-12-17T07:52:08.000Z"
-    },
-    {
-      "id": "cd936ded0ce2cefc",
-      "sourceId": "monobala",
-      "title": "Πού θα δείτε το Παναθηναϊκός – Μπράιτον",
-      "summary": "Από ποιο κανάλι θα παρακολουθήσετε την αναμέτρηση Παναθηναϊκός - Μπράιτον για το Conference League και ποια είναι η ώρα έναρξης του",
-      "url": "https://monobala.gr/pou-tha-deite-to-panathinaikos-braiton/",
-      "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/panathinaikos-5-1.jpg",
-      "publishedAt": "2026-12-17T00:05:10.000Z"
-    },
-    {
-      "id": "842058d831badb3d",
-      "sourceId": "monobala",
-      "title": "Παναθηναϊκός: Πώς η νίκη με την Μπράιτον του φτιάχνει το μέλλον – Τα έσοδα και η ευρωπαϊκή «εκτόξευση»",
-      "summary": "Παιχνίδι με ιδιαίτερη σημασία για το «τριφύλλι»",
-      "url": "https://monobala.gr/panathinaikos-pos-i-niki-me-tin-braiton-tou-ftiachnei-to-mellon-ta-esoda-kai-i-evropaiki-ektoxefsi/",
-      "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/Panathinaikos-panigiriki-1.jpg",
-      "publishedAt": "2026-12-16T21:15:57.000Z"
     }
   ]
 }
