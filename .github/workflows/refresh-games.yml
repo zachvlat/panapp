@@ -1,6 +1,6 @@
 name: Refresh fixtures
 
-# The app reads assets/games.json from master, so this commit is the whole release.
+# The app reads assets/games.json from main, so this commit is the whole release.
 # If any source fails the script exits 1, the old file stays and the run shows as failed.
 on:
   schedule:
@@ -19,7 +19,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: master
+          ref: main
       - uses: actions/setup-node@v4
         with:
           node-version: 24
