@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "generatedAt": "2026-12-17T11:33:59.658Z",
+  "generatedAt": "2026-12-18T10:24:50.894Z",
   "generator": "scripts/build-games.mjs",
   "notice": "Generated file — do not edit by hand. Run `node scripts/build-games.mjs` to refresh.",
   "sources": [
@@ -13,7 +13,7 @@
     {
       "id": "gazzetta-gr",
       "name": "Gazzetta.gr (πρόγραμμα ΠΑΕ)",
-      "games": 13,
+      "games": 12,
       "ok": true
     },
     {
@@ -967,25 +967,28 @@
       }
     },
     {
-      "id": "football-2026-12-17-h-x",
+      "id": "football-2026-12-17-h-brighton",
       "order": 39,
       "department": "football",
       "sport": "football",
       "squad": "men",
       "club": "PAE",
       "competition": "Conference League",
-      "round": null,
+      "round": "League Phase",
       "home": true,
-      "opponent": "Μπράιτον",
+      "opponent": "Brighton",
       "venue": "Ολυμπιακό Στάδιο Αθηνών «Σπύρος Λούης» (ΟΑΚΑ)",
       "start": "2026-12-17T22:00",
       "timeConfirmed": true,
-      "status": "scheduled",
-      "score": null,
+      "status": "played",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
       "conflict": false,
       "source": {
-        "id": "gazzetta-gr",
-        "url": "https://www.gazzetta.gr/football/conference-league/live-panathinaikos-mpraiton-17-12-2026"
+        "id": "uefa-v5",
+        "url": "https://match.uefa.com/v5/matches?matchId=2050406"
       }
     },
     {
