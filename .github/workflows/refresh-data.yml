@@ -1,6 +1,6 @@
 name: Refresh news and rosters
 
-# The app reads these JSON files straight from master, so these commits are the release.
+# The app reads these JSON files straight from main, so these commits are the release.
 # If a source fails, the generator keeps the old file for that source and the run fails.
 on:
   schedule:
@@ -19,7 +19,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: master
+          ref: main
       - uses: actions/setup-node@v4
         with:
           node-version: 24
