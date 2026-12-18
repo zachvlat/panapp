@@ -11,6 +11,22 @@
     <string name="section_calendar">Πρόγραμμα</string>
     <string name="section_about">Σχετικά</string>
 
+    <string name="home_next_games">Επόμενοι αγώνες</string>
+    <string name="home_today_news">Νέα της ημέρας</string>
+    <string name="home_no_game">Δεν υπάρχει προγραμματισμένος αγώνας</string>
+    <string name="home_no_news">Δεν υπάρχουν νέα σήμερα</string>
+
+    <string name="standings_football">Ποδόσφαιρο</string>
+    <string name="standings_basketball">Μπάσκετ</string>
+    <string name="standings_rank">#</string>
+    <string name="standings_team">Ομάδα</string>
+    <string name="standings_played">Αγ.</string>
+    <string name="standings_wins">Ν</string>
+    <string name="standings_draws">Ι</string>
+    <string name="standings_losses">Η</string>
+    <string name="standings_points">Β</string>
+    <string name="standings_empty">Δεν υπάρχουν βαθμολογίες</string>
+
     <string name="error_loading">Δεν ήταν δυνατή η φόρτωση</string>
     <string name="retry">Δοκιμάστε ξανά</string>
     <string name="refresh">Ανανέωση</string>
@@ -131,9 +147,9 @@
     <string name="no_calendar_app">Δεν βρέθηκε εφαρμογή ημερολογίου</string>
     <string name="open_map">Χάρτης</string>
     <string name="open_match_page">Σελίδα αγώνα</string>
-    <string name="club_pae">ΠΑΕ</string>
-    <string name="club_kae">ΚΑΕ</string>
-    <string name="club_ao">Α.Ο.</string>
+    <string name="club_pae">Παναθηναϊκός</string>
+    <string name="club_kae">Παναθηναϊκός</string>
+    <string name="club_ao">Παναθηναϊκός</string>
     <string name="squad_men">Ανδρών</string>
     <string name="squad_women">Γυναικών</string>
     <string name="sport_amateur">Ερασιτέχνης</string>

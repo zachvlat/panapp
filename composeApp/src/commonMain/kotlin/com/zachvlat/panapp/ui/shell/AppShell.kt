@@ -51,10 +51,11 @@ import com.zachvlat.panapp.resources.back
 import com.zachvlat.panapp.resources.crest
 import com.zachvlat.panapp.resources.ic_back
 import com.zachvlat.panapp.ui.about.AboutScreen
-import com.zachvlat.panapp.ui.components.ComingSoon
 import com.zachvlat.panapp.ui.fixtures.FixturesScreen
+import com.zachvlat.panapp.ui.home.HomeScreen
 import com.zachvlat.panapp.ui.news.NewsScreen
 import com.zachvlat.panapp.ui.roster.RosterScreen
+import com.zachvlat.panapp.ui.standings.StandingsScreen
 import org.jetbrains.compose.resources.painterResource
 import org.jetbrains.compose.resources.stringResource
 
@@ -77,10 +78,18 @@ fun AppShell(onNavReady: suspend (NavController) -> Unit) {
     // Each screen starts at its own scroll position, so the bar must be visible again.
     LaunchedEffect(current) { scrollBehavior.state.heightOffset = 0f }
 
-    fun openTab(section: Section) = navController.navigate(section.route) {
-        popUpTo(navController.graph.findStartDestination().id) { saveState = true }
-        launchSingleTop = true
-        restoreState = true
+    fun openTab(section: Section) {
+        // Home is the start destination: its saved state is whatever was popped above it
+        // (About, or the last tab), so restoring it would reopen that screen. Just go back to it.
+        if (section == Section.Home) {
+            navController.popBackStack<Route.Home>(inclusive = false)
+            return
+        }
+        navController.navigate(section.route) {
+            popUpTo(navController.graph.findStartDestination().id) { saveState = true }
+            launchSingleTop = true
+            restoreState = true
+        }
     }
 
     Row(Modifier.fillMaxSize()) {
@@ -118,10 +127,10 @@ fun AppShell(onNavReady: suspend (NavController) -> Unit) {
                 contentAlignment = Alignment.TopCenter,
             ) {
                 NavHost(navController, Route.Home, Modifier.widthIn(max = CONTENT_MAX_WIDTH)) {
-                    composable<Route.Home> { ComingSoon() }
+                    composable<Route.Home> { HomeScreen() }
                     composable<Route.News> { NewsScreen() }
                     composable<Route.Roster> { RosterScreen() }
-                    composable<Route.Standings> { ComingSoon() }
+                    composable<Route.Standings> { StandingsScreen() }
                     composable<Route.Calendar> { FixturesScreen() }
                     composable<Route.About> { AboutScreen() }
                 }

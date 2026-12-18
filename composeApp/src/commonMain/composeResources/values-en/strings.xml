@@ -11,6 +11,22 @@
     <string name="section_calendar">Fixtures</string>
     <string name="section_about">About</string>
 
+    <string name="home_next_games">Next games</string>
+    <string name="home_today_news">Today's news</string>
+    <string name="home_no_game">No game scheduled</string>
+    <string name="home_no_news">No news today</string>
+
+    <string name="standings_football">Football</string>
+    <string name="standings_basketball">Basketball</string>
+    <string name="standings_rank">#</string>
+    <string name="standings_team">Team</string>
+    <string name="standings_played">Pld</string>
+    <string name="standings_wins">W</string>
+    <string name="standings_draws">D</string>
+    <string name="standings_losses">L</string>
+    <string name="standings_points">Pts</string>
+    <string name="standings_empty">No standings available</string>
+
     <string name="error_loading">Could not load</string>
     <string name="retry">Try again</string>
     <string name="refresh">Refresh</string>
@@ -131,9 +147,9 @@
     <string name="no_calendar_app">No calendar app found</string>
     <string name="open_map">Map</string>
     <string name="open_match_page">Match page</string>
-    <string name="club_pae">Football club (PAE)</string>
-    <string name="club_kae">Basketball club (KAE)</string>
-    <string name="club_ao">Amateur club (AO)</string>
+    <string name="club_pae">Panathinaikos</string>
+    <string name="club_kae">Panathinaikos</string>
+    <string name="club_ao">Panathinaikos</string>
     <string name="squad_men">Men</string>
     <string name="squad_women">Women</string>
     <string name="sport_amateur">Amateur</string>

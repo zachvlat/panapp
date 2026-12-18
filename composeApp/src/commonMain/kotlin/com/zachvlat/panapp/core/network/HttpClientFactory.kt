@@ -6,6 +6,7 @@ import io.ktor.client.engine.HttpClientEngine
 import io.ktor.client.plugins.HttpRequestRetry
 import io.ktor.client.plugins.HttpTimeout
 import io.ktor.client.plugins.contentnegotiation.ContentNegotiation
+import io.ktor.http.ContentType
 import io.ktor.serialization.kotlinx.json.json
 import kotlinx.serialization.ExperimentalSerializationApi
 import kotlinx.serialization.json.Json
@@ -21,7 +22,11 @@ val AppJson = Json {
 fun createHttpClient(engine: HttpClientEngine? = null): HttpClient {
     val config: HttpClientConfig<*>.() -> Unit = {
         expectSuccess = true
-        install(ContentNegotiation) { json(AppJson) }
+        install(ContentNegotiation) {
+            json(AppJson)
+            // raw.githubusercontent.com serves JSON as text/plain.
+            json(AppJson, ContentType.Text.Plain)
+        }
         install(HttpTimeout) { requestTimeoutMillis = 15_000 }
         install(HttpRequestRetry) { retryOnException(maxRetries = 1) }
     }

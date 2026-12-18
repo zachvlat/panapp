@@ -21,9 +21,10 @@ The earlier Expo app is on the `legacy-expo` branch.
 ## Data
 
 There is no server. The app reads `assets/news.json`, `assets/roster.json` and `assets/games.json`
-from `raw.githubusercontent.com/zachvlat/panapp/master/assets/`. GitHub Actions regenerate them
-from the news feeds, roster JSONs and fixture sources, commit the result to `master`, and check the
+from `raw.githubusercontent.com/zachvlat/panapp/main/assets/`. GitHub Actions regenerate them
+from the news feeds, roster JSONs and fixture sources, commit the result to `main`, and check the
 files before committing. News is therefore up to two hours old; refresh re-reads the committed file.
+Standings reads Gazzetta's football and Euroleague feeds directly; both allow browser CORS.
 
 For local generation you need Node.js 24:
 

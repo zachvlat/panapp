@@ -75,9 +75,9 @@ import org.jetbrains.compose.resources.painterResource
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.viewmodel.koinViewModel
 
-private val GAP = 12.dp
-private val CARD_MIN_WIDTH = 140.dp
-private const val PHOTO_RATIO = 3f / 4f
+private val GAP = 8.dp
+private val CARD_MIN_WIDTH = 112.dp
+private const val PHOTO_RATIO = 1f
 
 private val sports = listOf(
     "football" to Res.string.sport_football,
@@ -235,19 +235,19 @@ private fun PlayerCard(player: Player, onClick: () -> Unit) = Card(
         PlayerPhoto(player, Modifier.fillMaxWidth().aspectRatio(PHOTO_RATIO))
         if (player.photoUrl != null && player.number != null) {
             Surface(
-                Modifier.align(Alignment.BottomStart).padding(8.dp),
+                Modifier.align(Alignment.BottomStart).padding(6.dp),
                 shape = MaterialTheme.shapes.small,
                 color = MaterialTheme.colorScheme.primary,
             ) {
                 Text(
                     player.number.toString(),
-                    Modifier.padding(horizontal = 10.dp, vertical = 2.dp),
-                    style = MaterialTheme.typography.titleLarge,
+                    Modifier.padding(horizontal = 8.dp, vertical = 1.dp),
+                    style = MaterialTheme.typography.titleMedium,
                 )
             }
         }
     }
-    Column(Modifier.padding(12.dp)) {
+    Column(Modifier.padding(8.dp)) {
         // Always two lines high, so the cards of a row match.
         Text(
             player.displayName(),
@@ -279,5 +279,5 @@ private fun RosterSkeleton() = LazyVerticalGrid(
     verticalArrangement = Arrangement.spacedBy(GAP),
     userScrollEnabled = false,
 ) {
-    items(12) { Skeleton(Modifier.fillMaxWidth().aspectRatio(0.6f)) }
+    items(12) { Skeleton(Modifier.fillMaxWidth().aspectRatio(PHOTO_RATIO)) }
 }

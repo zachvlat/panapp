@@ -21,10 +21,10 @@ android {
 
     buildTypes {
         debug {
-            buildConfigField("String", "DATA_URL", "\"https://raw.githubusercontent.com/zachvlat/panapp/master/assets\"")
+            buildConfigField("String", "DATA_URL", "\"https://raw.githubusercontent.com/zachvlat/panapp/main/assets\"")
         }
         release {
-            buildConfigField("String", "DATA_URL", "\"https://raw.githubusercontent.com/zachvlat/panapp/master/assets\"")
+            buildConfigField("String", "DATA_URL", "\"https://raw.githubusercontent.com/zachvlat/panapp/main/assets\"")
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"))

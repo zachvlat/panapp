@@ -13,7 +13,7 @@ import kotlin.js.ExperimentalWasmJsInterop
 
 @OptIn(ExperimentalComposeUiApi::class)
 fun main() {
-    initKoin(ApiConfig("https://raw.githubusercontent.com/zachvlat/panapp/master/assets"))
+    initKoin(ApiConfig("https://raw.githubusercontent.com/zachvlat/panapp/main/assets"))
     ComposeViewport { App(onNavReady = ::bindAddressBar) }
 }
 

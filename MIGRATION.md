@@ -10,7 +10,7 @@ Source: `master` at `eee9181`. Endpoints were probed on 2026-12-17.
 | # | Topic | Decision |
 |---|---|---|
 | D1 | Navigation (the spec's drawer does not exist in the app) | Bottom bar on phones, rail on medium, permanent side menu on desktop. All 5 sections stay; About opens from a top-bar icon. |
-| D2 | Home and Standings (missing from the spec) | Keep both, still `ComingSoon`. Data would come from the Gazzetta JSON in §2.2. |
+| D2 | Home and Standings (missing from the spec) | Home shows a football/basketball next-game carousel from `games.json` and today's articles from `news.json`. Standings reads Gazzetta's football (2186) and Euroleague (151) feeds directly; both CORS-safe. |
 | D3 | Basketball roster (missing from the spec) | Keep both sports. Players have a `sport` field. |
 | D4 | The spec's fixtures URL returns 404 | Use our own `scripts/build-games.mjs` output. |
 | D5 | Fixtures only updated with an app release | A daily GitHub Action refreshes `assets/games.json` on `master`; the app fetches the raw file directly. |
@@ -142,7 +142,7 @@ The old Expo web build had no proxy: `/api/news` returned 404, so only CORS-safe
 
 - One GitHub Action (`refresh-data.yml`, every 2 hours plus manual run) runs `build:news` and `build:roster`; `refresh-games.yml` still updates `games.json` daily.
 - Each generator writes `assets/news.json`, `assets/roster.json` and `assets/games.json` into the repo. `test-data.mjs` checks the files before the Action commits them.
-- Android and web fetch `https://raw.githubusercontent.com/zachvlat/panapp/master/assets/<name>.json` (raw.githubusercontent.com allows CORS `*`). No client-side RSS parsing, no image rewriting endpoint, no third-party service.
+- Android and web fetch `https://raw.githubusercontent.com/zachvlat/panapp/main/assets/<name>.json` (raw.githubusercontent.com allows CORS `*`). No client-side RSS parsing, no image rewriting endpoint, no third-party service.
 - Feeds without CORS (SDNA, Athletiko, Monobala, Prasinoforos) are read by the Action instead of the browser. Gazzetta's SDNA-hosted images may still fail on web; those articles keep the placeholder.
 - **Consequence:** news is only as fresh as the Action (max 2 hours old), and pull-to-refresh re-reads the same committed file rather than fetching live RSS. The generated files must be committed to `master` for the released app to work.
 
