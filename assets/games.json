@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "generatedAt": "2026-12-18T10:24:50.894Z",
+  "generatedAt": "2026-12-18T13:44:42.203Z",
   "generator": "scripts/build-games.mjs",
   "notice": "Generated file — do not edit by hand. Run `node scripts/build-games.mjs` to refresh.",
   "sources": [
@@ -1032,7 +1032,7 @@
       "conflict": false,
       "source": {
         "id": "gazzetta-gr",
-        "url": "https://www.gazzetta.gr/football/super-league/live-panathinaikos-iraklis-20-12-2026"
+        "url": "https://www.gazzetta.gr/football/stoiximan-super-league/live-panathinaikos-iraklis-20-12-2026"
       }
     },
     {
@@ -1120,7 +1120,7 @@
       "conflict": false,
       "source": {
         "id": "gazzetta-gr",
-        "url": "https://www.gazzetta.gr/football/super-league/live-asteras-tripolis-panathinaikos-10-01-2027"
+        "url": "https://www.gazzetta.gr/football/stoiximan-super-league/live-asteras-tripolis-panathinaikos-10-01-2027"
       }
     },
     {
@@ -1186,7 +1186,7 @@
       "conflict": false,
       "source": {
         "id": "gazzetta-gr",
-        "url": "https://www.gazzetta.gr/football/super-league/live-ofi-panathinaikos-16-01-2027"
+        "url": "https://www.gazzetta.gr/football/stoiximan-super-league/live-ofi-panathinaikos-16-01-2027"
       }
     },
     {
@@ -1230,7 +1230,7 @@
       "conflict": false,
       "source": {
         "id": "gazzetta-gr",
-        "url": "https://www.gazzetta.gr/football/super-league/live-panathinaikos-atromitos-athinvn-23-01-2027"
+        "url": "https://www.gazzetta.gr/football/stoiximan-super-league/live-panathinaikos-atromitos-athinvn-23-01-2027"
       }
     },
     {
@@ -1274,7 +1274,7 @@
       "conflict": false,
       "source": {
         "id": "gazzetta-gr",
-        "url": "https://www.gazzetta.gr/football/super-league/live-panathinaikos-olympiakos-30-01-2027"
+        "url": "https://www.gazzetta.gr/football/stoiximan-super-league/live-panathinaikos-olympiakos-30-01-2027"
       }
     },
     {
@@ -1340,7 +1340,7 @@
       "conflict": false,
       "source": {
         "id": "gazzetta-gr",
-        "url": "https://www.gazzetta.gr/football/super-league/live-aris-panathinaikos-06-02-2027"
+        "url": "https://www.gazzetta.gr/football/stoiximan-super-league/live-aris-panathinaikos-06-02-2027"
       }
     },
     {
@@ -1384,7 +1384,7 @@
       "conflict": false,
       "source": {
         "id": "gazzetta-gr",
-        "url": "https://www.gazzetta.gr/football/super-league/live-panathinaikos-kalamata-13-02-2027"
+        "url": "https://www.gazzetta.gr/football/stoiximan-super-league/live-panathinaikos-kalamata-13-02-2027"
       }
     },
     {
@@ -1406,7 +1406,7 @@
       "conflict": false,
       "source": {
         "id": "gazzetta-gr",
-        "url": "https://www.gazzetta.gr/football/super-league/live-panaitolikos-panathinaikos-20-02-2027"
+        "url": "https://www.gazzetta.gr/football/stoiximan-super-league/live-panaitolikos-panathinaikos-20-02-2027"
       }
     },
     {
@@ -1428,7 +1428,7 @@
       "conflict": false,
       "source": {
         "id": "gazzetta-gr",
-        "url": "https://www.gazzetta.gr/football/super-league/live-panathinaikos-volos-elabet-27-02-2027"
+        "url": "https://www.gazzetta.gr/football/stoiximan-super-league/live-panathinaikos-volos-elabet-27-02-2027"
       }
     },
     {
@@ -1472,7 +1472,7 @@
       "conflict": false,
       "source": {
         "id": "gazzetta-gr",
-        "url": "https://www.gazzetta.gr/football/super-league/live-kifisia-panathinaikos-06-03-2027"
+        "url": "https://www.gazzetta.gr/football/stoiximan-super-league/live-kifisia-panathinaikos-06-03-2027"
       }
     },
     {
@@ -1538,7 +1538,7 @@
       "conflict": false,
       "source": {
         "id": "gazzetta-gr",
-        "url": "https://www.gazzetta.gr/football/super-league/live-panathinaikos-levadeiakos-13-03-2027"
+        "url": "https://www.gazzetta.gr/football/stoiximan-super-league/live-panathinaikos-levadeiakos-13-03-2027"
       }
     },
     {
@@ -1582,7 +1582,7 @@
       "conflict": false,
       "source": {
         "id": "gazzetta-gr",
-        "url": "https://www.gazzetta.gr/football/super-league/live-aek-panathinaikos-20-03-2027"
+        "url": "https://www.gazzetta.gr/football/stoiximan-super-league/live-aek-panathinaikos-20-03-2027"
       }
     },
     {
