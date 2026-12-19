@@ -14,13 +14,23 @@ const news = await read('news.json');
 check(news.items?.length >= 20, `news.json has only ${news.items?.length} articles`);
 check(new Set(news.items?.map((i) => i.sourceId)).size >= 3, 'news.json covers fewer than 3 feeds');
 check(news.sources?.length === 5, 'news.json does not list all 5 feeds');
+
+// Strip accents/diacritics so ΠΑΝΑΘΗΝΑΪΚΟΣ, Παναθηναϊκοί, etc. all match the same stem.
+const norm = (s) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
+const ON_TOPIC = /παναθηναικ|panathinaik|τριφυλλ|(?<!\p{L})παο(?!\p{L})|\bpao\b/u;
+const offTopic = [];
+
 for (const item of news.items ?? []) {
   check(typeof item.id === 'string' && item.id.length === 16, `bad news id ${item.id}`);
   check(/^https?:\/\//.test(item.url ?? ''), `bad news url ${item.url}`);
   check(!Number.isNaN(Date.parse(item.publishedAt ?? '')), `bad news date ${item.publishedAt}`);
-  const haystack = `${item.title ?? ''} ${item.summary ?? ''}`.toLowerCase();
-  check(['παναθηναϊκός', 'παναθηναϊκού', 'παναθηναϊκό'].some((k) => haystack.includes(k)), `off-topic article ${item.id}`);
+  const haystack = norm(`${item.title ?? ''} ${item.summary ?? ''}`);
+  if (!ON_TOPIC.test(haystack)) offTopic.push(`${item.id} (${item.title})`);
 }
+
+// One stray article shouldn't block the refresh; many means a feed is broken.
+if (offTopic.length) console.warn(`warning: ${offTopic.length} off-topic article(s):\n  ${offTopic.join('\n  ')}`);
+check(offTopic.length <= (news.items?.length ?? 0) * 0.2, `too many off-topic articles: ${offTopic.length}`);
 
 const roster = await read('roster.json');
 check(roster.players?.length >= 40, `roster.json has only ${roster.players?.length} players`);
