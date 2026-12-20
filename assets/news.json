@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T21:41:43.697Z",
+  "generatedAt": "2026-12-20T00:00:28.113Z",
   "generator": "scripts/build-news.mjs",
   "notice": "Generated file. Do not edit by hand; run the build:news npm script to refresh.",
   "sources": [
@@ -21,7 +21,7 @@
       "id": "athletiko",
       "name": "Athletiko",
       "url": "https://www.athletiko.gr",
-      "items": 10,
+      "items": 11,
       "ok": true
     },
     {
@@ -41,6 +41,33 @@
   ],
   "items": [
     {
+      "id": "0dc778dfd0e20999",
+      "sourceId": "sdna",
+      "title": "Αλλος ένας τελικός χωρίς ανάσα, ανάγκη να μιλήσει το ΟΑΚΑ!",
+      "summary": "O Tάσος Νικολογιάννης γράφει για τον τελευταίο τελικό του 2026 για τον Παναθηναϊκό, στην μάχη του πρωταθλήματος , τον κόσμο που πρέπει να πάει στο...",
+      "url": "https://www.sdna.gr/podosfairo/1498350_allos-enas-telikos-horis-anasa-anagki-na-milisei-oaka",
+      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/paofc1.jpg?itok=nN4o07gj",
+      "publishedAt": "2026-12-19T21:58:00.000Z"
+    },
+    {
+      "id": "627c3c81e4854342",
+      "sourceId": "athletiko",
+      "title": "Το κέρδος των 8,4 εκατ. ευρώ και το μεγάλο upgrade του Παναθηναϊκού στο UEFA Club Ranking",
+      "summary": "Το τέλος της πορείας του Παναθηναϊκού στην φετινή League Phase του Conference League που σφραγίστηκε με το 1-1 απέναντι στην Μπράιτον, αν και δεν ...",
+      "url": "https://www.athletiko.gr/to-kerdos-ton-8-4-ekat-eyro-kai-to-megalo-upgrade-toy-panathinaikoy-sto-uefa-club-ranking-123507",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/5506642.jpg?crop=2048,1152,0,0",
+      "publishedAt": "2026-12-19T21:45:00.000Z"
+    },
+    {
+      "id": "bd0b47dd13ff6596",
+      "sourceId": "sdna",
+      "title": "Ενδιαφέρον Παναθηναϊκού για Τσερνίκοφ - Οι Ρώσοι βάζουν στο κάδρο και την ΑΕΚ",
+      "summary": "Σε μεταγραφικό σενάριο εμπλέκει τον Παναθηναϊκό και την ΑΕΚ δημοσίευμα από την Ρωσία, που αναφέρει ότι οι δύο ομάδες ενδιαφέρονται για τον 26χρονο...",
+      "url": "https://www.sdna.gr/podosfairo/1498480_endiaferon-panathinaikoy-gia-tsernikof-oi-rosoi-bazoyn-sto-kadro-kai-tin-aek",
+      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/befunky-photo---2026-12-19t223_224731%5B1%5D.jpg?itok=zL64YMKe",
+      "publishedAt": "2026-12-19T21:43:00.000Z"
+    },
+    {
       "id": "ec414c9de1e0c128",
       "sourceId": "athletiko",
       "title": "Επέστρεψαν στην αποστολή του Ηρακλή για Παναθηναϊκό οι μέχρι πρότινος «κομμένοι» Σίλβα και Νιζέτ",
@@ -57,15 +84,6 @@
       "url": "https://www.gazzetta.gr/football/superleague/2596695/alexantr-tsernikof-o-panathinaikos-ehei-koryfaio-stoho-ton-roso-haf",
       "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/chernikov.jpg?itok=kyICpnbx",
       "publishedAt": "2026-12-19T21:12:08.000Z"
-    },
-    {
-      "id": "2d45d0d878188e43",
-      "sourceId": "sdna",
-      "title": "Εύκολο βράδυ για τον Παναθηναϊκό με διαφορά 24 τερμάτων",
-      "summary": "Η ομάδα πόλο ανδρών του Παναθηναϊκού επικράτησε 30-6 της Γλυφάδας στο πλαίσιο της 13ης αγωνιστικής του πρωταθλήματος.",
-      "url": "https://www.sdna.gr/polo/1498473_eykolo-brady-gia-ton-panathinaiko-me-diafora-24-termaton",
-      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/5510914-1%5B1%5D.jpg?itok=WTz8WbT3",
-      "publishedAt": "2026-12-19T21:02:00.000Z"
     },
     {
       "id": "0c410d9933538cfe",
@@ -93,15 +111,6 @@
       "url": "https://www.gazzetta.gr/polo/a1-andron/2596679/o-panathinaikos-ehase-tin-eykairia-na-parei-rekor-apo-ton-olympiako",
       "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/panathinaikos_13.jpg?itok=INbQEw7o",
       "publishedAt": "2026-12-19T20:16:10.000Z"
-    },
-    {
-      "id": "8950e5530562b2fc",
-      "sourceId": "sdna",
-      "title": "Ο Χέινς πήρε πάνω του τον Ολυμπιακό και του έδωσε τη νίκη επί της Κηφισιάς με 3-0",
-      "summary": "Οι ερυθρόλευκοι με τον Αμερικανό διαγώνιο σε μεγάλα κέφια πήραν μια εύκολη νίκη και ετοιμάζονται για τον τελικό της Τρίτης κόντρα στον Παναθηναϊκό",
-      "url": "https://www.sdna.gr/taxonomy/term/1498449_o-heins-pire-pano-toy-ton-olympiako-kai-toy-edose-ti-niki-epi-tis-kifisias-me",
-      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/5510791.jpg?itok=yOaxXSQ8",
-      "publishedAt": "2026-12-19T20:15:06.000Z"
     },
     {
       "id": "d43322f79a31f1c1",
