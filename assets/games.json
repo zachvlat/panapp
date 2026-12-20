@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "generatedAt": "2026-12-20T10:48:14.630Z",
+  "generatedAt": "2026-12-20T16:07:24.774Z",
   "generator": "scripts/build-games.mjs",
   "notice": "Generated file — do not edit by hand. Run `node scripts/build-games.mjs` to refresh.",
   "sources": [
@@ -1030,12 +1030,15 @@
       "venue": "Ολυμπιακό Στάδιο Αθηνών «Σπύρος Λούης» (ΟΑΚΑ)",
       "start": "2026-12-20T17:30",
       "timeConfirmed": true,
-      "status": "scheduled",
-      "score": null,
+      "status": "played",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
       "conflict": false,
       "source": {
         "id": "gazzetta-gr",
-        "url": "https://www.gazzetta.gr/football/stoiximan-super-league/live-panathinaikos-iraklis-20-12-2026"
+        "url": "https://www.gazzetta.gr/football/stoiximan-super-league/live-panathinaikos-iraklis-perigrafi-20-12-2026"
       }
     },
     {
