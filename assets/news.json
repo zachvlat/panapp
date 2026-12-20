@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T00:00:28.113Z",
+  "generatedAt": "2026-12-20T04:54:23.708Z",
   "generator": "scripts/build-news.mjs",
   "notice": "Generated file. Do not edit by hand; run the build:news npm script to refresh.",
   "sources": [
@@ -14,7 +14,7 @@
       "id": "sdna",
       "name": "SDNA",
       "url": "https://www.sdna.gr",
-      "items": 2,
+      "items": 0,
       "ok": true
     },
     {
@@ -41,13 +41,13 @@
   ],
   "items": [
     {
-      "id": "0dc778dfd0e20999",
-      "sourceId": "sdna",
-      "title": "Αλλος ένας τελικός χωρίς ανάσα, ανάγκη να μιλήσει το ΟΑΚΑ!",
-      "summary": "O Tάσος Νικολογιάννης γράφει για τον τελευταίο τελικό του 2026 για τον Παναθηναϊκό, στην μάχη του πρωταθλήματος , τον κόσμο που πρέπει να πάει στο...",
-      "url": "https://www.sdna.gr/podosfairo/1498350_allos-enas-telikos-horis-anasa-anagki-na-milisei-oaka",
-      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/paofc1.jpg?itok=nN4o07gj",
-      "publishedAt": "2026-12-19T21:58:00.000Z"
+      "id": "fcbc955acbfb7976",
+      "sourceId": "monobala",
+      "title": "Πού θα δείτε το Παναθηναϊκός – Ηρακλής",
+      "summary": "Η ώρα και το κανάλι της αναμέτρησης",
+      "url": "https://monobala.gr/pou-tha-deite-to-panathinaikos-iraklis/",
+      "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/PANATHINAIKOS-IRAKLIS.jpg",
+      "publishedAt": "2026-12-20T00:25:01.000Z"
     },
     {
       "id": "627c3c81e4854342",
@@ -57,15 +57,6 @@
       "url": "https://www.athletiko.gr/to-kerdos-ton-8-4-ekat-eyro-kai-to-megalo-upgrade-toy-panathinaikoy-sto-uefa-club-ranking-123507",
       "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/5506642.jpg?crop=2048,1152,0,0",
       "publishedAt": "2026-12-19T21:45:00.000Z"
-    },
-    {
-      "id": "bd0b47dd13ff6596",
-      "sourceId": "sdna",
-      "title": "Ενδιαφέρον Παναθηναϊκού για Τσερνίκοφ - Οι Ρώσοι βάζουν στο κάδρο και την ΑΕΚ",
-      "summary": "Σε μεταγραφικό σενάριο εμπλέκει τον Παναθηναϊκό και την ΑΕΚ δημοσίευμα από την Ρωσία, που αναφέρει ότι οι δύο ομάδες ενδιαφέρονται για τον 26χρονο...",
-      "url": "https://www.sdna.gr/podosfairo/1498480_endiaferon-panathinaikoy-gia-tsernikof-oi-rosoi-bazoyn-sto-kadro-kai-tin-aek",
-      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/befunky-photo---2026-12-19t223_224731%5B1%5D.jpg?itok=zL64YMKe",
-      "publishedAt": "2026-12-19T21:43:00.000Z"
     },
     {
       "id": "ec414c9de1e0c128",
@@ -885,15 +876,6 @@
       "url": "https://monobala.gr/pote-eiche-skorarei-gia-teleftaia-fora-me-ton-panathinaiko-o-pelistri/",
       "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/Pellistri-1.jpg",
       "publishedAt": "2026-12-17T21:35:08.000Z"
-    },
-    {
-      "id": "c48cb53fc2f49f9c",
-      "sourceId": "monobala",
-      "title": "Παναθηναϊκός – Μπράιτον: Ο Πελίστρι έφερε το ματς στα ίσα και έβαλε «φωτιά» στο ΟΑΚΑ (video)",
-      "summary": "Ο Παναθηναϊκός έφερε την αναμέτρηση με την Μπράιτον στα ίσα, με τον Φακούντο Πελίστρι να βρίσκει δίχτυα για το 1-1",
-      "url": "https://monobala.gr/panathinaikos-braiton-o-pelistri-efere-to-mats-sta-isa-kai-evale-fotia-sto-oaka-video/",
-      "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/%CE%A0%CE%B1%CE%BD%CE%B1%CE%B8%CE%B7%CE%BD%CE%B1%CF%8A%CE%BA%CF%8C%CF%82-2-1.jpg",
-      "publishedAt": "2026-12-17T21:30:22.000Z"
     }
   ]
 }
