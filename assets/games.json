@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "generatedAt": "2026-12-20T16:07:24.774Z",
+  "generatedAt": "2026-12-20T20:01:43.458Z",
   "generator": "scripts/build-games.mjs",
   "notice": "Generated file — do not edit by hand. Run `node scripts/build-games.mjs` to refresh.",
   "sources": [
@@ -1032,8 +1032,8 @@
       "timeConfirmed": true,
       "status": "played",
       "score": {
-        "home": 0,
-        "away": 0
+        "home": 3,
+        "away": 1
       },
       "conflict": false,
       "source": {
