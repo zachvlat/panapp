@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "generatedAt": "2026-12-20T20:01:43.458Z",
+  "generatedAt": "2026-12-20T23:30:44.898Z",
   "generator": "scripts/build-games.mjs",
   "notice": "Generated file — do not edit by hand. Run `node scripts/build-games.mjs` to refresh.",
   "sources": [
@@ -13,7 +13,7 @@
     {
       "id": "gazzetta-gr",
       "name": "Gazzetta.gr (πρόγραμμα ΠΑΕ)",
-      "games": 12,
+      "games": 11,
       "ok": true
     },
     {
