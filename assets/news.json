@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T23:29:19.140Z",
+  "generatedAt": "2026-12-21T02:40:12.424Z",
   "generator": "scripts/build-news.mjs",
   "notice": "Generated file. Do not edit by hand; run the build:news npm script to refresh.",
   "sources": [
@@ -14,7 +14,7 @@
       "id": "sdna",
       "name": "SDNA",
       "url": "https://www.sdna.gr",
-      "items": 4,
+      "items": 5,
       "ok": true
     },
     {
@@ -28,7 +28,7 @@
       "id": "monobala",
       "name": "Monobala",
       "url": "https://monobala.gr",
-      "items": 42,
+      "items": 41,
       "ok": true
     },
     {
@@ -40,6 +40,42 @@
     }
   ],
   "items": [
+    {
+      "id": "fd80fe032a0688e2",
+      "sourceId": "sdna",
+      "title": "Πρώην προπονητής του Παναθηναϊκού επέστρεψε στους πάγκους μετά από 26 μήνες!",
+      "summary": "Δύο χρόνια μετά την αποχώρησή του από τον Παναθηναϊκό, ο Ντιέγκο Αλόνσο βρήκε τον επόμενο σταθμό της προπονητικής του καριέρας.",
+      "url": "https://www.sdna.gr/podosfairo/1498828_proin-proponitis-toy-panathinaikoy-epestrepse-stoys-pagkoys-meta-apo-26-mines",
+      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/6354908_234340%5B1%5D.jpg?itok=KqzIiZML",
+      "publishedAt": "2026-12-21T00:29:00.000Z"
+    },
+    {
+      "id": "56e38120eb7e3d3e",
+      "sourceId": "sdna",
+      "title": "Νεμπής: «Σημαντικό να προπονούμαι με παίκτες υψηλού επιπέδου, δίνει ευκαιρίες ο Νίστρουπ»",
+      "summary": "Ο νεαρός επιθετικός Ιάσωνας Νεμπής, πραγματοποίησε το ντεμπούτο του στη Super League με την φανέλα του Παναθηναϊκού και μίλησε για την ευκαιρία που...",
+      "url": "https://www.sdna.gr/podosfairo/1498820_nempis-simantiko-na-proponoymai-me-paiktes-ypsiloy-epipedoy-dinei-eykairies-o",
+      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/5513321.jpg?itok=lE8Hh8I5",
+      "publishedAt": "2026-12-20T23:59:00.000Z"
+    },
+    {
+      "id": "b6a75e7404f7466d",
+      "sourceId": "sdna",
+      "title": "Νιου Ορλίνς Πέλικανς - Σαν Αντόνιο Σπερς",
+      "summary": "Ο νεαρός επιθετικός Ιάσωνας Νεμπής, πραγματοποίησε το ντεμπούτο του στη Super League με την φανέλα του Παναθηναϊκού και μίλησε για την ευκαιρία που...",
+      "url": "https://www.sdna.gr/mpasket/1497117_nioy-orlins-pelikans-san-antonio-spers",
+      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/sas_vs_nop_game_recap_122026_thumbnail-full%5B1%5D.png?itok=t540W4QM",
+      "publishedAt": "2026-12-20T23:55:00.000Z"
+    },
+    {
+      "id": "4e04a936a14392d2",
+      "sourceId": "sdna",
+      "title": "Ατλάντα Χοκς - Οκλαχόμα Σίτι Θάντερ",
+      "summary": "Ο νεαρός επιθετικός Ιάσωνας Νεμπής, πραγματοποίησε το ντεμπούτο του στη Super League με την φανέλα του Παναθηναϊκού και μίλησε για την ευκαιρία που...",
+      "url": "https://www.sdna.gr/mpasket/1497116_atlanta-hoks-oklahoma-siti-thanter",
+      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/okc_vs_atl_game_recap_122026_thumbnail-full%5B1%5D.png?itok=dNNs7TOa",
+      "publishedAt": "2026-12-20T23:55:00.000Z"
+    },
     {
       "id": "b6424bc4e864f92c",
       "sourceId": "sdna",
@@ -84,33 +120,6 @@
       "url": "https://www.athletiko.gr/kae-panathinaikos-gia-eklogi-fasoyla-syntrivi-toy-systimatos-thriamvos-toy-mpasket-123962",
       "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/7171442.JPG?crop=2048,1152,0,0",
       "publishedAt": "2026-12-20T21:48:00.000Z"
-    },
-    {
-      "id": "92b23d8b5a3c9d8b",
-      "sourceId": "sdna",
-      "title": "ΚΑΕ Παναθηναϊκός: «Συγχαρητήρια στον Φασούλα που τα είχε βάλει με τον Λιόλιο - Θρίαμβος όσων πολέμησαν για να μην υπάρχουν συνεχιστές του συστήματος»",
-      "summary": "Η ΚΑΕ Παναθηναϊκός ήταν η πρώτη που συνεχάρη άμεσα τον νέο πρόεδρο της ΕΟΚ και δίνει… πανηγυρικό τόνο στη διάλυση του συστήματος και ιδιαίτερα στη...",
-      "url": "https://www.sdna.gr/mpasket/1498788_kae-panathinaikos-sygharitiria-ston-fasoyla-poy-ta-eihe-balei-me-ton-liolio",
-      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/Stigmiotypo%20othonis%202026-12-20%20234509.png?itok=vDqh0cQ-",
-      "publishedAt": "2026-12-20T21:45:00.000Z"
-    },
-    {
-      "id": "1d5e103df6a196b2",
-      "sourceId": "sdna",
-      "title": "Εργκίν και Σαρπ Αταμάν στο Μαϊάμι για να δουν Γιάννη (vid)",
-      "summary": "O πρώην προπονητής του Παναθηναϊκού συνοδευόμενος από τον γιο του, βρίσκεται στο Μαϊάμι για να παρακολουθήσει την αναμέτρηση των Χιτ του Γιάννη...",
-      "url": "https://www.sdna.gr/mpasket/1498784_ergkin-kai-sarp-ataman-sto-maiami-gia-na-doyn-gianni-vid",
-      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/4d9fb1b2-9976-4371-9fb9-b348fc84de19%20%281%29.jpg?itok=Fpnggt6v",
-      "publishedAt": "2026-12-20T21:38:00.000Z"
-    },
-    {
-      "id": "59b6941914fb3472",
-      "sourceId": "sdna",
-      "title": "Βαθμολογία: Στο 9-0 ο Παναθηναϊκός, σταθερά δεύτερος ο Ολυμπιακός, ο ΠΑΟΚ ψάχνει σωσίβιο",
-      "summary": "Ολοταχώς για πρωταθλητής χειμώνα το τριφύλλι, ο Ολυμπιακός καλύπτει το χαμένο έδαφος και ο Πανιώνιος με τον Φλοίσβο από κοντά.",
-      "url": "https://www.sdna.gr/bolei/1498777_bathmologia-sto-9-0-o-panathinaikos-stathera-deyteros-o-olympiakos-o-paok-psahnei",
-      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/5510187%20%281%29_0.jpg?itok=CiRUzY3f",
-      "publishedAt": "2026-12-20T21:29:59.000Z"
     },
     {
       "id": "d754d3ba1a534605",
@@ -930,15 +939,6 @@
       "url": "https://monobala.gr/to-xechoristo-doro-tou-panathinaikou-ston-thrylo-tis-mantsester-giounaitent-rio-ferntinant/",
       "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/rio.jpg",
       "publishedAt": "2026-12-18T06:20:38.000Z"
-    },
-    {
-      "id": "550b1a566bce5a8e",
-      "sourceId": "monobala",
-      "title": "Ο Κωστούλας έστειλε μήνυμα μετά τον Παναθηναϊκό – Η ανάρτηση για την πρόκριση της Μπράιτον",
-      "summary": "Ο Μπάμπης Κωστούλας πανηγύρισε την πρόκριση της Μπράιτον στους «16» του Conference League",
-      "url": "https://monobala.gr/o-kostoulas-esteile-minyma-meta-ton-panathinaiko-i-anartisi-gia-tin-prokrisi-tis-braiton/",
-      "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/%CE%9A%CF%89%CF%83%CF%84%CE%BF%CF%8D%CE%BB%CE%B1%CF%82-1.jpg",
-      "publishedAt": "2026-12-18T06:00:59.000Z"
     }
   ]
 }
