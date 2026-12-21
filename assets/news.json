@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T17:34:07.514Z",
+  "generatedAt": "2026-12-21T19:26:39.941Z",
   "generator": "scripts/build-news.mjs",
   "notice": "Generated file. Do not edit by hand; run the build:news npm script to refresh.",
   "sources": [
@@ -7,28 +7,28 @@
       "id": "gazzetta",
       "name": "Gazzetta",
       "url": "https://www.gazzetta.gr",
-      "items": 35,
+      "items": 37,
       "ok": true
     },
     {
       "id": "sdna",
       "name": "SDNA",
       "url": "https://www.sdna.gr",
-      "items": 2,
+      "items": 0,
       "ok": true
     },
     {
       "id": "athletiko",
       "name": "Athletiko",
       "url": "https://www.athletiko.gr",
-      "items": 6,
+      "items": 9,
       "ok": true
     },
     {
       "id": "monobala",
       "name": "Monobala",
       "url": "https://monobala.gr",
-      "items": 41,
+      "items": 38,
       "ok": true
     },
     {
@@ -41,6 +41,69 @@
   ],
   "items": [
     {
+      "id": "50cf93766c605868",
+      "sourceId": "athletiko",
+      "title": "Ο Αταμάν βρέθηκε στο Μαϊάμι και είδε Αντετοκούνμπο: «Ελπίζω ο γιος μου να γίνει προπονητής ΝΒΑ»",
+      "summary": "Από τις αρχές του καλοκαιριού, οπότε και έλυσε τη συνεργασία του με τον Παναθηναϊκό, ο Εργκίν Αταμάν παραμένει ελεύθερος, χωρίς να έχει αναλάβει τον ...",
+      "url": "https://www.athletiko.gr/o-ataman-vrethike-sto-maiami-kai-eide-antetokoynmpo-elpizo-o-gios-moy-na-ginei-proponitis-nva-124158",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/snapinstato-961346768-1918626309491416-9163966982582879455-n.png?crop=739,416,0,0",
+      "publishedAt": "2026-12-21T18:52:00.000Z"
+    },
+    {
+      "id": "737b7ac7115fe5ad",
+      "sourceId": "athletiko",
+      "title": "Σπουδαία διάκριση για τον Γιάγκουσιτς: Αναδείχθηκε κορυφαίος νεαρός ποδοσφαιριστής στην Κροατία",
+      "summary": "Με μια ιδιαίτερα τιμητική διάκριση ολοκληρώνει το 2026 ο Αντριάνο Γιάγκουσιτς, με τον ποδοσφαιριστή του Παναθηναϊκού να εξακολουθεί να απολαμβάνει την...",
+      "url": "https://www.athletiko.gr/spoydaia-diakrisi-gia-ton-giagkoysits-anadeichthike-koryfaios-nearos-podosfairistis-stin-kroatia-124156",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/stighmiotipo-othonis-2026-12-21-202719.png?crop=554,312,14,0",
+      "publishedAt": "2026-12-21T18:30:00.000Z"
+    },
+    {
+      "id": "567a95bf85ffa089",
+      "sourceId": "gazzetta",
+      "title": "Παναθηναϊκός: Ο Γιάγκουσιτς παρέλαβε το βραβείο του",
+      "summary": "Η βράβευση του μεσοεπιθετικού του Παναθηναϊκού Αντριάνο Γιάγκουσιτς.",
+      "url": "https://www.gazzetta.gr/football/superleague/2597202/panathinaikos-o-giagkoysits-parelabe-brabeio-toy",
+      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/giagkoysits.jpg?itok=1RlDwg4N",
+      "publishedAt": "2026-12-21T18:21:31.000Z"
+    },
+    {
+      "id": "4096ff297e95c31c",
+      "sourceId": "gazzetta",
+      "title": "Παναθηναϊκός - Δόξα Λευκάδας ELABET: Η «πράσινη» παρακάμερα",
+      "summary": "Η ΚΑΕ Παναθηναϊκός ανάρτησε την καθιερωμένη παρακάμερα μετά από κάθε νίκη των «πρασίνων.",
+      "url": "https://www.gazzetta.gr/basketball/basket-league/2597200/panathinaikos-doxa-leykadas-elabet-i-prasini-parakamera",
+      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/moraitis_intime.jpg?itok=itRGRcg_",
+      "publishedAt": "2026-12-21T18:18:12.000Z"
+    },
+    {
+      "id": "a74fbdb4f54eaa69",
+      "sourceId": "monobala",
+      "title": "Παναθηναϊκός: Ποιες μεταγραφές θα κάνει άμεσα ενόψει Γενάρη (video)",
+      "summary": "Όσα είπε ο Νίκος Παγκάκης στη Football Zone",
+      "url": "https://monobala.gr/panathinaikos-poies-metagrafes-tha-kanei-amesa-enopsei-genari-video/",
+      "imageUrl": "https://monobala.gr/wp-content/uploads/2026/11/nistroup.jpg",
+      "publishedAt": "2026-12-21T18:13:35.000Z"
+    },
+    {
+      "id": "820473b0b2351ab9",
+      "sourceId": "athletiko",
+      "title": "Εφτασε στο Ντουμπάι ο Παναθηναϊκός",
+      "summary": "Στον προορισμό του για τη 19η αγωνιστική της EuroLeague βρίσκεται πλέον ο Παναθηναϊκός, ο οποίος το βράδυ της Δευτέρας (21/12) αφίχθη στα Ηνωμένα ...",
+      "url": "https://www.athletiko.gr/eftase-sto-ntoympai-o-panathinaikos-124125",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/7216553.JPG?crop=2048,1152,0,0",
+      "publishedAt": "2026-12-21T17:59:00.000Z"
+    },
+    {
+      "id": "f79dda8986883040",
+      "sourceId": "gazzetta",
+      "title": "Νίστρουπ: Ο Τόμας Φρανκ τον αποθέωσε και τον βλέπει προπονητή στην Premier League",
+      "summary": "Με ιδιαίτερα κολακευτικά λόγια αναφέρθηκε στον Τζέικομπ Νίστρουπ ο Δανός τεχνικός της Κρίσταλ Πάλας, Τόμας Φρανκ, εκφράζοντας την πεποίθηση πως ο προπονητής του Παναθηναϊκού έχει τις δυνατότητες να εργαστεί στο μέλλον στην Premier League.",
+      "url": "https://www.gazzetta.gr/football/superleague/2597195/nistroyp-o-tomas-frank-ton-apotheose-kai-ton-blepei-proponiti-stin",
+      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/nistroup_0.jpg?itok=a-U_vPFk",
+      "publishedAt": "2026-12-21T17:51:36.000Z"
+    },
+    {
       "id": "2a8221090e962b0b",
       "sourceId": "athletiko",
       "title": "Ο απολογισμός του Τσιριβέγια: «Οι τελευταίοι έξι μήνες ήταν δύσκολοι, δεν έπαιξα όσο θα ήθελα»",
@@ -48,15 +111,6 @@
       "url": "https://www.athletiko.gr/o-apologismos-toy-tsirivegia-oi-teleytaioi-exi-mines-itan-dyskoloi-den-epaixa-oso-tha-ithela-124143",
       "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/5294223.jpg?crop=2048,1152,0,77",
       "publishedAt": "2026-12-21T17:17:00.000Z"
-    },
-    {
-      "id": "f2b5c9b87f047756",
-      "sourceId": "sdna",
-      "title": "Δε γίνεσαι έτσι εύκολα Παναθηναϊκός και Ολυμπιακός…",
-      "summary": "ΠΑΟΚ και Άρης ξεκίνησαν με τεράστιες φιλοδοξίες την σεζόν, έκαναν αμφότεροι μεγάλες νίκες και άρχισαν να ονειρεύονται πως μπορούν ν’ αγγίξουν τ’...",
-      "url": "https://www.sdna.gr/mpasket/1499068_de-ginesai-etsi-eykola-panathinaikos-kai-olympiakos",
-      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/aris-paok-out.png?itok=PryTjSwP",
-      "publishedAt": "2026-12-21T17:04:00.000Z"
     },
     {
       "id": "8a4a5d1190b3dc63",
@@ -93,15 +147,6 @@
       "url": "https://www.gazzetta.gr/football/superleague/2597145/panathinaikos-i-apotheosi-se-nistroyp-pelistri-fan-ntrongkelen",
       "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/nistroyp_4.jpg?itok=yWo7na2J",
       "publishedAt": "2026-12-21T16:20:56.000Z"
-    },
-    {
-      "id": "347bb5fc222ae591",
-      "sourceId": "sdna",
-      "title": "Παναθηναϊκός: Η αποθέωση του Νίστρουπ, η τούρτα των Φαν Ντρόνγκελεν - Πελίστρι και η παρακάμερα με Ηρακλή (vid)",
-      "summary": "Η ΠΑΕ Παναθηναϊκός δημοσίευσε την παρακάμερα της νίκης επί του Ηρακλή, με την αποθέωση του Τζέικομπ Νίστρουπ από τον κόσμο να ξεχωρίζει. Η τούρτα των...",
-      "url": "https://www.sdna.gr/podosfairo/1499061_panathinaikos-i-apotheosi-toy-nistroyp-i-toyrta-ton-fan-ntrongkelen-pelistri-kai",
-      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/panathinaikos1_0.jpg?itok=UeZokX10",
-      "publishedAt": "2026-12-21T16:19:00.000Z"
     },
     {
       "id": "9803fa0f04f43031",
@@ -590,15 +635,6 @@
       "publishedAt": "2026-12-20T11:43:47.000Z"
     },
     {
-      "id": "564f61395fdaf7b1",
-      "sourceId": "gazzetta",
-      "title": "Παναθηναϊκός - Ηρακλής: Άλλαξε ο βοηθός διαιτητή",
-      "summary": "Η ΚΕΔ ανακοίνωσε μια αλλαγή στη διαιτητική ομάδα της αναμέτρησης ανάμεσα στον Παναθηναϊκό και τον Ηρακλή για τη 15η αγωνιστική της Super League.",
-      "url": "https://www.gazzetta.gr/football/superleague/2596767/panathinaikos-iraklis-allaxe-o-boithos-diaititi",
-      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/superleague_bala.jpg?itok=KjOiK3qQ",
-      "publishedAt": "2026-12-20T10:35:28.000Z"
-    },
-    {
       "id": "569beb68b04f3481",
       "sourceId": "monobala",
       "title": "Αντίνο: «Δεν δίστασα ούτε δευτερόλεπτο να έρθω στον Παναθηναϊκό»",
@@ -759,42 +795,6 @@
       "url": "https://monobala.gr/panathinaikos-apo-ti-dania-mechri-tin-tsechia-i-dynamiki-kai-ta-atou-mintilant-kai-giablonets/",
       "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/%CE%9C%CE%AF%CE%BD%CF%84%CE%B9%CE%BB%CE%B1%CE%BD%CF%84-1.jpg",
       "publishedAt": "2026-12-18T10:48:21.000Z"
-    },
-    {
-      "id": "aebbe65756fae8a4",
-      "sourceId": "monobala",
-      "title": "Παναθηναϊκός: Δεν πήγε στην οκτάδα, αλλά κέρδισε κάτι πολύ μεγαλύτερο από έναν βαθμό",
-      "summary": "Ο Παναθηναϊκός έχασε την οκτάδα, αλλά κέρδισε ξανά την εμπιστοσύνη του κόσμου και την αυτοπεποίθησή του",
-      "url": "https://monobala.gr/panathinaikos-den-pire-tin-oktada-alla-kerdise-kati-poly-megalytero-apo-enan-vathmo/",
-      "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/pao-3.jpg",
-      "publishedAt": "2026-12-18T10:17:16.000Z"
-    },
-    {
-      "id": "c3395b2d059fa1cc",
-      "sourceId": "monobala",
-      "title": "Παναθηναϊκός: Νέα δυνατότητα για τα εισιτήρια διαρκείας – Πώς θα γίνεται η μεταβίβαση μέσω Gov.gr Wallet",
-      "summary": "Η ΠΑΕ Παναθηναϊκός ενεργοποιεί μια νέα δυνατότητα για τους κατόχους διαρκείας, επιτρέποντάς τους να παραχωρούν τη θέση τους σε άλλον φίλαθλο",
-      "url": "https://monobala.gr/panathinaikos-nea-dynatotita-gia-ta-eisitiria-diarkeias-pos-tha-ginetai-i-metavivasi-meso-gov-gr-wallet/",
-      "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/%CF%80%CE%B1%CE%BF-5.jpg",
-      "publishedAt": "2026-12-18T09:06:13.000Z"
-    },
-    {
-      "id": "b4fcba2daf394fb7",
-      "sourceId": "monobala",
-      "title": "Ο προπονητής της Μίντιλαντ «ψήφισε» Παναθηναϊκό – Ο λόγος που θέλει τους «πράσινους»",
-      "summary": "Η ομάδα της Δανίας περιμένει να μάθει τον αντίπαλό της στα playoffs και ο προπονητής της δεν έκρυψε την προτίμησή του",
-      "url": "https://monobala.gr/o-proponitis-tis-mintilant-psifise-panathinaiko-o-logos-pou-thelei-tous-prasinous/",
-      "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/%CE%9C%CE%AF%CE%BD%CF%84%CE%B9%CE%BB%CE%B1%CE%BD%CF%84.jpg",
-      "publishedAt": "2026-12-18T08:52:50.000Z"
-    },
-    {
-      "id": "ea1dc75db2c3ff9f",
-      "sourceId": "monobala",
-      "title": "Από τα playoffs μέχρι την κούπα: Πού βρίσκεται ο Παναθηναϊκός ανάμεσα στα φαβορί του Conference League",
-      "summary": "Οι προσομοιώσεις δίνουν στους «πράσινους» σημαντικές πιθανότητες να συνεχίσουν στη διοργάνωση",
-      "url": "https://monobala.gr/apo-ta-playoffs-mechri-tin-koupa-pou-vrisketai-o-panathinaikos-anamesa-sta-favori-tou-conference-league/",
-      "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/PANATHINAIKOS-8.jpg",
-      "publishedAt": "2026-12-18T08:21:56.000Z"
     }
   ]
 }
