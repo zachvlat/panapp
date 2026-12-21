@@ -65,11 +65,14 @@ fun Game.scoreText(): String? = score?.let { "${it.home} – ${it.away}" }
 fun Game.timeText(): String =
     if (timeConfirmed) "${start.hour.pad()}:${start.minute.pad()}" else stringResource(Res.string.fixtures_tba)
 
+// On the web, string arrays load asynchronously and are empty on the first frame.
 @Composable
-fun weekdayShort(date: LocalDate): String = stringArrayResource(Res.array.weekdays_short)[date.dayOfWeek.ordinal]
+fun weekdayShort(date: LocalDate): String =
+    stringArrayResource(Res.array.weekdays_short).getOrElse(date.dayOfWeek.ordinal) { "" }
 
 @Composable
-fun monthTitle(year: Int, month: Int): String = "${stringArrayResource(Res.array.months)[month - 1]} $year"
+fun monthTitle(year: Int, month: Int): String =
+    "${stringArrayResource(Res.array.months).getOrElse(month - 1) { "" }} $year"
 
 /** "Σάβ 20/12/2026" */
 @Composable
