@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T21:41:06.494Z",
+  "generatedAt": "2026-12-23T01:45:31.730Z",
   "generator": "scripts/build-news.mjs",
   "notice": "Generated file. Do not edit by hand; run the build:news npm script to refresh.",
   "sources": [
@@ -14,14 +14,14 @@
       "id": "sdna",
       "name": "SDNA",
       "url": "https://www.sdna.gr",
-      "items": 0,
+      "items": 3,
       "ok": true
     },
     {
       "id": "athletiko",
       "name": "Athletiko",
       "url": "https://www.athletiko.gr",
-      "items": 8,
+      "items": 11,
       "ok": true
     },
     {
@@ -41,12 +41,66 @@
   ],
   "items": [
     {
+      "id": "9f5a3e7cfd39d4b0",
+      "sourceId": "sdna",
+      "title": "Το απίθανο ρεκόρ της ομάδας του Ανδρεόπουλου: Μέσα στο 2026 πήρε και τους 4 εγχώριους τίτλους!",
+      "summary": "Ο Παναθηναϊκός κατέκτησε με εμφατικό τρόπο το τίτλο του Λιγκ Καπ, επικρατώντας του «αιωνίου» αντιπάλου, το ίδιο εμφατικά και στους δύο διπλούς...",
+      "url": "https://www.sdna.gr/bolei/1499478_apithano-rekor-tis-omadas-toy-andreopoyloy-mesa-sto-2026-pire-kai-toys-4-eghorioys",
+      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/panatha%21%21%21.jpg?itok=4hcwB0tU",
+      "publishedAt": "2026-12-23T01:06:09.000Z"
+    },
+    {
+      "id": "33cbaccb724d3e37",
+      "sourceId": "sdna",
+      "title": "Οκλαχόμα Θάντερ - Ντιτρόιτ Πίστονς",
+      "summary": "Ο Παναθηναϊκός κατέκτησε με εμφατικό τρόπο το τίτλο του Λιγκ Καπ, επικρατώντας του «αιωνίου» αντιπάλου, το ίδιο εμφατικά και στους δύο διπλούς...",
+      "url": "https://www.sdna.gr/mpasket/1497780_oklahoma-thanter-ntitroit-pistons",
+      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/thunder.jpg?itok=2uMh4xMM",
+      "publishedAt": "2026-12-23T00:55:00.000Z"
+    },
+    {
+      "id": "7bb932f0fd110e24",
+      "sourceId": "athletiko",
+      "title": "Τζουλιάνι: «Δεν διανύουμε την καλύτερη περίοδο, ανυπομονούμε να αντιμετωπίσουμε ξανά τους αντιπάλους μας»",
+      "summary": "Ο Ολυμπιακός γνώρισε τη δεύτερη διαδοχική ήττα στους τελικούς του Novibet League Cup «Νίκος Σαμαράς» από τον Παναθηναϊκό και δεν μπόρεσε να κατακτήσει...",
+      "url": "https://www.athletiko.gr/tzoyliani-den-dianyoyme-tin-kalyteri-periodo-anypomonoyme-na-antimetopisoyme-xana-toys-antipaloys-mas-124408",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/7217861.JPG?crop=2049,1152,0,41",
+      "publishedAt": "2026-12-22T23:05:00.000Z"
+    },
+    {
+      "id": "f8ea16c62112d872",
+      "sourceId": "sdna",
+      "title": "Φέρτε τις Κυριακές τους πίσω για να αντέξουν τον Παναθηναϊκό και τον Νιστρουπισμό!",
+      "summary": "Ο Τάσος Νικολογιάννης γελάει με την προπαγάνδα των αντιπάλων απέναντι στον Νιστρουπισμό του Παναθηναϊκού και αναφέρεται στις Κυριακές, που έχουν...",
+      "url": "https://www.sdna.gr/podosfairo/1499448_ferte-tis-kyriakes-toys-piso-gia-na-antexoyn-ton-panathinaiko-kai-ton",
+      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/panathaaa%202-0.jpg?itok=TKZ-UAaw",
+      "publishedAt": "2026-12-22T22:18:01.000Z"
+    },
+    {
+      "id": "2053e352b34a54c8",
+      "sourceId": "athletiko",
+      "title": "Καρλ στο Athletiko: «Ο Παναθηναϊκός είναι ιστορική ομάδα, πρέπει να κατακτάμε τίτλους»",
+      "summary": "Ο Παναθηναϊκός κατέκτησε το Novibet League Cup «Νίκος Σαμαράς» με νίκες στους δύο τελικούς με τον Ολυμπιακό και η απονομή έγινε στο κλειστό ...",
+      "url": "https://www.athletiko.gr/karl-sto-athletiko-fantastiko-oti-panigyrizoyme-me-ton-kosmo-mas-meiname-enomenoi-ki-ayto-ekane-ti-diafora-124399",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/5516444.jpg?crop=2048,1152,0,108",
+      "publishedAt": "2026-12-22T21:55:00.000Z"
+    },
+    {
+      "id": "879ff468d0404e29",
+      "sourceId": "athletiko",
+      "title": "Ρερς στο Athletiko: «Στα κρίσιμα σημεία ο Παναθηναϊκός ήταν καλύτερος από εμάς»",
+      "summary": "Ο Ολυμπιακός γνώρισε την ήττα από τον Παναθηναϊκό στον δεύτερο τελικό του Novibet League Cup «Νίκος Σαμαράς», με τους «πράσινους» να κατακτούν ...",
+      "url": "https://www.athletiko.gr/rers-sto-athletiko-sta-krisima-simia-o-panathinaikos-itan-kalyteros-apo-emas-124398",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/7217859.JPG?crop=2048,1152,0,0",
+      "publishedAt": "2026-12-22T21:44:00.000Z"
+    },
+    {
       "id": "27792a72d36e54e5",
       "sourceId": "athletiko",
       "title": "MVP του δεύτερου τελικού του Novibet League Cup «Νίκος Σαμαράς» ο Τιμοτέ Καρλ",
       "summary": "Ο Παναθηναϊκός επικράτησε του Ολυμπιακού και στον δεύτερο τελικό του Novibet League Cup «Νίκος Σαμαράς» με 3-1 σετ, κατακτώντας έτσι τον δεύτερο ...",
       "url": "https://www.athletiko.gr/mvp-toy-deyteroy-telikoy-toy-novibet-league-cup-nikos-samaras-o-timote-karl-124388",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/5516444.jpg?crop=2048,1152,0,108",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/7218120.JPG?crop=2048,1152,0,0",
       "publishedAt": "2026-12-22T21:18:00.000Z"
     },
     {
