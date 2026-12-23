@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T01:45:31.730Z",
+  "generatedAt": "2026-12-23T07:52:45.259Z",
   "generator": "scripts/build-news.mjs",
   "notice": "Generated file. Do not edit by hand; run the build:news npm script to refresh.",
   "sources": [
@@ -7,7 +7,7 @@
       "id": "gazzetta",
       "name": "Gazzetta",
       "url": "https://www.gazzetta.gr",
-      "items": 34,
+      "items": 35,
       "ok": true
     },
     {
@@ -21,7 +21,7 @@
       "id": "athletiko",
       "name": "Athletiko",
       "url": "https://www.athletiko.gr",
-      "items": 11,
+      "items": 7,
       "ok": true
     },
     {
@@ -41,22 +41,58 @@
   ],
   "items": [
     {
-      "id": "9f5a3e7cfd39d4b0",
+      "id": "c3d278e90e7d0f0f",
       "sourceId": "sdna",
-      "title": "Το απίθανο ρεκόρ της ομάδας του Ανδρεόπουλου: Μέσα στο 2026 πήρε και τους 4 εγχώριους τίτλους!",
-      "summary": "Ο Παναθηναϊκός κατέκτησε με εμφατικό τρόπο το τίτλο του Λιγκ Καπ, επικρατώντας του «αιωνίου» αντιπάλου, το ίδιο εμφατικά και στους δύο διπλούς...",
-      "url": "https://www.sdna.gr/bolei/1499478_apithano-rekor-tis-omadas-toy-andreopoyloy-mesa-sto-2026-pire-kai-toys-4-eghorioys",
-      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/panatha%21%21%21.jpg?itok=4hcwB0tU",
-      "publishedAt": "2026-12-23T01:06:09.000Z"
+      "title": "Παναθηναϊκός: Ο... μαραθώνιος μετά τις γιορτές – Έως και 18 ματς σε 71 ημέρες!",
+      "summary": "Ένα ιδιαίτερα απαιτητικό πρόγραμμα περιμένει τον Παναθηναϊκό με την επιστροφή του στην αγωνιστική δράση, με τους «πράσινους» να καλούνται να...",
+      "url": "https://www.sdna.gr/podosfairo/1499446_panathinaikos-o-marathonios-meta-tis-giortes-eos-kai-18-mats-se-71-imeres",
+      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/paofc1.jpg?itok=nN4o07gj",
+      "publishedAt": "2026-12-23T07:15:00.000Z"
     },
     {
-      "id": "33cbaccb724d3e37",
+      "id": "d268f274b3a86d6e",
+      "sourceId": "athletiko",
+      "title": "Γιάντσουκ στο Athletiko: «Τα δύο ματς ήταν πολύ δύσκολα, τώρα γιορτάζουμε κι επιστρέφουμε στη δουλειά»",
+      "summary": "Ο Παναθηναϊκός επικράτησε με 3-1 σετ του Ολυμπιακού σε διπλούς τελικούς και κατέκτησε τον πέμπτο του τίτλο στο Novibet League Cup «Νίκος ...",
+      "url": "https://www.athletiko.gr/giantsoyk-sto-athletiko-ta-dyo-mats-itan-poly-dyskola-tora-ghiortazoyme-ki-epistrefoyme-sti-doyleia-124402",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/7217855.JPG?crop=2048,1152,0,0",
+      "publishedAt": "2026-12-23T07:00:00.000Z"
+    },
+    {
+      "id": "ddc0de9c5fc01e63",
+      "sourceId": "gazzetta",
+      "title": "Ντουμπάι BC – Παναθηναϊκός: Η ώρα και το κανάλι μετάδοσης της αναμέτρησης",
+      "summary": "Ο Παναθηναϊκός δοκιμάζεται στην έδρα της Ντουμπάι για τη 19η αγωνιστική της EuroLeague. Η ώρα έναρξης και το κανάλι μετάδοσης της αναμέτρησης.",
+      "url": "https://www.gazzetta.gr/basketball/euroleague/2597578/ntoympai-bc-panathinaikos-i-ora-kai-kanali-metadosis-tis-anametrisis",
+      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/nunn_intime_8.jpg?itok=fkY4nDco",
+      "publishedAt": "2026-12-23T06:26:50.000Z"
+    },
+    {
+      "id": "1df0653f09458e0d",
       "sourceId": "sdna",
-      "title": "Οκλαχόμα Θάντερ - Ντιτρόιτ Πίστονς",
-      "summary": "Ο Παναθηναϊκός κατέκτησε με εμφατικό τρόπο το τίτλο του Λιγκ Καπ, επικρατώντας του «αιωνίου» αντιπάλου, το ίδιο εμφατικά και στους δύο διπλούς...",
-      "url": "https://www.sdna.gr/mpasket/1497780_oklahoma-thanter-ntitroit-pistons",
-      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/thunder.jpg?itok=2uMh4xMM",
-      "publishedAt": "2026-12-23T00:55:00.000Z"
+      "title": "Euroleague: Στο Ντουμπάι δοκιμάζεται ο Παναθηναϊκός",
+      "summary": "Με πέντε αναμετρήσεις ολοκληρώνεται την Τετάρτη (23/12) η 19η αγωνιστική της Euroleague, με τον Παναθηναϊκό AKTOR να αντιμετωπίζει εκτός έδρας την...",
+      "url": "https://www.sdna.gr/mpasket/1499316_euroleague-sto-ntoympai-dokimazetai-o-panathinaikos",
+      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/s5426333sa21.jpg?itok=1Q46vSut",
+      "publishedAt": "2026-12-23T06:20:00.000Z"
+    },
+    {
+      "id": "2c748a7274473481",
+      "sourceId": "sdna",
+      "title": "Οι αθλητικές μεταδόσεις της ημέρας (23/12): Πού θα δούμε το Ολυμπιακός-ΑΕΚ και το Ντουμπάι-Παναθηναϊκός",
+      "summary": "Δείτε αναλυτικά το σημερινό πρόγραμμα των αθλητικών μεταδόσεων.",
+      "url": "https://www.sdna.gr/monimes-stiles/metadoseis-tv/1499500_oi-athlitikes-metadoseis-tis-imeras-23/12-poy-tha-doyme",
+      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/METADOSI-SDNA_18.jpg?itok=pC-dFN0V",
+      "publishedAt": "2026-12-23T05:14:01.000Z"
+    },
+    {
+      "id": "d243feaf38d23c45",
+      "sourceId": "athletiko",
+      "title": "Πού θα δείτε το Dubai BC - Παναθηναϊκός και την υπόλοιπη δράση της EuroLeague",
+      "summary": "Ο Παναθηναϊκός βρίσκεται σε ανοδική πορεία και δείχνει αποφασισμένος συνεχίσει με τον ίδιο ρυθμό. Πέρασε νικηφόρα από το Μόναχο στη «διαβολοβδομάδα» ...",
+      "url": "https://www.athletiko.gr/poy-tha-deite-dubai-bc-panathinaikos-kai-tin-ypoloipi-drasi-tis-euroleague-124322",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/48/5492915.jpg?crop=2048,1152,0,0",
+      "publishedAt": "2026-12-23T05:00:00.000Z"
     },
     {
       "id": "7bb932f0fd110e24",
@@ -66,15 +102,6 @@
       "url": "https://www.athletiko.gr/tzoyliani-den-dianyoyme-tin-kalyteri-periodo-anypomonoyme-na-antimetopisoyme-xana-toys-antipaloys-mas-124408",
       "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/7217861.JPG?crop=2049,1152,0,41",
       "publishedAt": "2026-12-22T23:05:00.000Z"
-    },
-    {
-      "id": "f8ea16c62112d872",
-      "sourceId": "sdna",
-      "title": "Φέρτε τις Κυριακές τους πίσω για να αντέξουν τον Παναθηναϊκό και τον Νιστρουπισμό!",
-      "summary": "Ο Τάσος Νικολογιάννης γελάει με την προπαγάνδα των αντιπάλων απέναντι στον Νιστρουπισμό του Παναθηναϊκού και αναφέρεται στις Κυριακές, που έχουν...",
-      "url": "https://www.sdna.gr/podosfairo/1499448_ferte-tis-kyriakes-toys-piso-gia-na-antexoyn-ton-panathinaiko-kai-ton",
-      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/panathaaa%202-0.jpg?itok=TKZ-UAaw",
-      "publishedAt": "2026-12-22T22:18:01.000Z"
     },
     {
       "id": "2053e352b34a54c8",
@@ -158,24 +185,6 @@
       "publishedAt": "2026-12-22T20:01:14.000Z"
     },
     {
-      "id": "fc4f660d3e8696f1",
-      "sourceId": "athletiko",
-      "title": "Τα highlights από τη νίκη του Παναθηναϊκού που του έδωσε το Novibet League Cup «Νίκος Σαμαράς»",
-      "summary": "Ο Παναθηναϊκός κατέκτησε το Novibet League Cup «Νίκος Σαμαράς» με 2/2 νίκες απέναντι στον Ολυμπιακό, στους διπλούς τελικούς σε Μετς και Ρέντη ...",
-      "url": "https://www.athletiko.gr/ta-highlights-apo-ti-niki-toy-panathinaikoy-poy-toy-edose-to-novibet-league-cup-nikos-samaras-124366",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/7218018.JPG?crop=2048,1152,0,0",
-      "publishedAt": "2026-12-22T20:00:00.000Z"
-    },
-    {
-      "id": "faf3d67133ba3efd",
-      "sourceId": "athletiko",
-      "title": "Επιμένουν οι Μεξικανοί για Αβιλα, ΑΕΚ και Παναθηναϊκό – Στο «κόλπο» και η Τσίβας",
-      "summary": "Συνεχίζονται τα δημοσιεύματα στο Μεξικό που εμπλέκουν την ΑΕΚ και τον Παναθηναϊκό με την περίπτωση του Αλί Άβιλα, ενόψει της χειμερινής μεταγραφικής ...",
-      "url": "https://www.athletiko.gr/epimenoyn-oi-mexikanoi-gia-avila-aek-kai-panathinaiko-sto-kolpo-kai-i-tsivas-124379",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/imago1080969761h.jpg?crop=2048,1152,0,0",
-      "publishedAt": "2026-12-22T19:57:00.000Z"
-    },
-    {
       "id": "5099d27ed3305a1b",
       "sourceId": "gazzetta",
       "title": "Ολυμπιακός - Παναθηναϊκός 1-3: Τα highlights του αγώνα",
@@ -203,15 +212,6 @@
       "publishedAt": "2026-12-22T19:01:12.000Z"
     },
     {
-      "id": "195d1d8bf2adf5af",
-      "sourceId": "athletiko",
-      "title": "Ο πόντος που έδωσε στον Παναθηναϊκό το τρόπαιο",
-      "summary": "Ο Παναθηναϊκός επικράτησε του Ολυμπιακού με 3-1 σετ στο κλειστό του Ρέντη, έκανε το 2/2 στους τελικούς και κατέκτησε το πέμπτο του Novibet League...",
-      "url": "https://www.athletiko.gr/o-pontos-poy-edose-ston-panathinaiko-to-novibet-league-cup-nikos-samaras-124368",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/5516501.jpg?crop=2048,1152,0,0",
-      "publishedAt": "2026-12-22T18:55:00.000Z"
-    },
-    {
       "id": "1d90bda45252b6fd",
       "sourceId": "gazzetta",
       "title": "Ολυμπιακός - Παναθηναϊκός 1-3: Τρομακτικοί «πράσινοι» διέλυσαν τους «ερυθρόλευκους» και πήραν το Novibet League Cup",
@@ -219,33 +219,6 @@
       "url": "https://www.gazzetta.gr/volleyball/league-cup/2597495/olympiakos-panathinaikos-1-3-tromaktikoi-prasinoi-dielysan-toys",
       "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/5516455_1.jpg?itok=zXi-RUeJ",
       "publishedAt": "2026-12-22T18:41:50.000Z"
-    },
-    {
-      "id": "8bf9752e339252c7",
-      "sourceId": "athletiko",
-      "title": "Ο Ανδρεόπουλος είναι ο προπονητής με τις περισσότερες κατακτήσεις Novibet League Cup «Νίκος Σαμαράς»",
-      "summary": "Ο Παναθηναϊκός επικράτησε του Ολυμπιακού και στον δεύτερο τελικό με 3-1 σετ στο κλειστό του Ρέντη και έφτασε τις πέντε κατακτήσεις σε πέντε τελικούς ...",
-      "url": "https://www.athletiko.gr/o-andreopoylos-einai-o-proponitis-me-tis-perissoteres-kataktiseis-novibet-league-cup-nikos-samaras-124007",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/7210027.JPG?crop=2048,1152,0,0",
-      "publishedAt": "2026-12-22T18:40:00.000Z"
-    },
-    {
-      "id": "60aca3fd6354885d",
-      "sourceId": "athletiko",
-      "title": "Ο Παναθηναϊκός αρνείται να χάσει στο League Cup - Το αήττητο σερί του στους τελικούς",
-      "summary": "Ο Παναθηναϊκός κατάφερε να διατηρήσει το αήττητο σερί του στους τελικούς του Novibet League Cup «Νίκος Σαμαράς» και να κάνει το 5/5 στις κατακτήσεις....",
-      "url": "https://www.athletiko.gr/o-panathinaikos-arneitai-na-chasei-sto-league-cup-to-aittito-seri-toy-stoys-telikoys-123998",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/5516363.jpg?crop=2048,1152,0,0",
-      "publishedAt": "2026-12-22T18:40:00.000Z"
-    },
-    {
-      "id": "5bb704b23b9899af",
-      "sourceId": "athletiko",
-      "title": "Ο Παναθηναϊκός ήταν ο νικητής του τελικού και στο Ρέντη και σήκωσε το Novibet League Cup «Νίκος Σαμαράς»",
-      "summary": "Ο Παναθηναϊκός χρειαζόταν μία νίκη με οποιοδήποτε σκορ κόντρα στον Ολυμπιακό στο κλειστό του Ρέντη και την πήρε, επικρατώντας με 3-1 σετ και ...",
-      "url": "https://www.athletiko.gr/o-panathinaikos-itan-o-nikitis-toy-telikoy-kai-sto-renti-kai-sikose-to-novibet-league-cup-nikos-samaras-124357",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/5516297.jpg",
-      "publishedAt": "2026-12-22T18:39:00.000Z"
     },
     {
       "id": "c7cff57a157e528f",
