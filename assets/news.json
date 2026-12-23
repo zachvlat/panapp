@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T07:52:45.259Z",
+  "generatedAt": "2026-12-23T15:46:05.413Z",
   "generator": "scripts/build-news.mjs",
   "notice": "Generated file. Do not edit by hand; run the build:news npm script to refresh.",
   "sources": [
@@ -7,14 +7,14 @@
       "id": "gazzetta",
       "name": "Gazzetta",
       "url": "https://www.gazzetta.gr",
-      "items": 35,
+      "items": 34,
       "ok": true
     },
     {
       "id": "sdna",
       "name": "SDNA",
       "url": "https://www.sdna.gr",
-      "items": 3,
+      "items": 6,
       "ok": true
     },
     {
@@ -28,7 +28,7 @@
       "id": "monobala",
       "name": "Monobala",
       "url": "https://monobala.gr",
-      "items": 35,
+      "items": 36,
       "ok": true
     },
     {
@@ -41,22 +41,256 @@
   ],
   "items": [
     {
-      "id": "c3d278e90e7d0f0f",
-      "sourceId": "sdna",
-      "title": "Παναθηναϊκός: Ο... μαραθώνιος μετά τις γιορτές – Έως και 18 ματς σε 71 ημέρες!",
-      "summary": "Ένα ιδιαίτερα απαιτητικό πρόγραμμα περιμένει τον Παναθηναϊκό με την επιστροφή του στην αγωνιστική δράση, με τους «πράσινους» να καλούνται να...",
-      "url": "https://www.sdna.gr/podosfairo/1499446_panathinaikos-o-marathonios-meta-tis-giortes-eos-kai-18-mats-se-71-imeres",
-      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/paofc1.jpg?itok=nN4o07gj",
-      "publishedAt": "2026-12-23T07:15:00.000Z"
+      "id": "8f749577a8fe64d7",
+      "sourceId": "monobala",
+      "title": "Η ΔΕΑΒ κάλεσε σε ακρόαση Παναθηναϊκό και Ηρακλή",
+      "summary": "Για όσα έγιναν στη μεταξύ τους αναμέτρηση",
+      "url": "https://monobala.gr/i-deav-kalese-se-akroasi-panathinaiko-kai-irakli/",
+      "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/Iraklis-kosmos-2.jpg",
+      "publishedAt": "2026-12-23T15:38:02.000Z"
     },
     {
-      "id": "d268f274b3a86d6e",
+      "id": "766afbefc084711c",
+      "sourceId": "sdna",
+      "title": "Αθηναϊκός και Πρωτέας πήραν το εισιτήριο για το Final 4 του Κυπέλλου",
+      "summary": "​​​​​​​Αθηναϊκός και Πρωτέας ακολούθησαν τον Παναθηναϊκό και προκρίθηκαν στο Final 4 του Κυπέλλου Ελλάδας Γυναικών.",
+      "url": "https://www.sdna.gr/mpasket/1499647_athinaikos-kai-proteas-piran-eisitirio-gia-final-4-toy-kypelloy",
+      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/5517920.jpg?itok=maNa6bY2",
+      "publishedAt": "2026-12-23T15:37:41.000Z"
+    },
+    {
+      "id": "a232239b23e54df4",
+      "sourceId": "sdna",
+      "title": "Ντουμπάι BC - Παναθηναϊκός (Euroleague 2026-27)",
+      "summary": "O Μπαρτόλο τροφοδότησε με κάθετη μπαλιά τον Ιταλό επιθετικό που από θέση τετ α τετ «νίκησε» τον Λίλο και άνοιξε το σκορ για τους φιλοξενούμενους στο...",
+      "url": "https://www.sdna.gr/mpasket/1499617_ntoympai-bc-panathinaikos-euroleague-2026-27",
+      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/s5426333sa21_0.jpg?itok=PxJPssZl",
+      "publishedAt": "2026-12-23T15:30:00.000Z"
+    },
+    {
+      "id": "4eee63c2f2dc2b0e",
       "sourceId": "athletiko",
-      "title": "Γιάντσουκ στο Athletiko: «Τα δύο ματς ήταν πολύ δύσκολα, τώρα γιορτάζουμε κι επιστρέφουμε στη δουλειά»",
-      "summary": "Ο Παναθηναϊκός επικράτησε με 3-1 σετ του Ολυμπιακού σε διπλούς τελικούς και κατέκτησε τον πέμπτο του τίτλο στο Novibet League Cup «Νίκος ...",
-      "url": "https://www.athletiko.gr/giantsoyk-sto-athletiko-ta-dyo-mats-itan-poly-dyskola-tora-ghiortazoyme-ki-epistrefoyme-sti-doyleia-124402",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/7217855.JPG?crop=2048,1152,0,0",
-      "publishedAt": "2026-12-23T07:00:00.000Z"
+      "title": "Η Ντουμπάι ζητάει από τον κόσμο να κάνει... θόρυβο κόντρα στον Παναθηναϊκό (photo)",
+      "summary": "Ο Παναθηναϊκός βρίσκεται στο Ντουμπάι, για το παιχνίδι κόντρα στην ομάδα του Τσάβι Πασκουάλ, στην Coca Cola Arena, Ένα παιχνίδι με πολύ μεγάλο ...",
+      "url": "https://www.athletiko.gr/i-ntoympai-zitaei-apo-ton-kosmo-na-kanei-thoryvo-kontra-ston-panathinaiko-124514",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/dubai-noise.jpg?crop=960,540,0,442",
+      "publishedAt": "2026-12-23T15:22:00.000Z"
+    },
+    {
+      "id": "38acd68b30be1f94",
+      "sourceId": "gazzetta",
+      "title": "ΔΕΑΒ: Κάλεσε σε ακρόαση Παναθηναϊκό και Ηρακλή για επεισόδια των οπαδών τους",
+      "summary": "Κλήση από τη ΔΕΑΒ για ακρόαση έφτασε σε Παναθηναϊκό και Ηρακλή έπειτα από την αναμέτρηση του ΟΑΚΑ.",
+      "url": "https://www.gazzetta.gr/football/superleague/2597722/deab-kalese-se-akroasi-panathinaiko-kai-irakli-gia-epeisodia-ton",
+      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/oaka_0.jpg?itok=rCCLAFtk",
+      "publishedAt": "2026-12-23T15:15:44.000Z"
+    },
+    {
+      "id": "83907773b3f50b54",
+      "sourceId": "sdna",
+      "title": "«Προσπερνά τον Παναθηναϊκό η Ντουμπάι για Ντιαρά – Πρόταση για πλουσιοπάροχο διετές συμβόλαιο»",
+      "summary": "Νέα δεδομένα στην υπόθεση του Αλιού Ντιαρά, καθώς σύμφωνα με το ιταλικό Backdoor Podcast, η Ντουμπάι έχει καταθέσει πρόταση για ένα πλουσιοπάροχο...",
+      "url": "https://www.sdna.gr/mpasket/1499640_prosperna-ton-panathinaiko-i-ntoympai-gia-ntiara-protasi-gia-ploysioparoho-dietes",
+      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/Stigmiotypo%20othonis%202026-12-23%20171324.png?itok=iu4-XV8L",
+      "publishedAt": "2026-12-23T15:13:04.000Z"
+    },
+    {
+      "id": "a042f943cbe821c9",
+      "sourceId": "gazzetta",
+      "title": "Ντουμπάι BC - Παναθηναϊκός: Με Μπέικον η ομάδα του Πασκουάλ",
+      "summary": "Ένας μέσα και... ένα έξω στην Ντουμπάι BC ενόψει του αγώνα με τον Παναθηναϊκό (23/12, 18:00) για την 19η αγωνιστική της Euroleague.",
+      "url": "https://www.gazzetta.gr/basketball/euroleague/2597717/ntoympai-bc-panathinaikos-me-mpeikon-i-omada-toy-paskoyal",
+      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-02/bacon_dubai.jpg?itok=aUgm1c8f",
+      "publishedAt": "2026-12-23T15:07:46.000Z"
+    },
+    {
+      "id": "507181b0fdb6cc59",
+      "sourceId": "sdna",
+      "title": "Με Μήτογλου η 12άδα του Παναθηναϊκού κόντρα στην Ντουμπάι BC",
+      "summary": "Με τις γνωστές απουσίες και τον Ντίνο Μήτογλου στην 12άδα του θα παραταχθεί ο Παναθηναϊκό στο παιχνίδι κόντρα στην Ντουμπάι BC. Αποστολή στο Ντουμπάι.",
+      "url": "https://www.sdna.gr/mpasket/1499638_me-mitogloy-i-12ada-toy-panathinaikoy-kontra-stin-ntoympai-bc",
+      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/5513638.jpg?itok=u9CWTd-r",
+      "publishedAt": "2026-12-23T15:04:00.000Z"
+    },
+    {
+      "id": "62e1a6823fc12843",
+      "sourceId": "athletiko",
+      "title": "Με Μπέικον, αλλά χωρίς Ράιτ η δωδεκάδα της Dubai BC απέναντι στον Παναθηναϊκό",
+      "summary": "Ο Ντουέιν Μπέικον θα είναι κανονικά στη διάθεση του Τσάβι Πασκουάλ, ενόψει της αναμέτρηση με τον Παναθηναϊκό (23/12, 18.00) στα Ηνωμένα Αραβικά ...",
+      "url": "https://www.athletiko.gr/me-mpeikon-i-dodekada-tis-dubai-bc-apenanti-ston-panathinaiko-124512",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/46/gettyimages-2303369808.jpg?crop=2048,1152,0,0",
+      "publishedAt": "2026-12-23T15:01:00.000Z"
+    },
+    {
+      "id": "8a3748722b9b78a7",
+      "sourceId": "athletiko",
+      "title": "Η δωδεκάδα του Παναθηναϊκού κόντρα στη Ντουμπάι",
+      "summary": "Με μια πολύ απαιτητική και δύσκολη αναμέτρηση κλείνει ο πρώτος γύρος της Euroleague για τον Παναθηναϊκό. Η ομάδα του Ζέλικο Ομπράντοβιτς αντιμετωπίζει...",
+      "url": "https://www.athletiko.gr/i-12ada-toy-panathinaikoy-kontra-sti-ntoympai-124495",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/43/7113750-WNUWW.jpg?crop=2048,1152,0,0",
+      "publishedAt": "2026-12-23T14:57:00.000Z"
+    },
+    {
+      "id": "162698535a30ae15",
+      "sourceId": "sdna",
+      "title": "Με Μπέικον η Ντουμπάι BC κόντρα στον Παναθηναϊκό, εκτός ο Ράιτ",
+      "summary": "Ο Ντουέιν Μπέικον είναι κανονικά διαθέσιμος για το παιχνίδι της Ντουμπάι BC κόντρα στον Παναθηναϊκό. Εκτός ο ΜακΚίνλεϊ Ράιτ. Αποστολή στο Ντουμπάι.",
+      "url": "https://www.sdna.gr/mpasket/1499636_me-mpeikon-i-ntoympai-bc-kontra-ston-panathinaiko-ektos-o-rait",
+      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/Stigmiotypo%20othonis%202026-12-23%20165154.png?itok=QIyPLvhn",
+      "publishedAt": "2026-12-23T14:53:00.000Z"
+    },
+    {
+      "id": "b22769eae8ec6c52",
+      "sourceId": "gazzetta",
+      "title": "Παναθηναϊκός: Η 12άδα για το ματς με την Ντουμπάι - Ποιοι έμειναν εκτός",
+      "summary": "Δείτε την 12άδα του Ζέλικο Ομπράντοβιτς για την εκτός έδρας αναμέτρηση του Παναθηναϊκού με αντίπαλο την Ντουμπάι BC.",
+      "url": "https://www.gazzetta.gr/basketball/euroleague/2597698/panathinaikos-i-12ada-gia-mats-me-tin-ntoympai-poioi-emeinan-ektos",
+      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/obradovic_eurokinissi_1.jpg?itok=Wt6CJgvd",
+      "publishedAt": "2026-12-23T14:48:00.000Z"
+    },
+    {
+      "id": "3d0820f7005e6937",
+      "sourceId": "sdna",
+      "title": "Live: Κηφισιά Tutu Deals - Καλαμάτα",
+      "summary": "Ο Ντουέιν Μπέικον είναι κανονικά διαθέσιμος για το παιχνίδι της Ντουμπάι BC κόντρα στον Παναθηναϊκό. Εκτός ο ΜακΚίνλεϊ Ράιτ. Αποστολή στο Ντουμπάι.",
+      "url": "https://www.sdna.gr/podosfairo/1499609_live-kifisia-tutu-deals-kalamata",
+      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/ei%20na%20moy.jpg?itok=dM6JrJCi",
+      "publishedAt": "2026-12-23T14:45:10.000Z"
+    },
+    {
+      "id": "cd9ab80ef6a53c6b",
+      "sourceId": "monobala",
+      "title": "Από τον Παναθηναϊκό στη Νότια Αμερική ο Ρενάτο Σάντσες; – Αυτή είναι η ομάδα που τον διεκδικεί",
+      "summary": "Ο Πορτογάλος μέσος αναζητά τον επόμενο σταθμό της καριέρας του, με τη Νασιονάλ να εξετάζει την περίπτωσή του",
+      "url": "https://monobala.gr/apo-ton-panathinaiko-sti-notia-ameriki-o-renato-santses-afti-einai-i-omada-pou-ton-diekdikei/",
+      "imageUrl": "https://monobala.gr/wp-content/uploads/2025/08/RENATO-SANCHES-4.jpg",
+      "publishedAt": "2026-12-23T14:02:38.000Z"
+    },
+    {
+      "id": "485571de99e3839e",
+      "sourceId": "athletiko",
+      "title": "Προορισμός έκπληξη για τον Ρενάτο Σάντσες μετά τον Παναθηναϊκό",
+      "summary": "Ο Ρενάτο Σάντσες ετοιμάζεται να επιστρέψει στην αγωνιστική δράση τον προσεχή Ιανουάριο, θέλοντας να αφήσει οριστικά πίσω του τη δύσκολη περίοδο των ...",
+      "url": "https://www.athletiko.gr/proorismos-ekplixi-gia-ton-renato-santses-meta-ton-panathinaiko-124496",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/41/6926624-SG2Y9.jpg?crop=2048,1152,0,32",
+      "publishedAt": "2026-12-23T13:36:00.000Z"
+    },
+    {
+      "id": "dd2b9cf51959ca47",
+      "sourceId": "athletiko",
+      "title": "Στον «αέρα» τα εισιτήρια για το ντέρμπι του Παναθηναϊκού με τον Ολυμπιακό για την Stoiximan GBL",
+      "summary": "Στη διάθεση του κόσμου τέθηκαν τα εισιτήρια για το μεγάλο εντός έδρας ντέρμπι «αιωνίων» του Παναθηναϊκού απέναντι στον Ολυμπιακό, την Κυριακή 3 ...",
+      "url": "https://www.athletiko.gr/ston-aera-ta-eisitiria-gia-to-ntermpi-toy-panathinaikoy-me-ton-olympiako-gia-tin-stoiximan-gbl-124492",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/7201540.JPG?crop=2048,1152,0,93",
+      "publishedAt": "2026-12-23T13:15:00.000Z"
+    },
+    {
+      "id": "780ce4185ffdc23d",
+      "sourceId": "monobala",
+      "title": "Βοτανικός: Η χριστουγεννιάτικη έκπληξη του Δούκα στους φίλους του Παναθηναϊκού (video)",
+      "summary": "Το νέο γήπεδο του Παναθηναϊκού στον Βοτανικό παίρνει σταδιακά μορφή, με τον Χάρη Δούκα να δημοσιεύει νέα πλάνα από την πορεία των εργασιών",
+      "url": "https://monobala.gr/votanikos-i-christougenniatiki-ekplixi-tou-douka-stous-filous-tou-panathinaikou-video/",
+      "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/votanikos.jpg",
+      "publishedAt": "2026-12-23T13:10:05.000Z"
+    },
+    {
+      "id": "3903d9d181de3347",
+      "sourceId": "gazzetta",
+      "title": "Παναθηναϊκός: Κυκλοφόρησαν τα εισιτήρια για το ντέρμπι «αιωνίων» στην GBL!",
+      "summary": "Η ΚΑΕ Παναθηναϊκός ανακοίνωσε την έναρξη της προπώλησης των εισιτηρίων για το ντέρμπι της GBL με αντίπαλο τον Ολυμπιακό (3/1, 21:00) στο «Telekom Center Athens»",
+      "url": "https://www.gazzetta.gr/basketball/basket-league/2597673/panathinaikos-kykloforisan-ta-eisitiria-gia-ntermpi-aionion-stin",
+      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-06/oaka_23.jpg?itok=gXJSCYS3",
+      "publishedAt": "2026-12-23T13:07:07.000Z"
+    },
+    {
+      "id": "8fe5f4f65b9e4e27",
+      "sourceId": "gazzetta",
+      "title": "Παναθηναϊκός - Πανσερραϊκός 89-63: Εύκολα τη νίκη και το εισιτήριο για το Final Four",
+      "summary": "Ο Παναθηναϊκός έγινε η πρώτη ομάδα που «τσέκαρε» εισιτήριο για το Final Four των γυναικών καθώς επικράτησε εύκολα του Πανσερραϊκού με 89-63.",
+      "url": "https://www.gazzetta.gr/basketball/kypello-elladas-mpasket/2597670/panathinaikos-panserraikos-89-63-eykola-ti-niki-kai",
+      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/arica_carter_intime.jpg?itok=OvHTRaJg",
+      "publishedAt": "2026-12-23T13:01:34.000Z"
+    },
+    {
+      "id": "234f10855e70d3e8",
+      "sourceId": "athletiko",
+      "title": "Ιστορική στιγμή για τον Παναθηναϊκό: Σηκώθηκε το πρώτο κομμάτι στο στέγαστρο του νέου γηπέδου (video)",
+      "summary": "Μόνο ως ιστορική μπορεί να χαρακτηριστεί η σημερινή μέρα αναφορικά με το project της κατασκευής του νέου γηπέδου του Παναθηναϊκού. Και αυτό γιατί ...",
+      "url": "https://www.athletiko.gr/istoriki-stigmi-gia-ton-panathinaiko-sikothike-to-proto-kommati-sto-stegastro-toy-neoy-gipedoy-video-124475",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/stegastro-votanikos1.png",
+      "publishedAt": "2026-12-23T11:53:00.000Z"
+    },
+    {
+      "id": "dbbaf565af21597c",
+      "sourceId": "gazzetta",
+      "title": "Παναθηναϊκός: Η... ζεστή καλημέρα του Ναν από το Ντουμπάι",
+      "summary": "Ο Κέντρικ Ναν είχε μία απολαυστική αντίδραση στις υψηλές θερμοκρασίες που συνάντησε στο Ντουμπάι εν όψει της αναμέτρησης του Παναθηναϊκού.",
+      "url": "https://www.gazzetta.gr/basketball/euroleague/2597652/panathinaikos-i-zesti-kalimera-toy-nan-apo-ntoympai",
+      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/nunn1111.jpg?itok=M2SH29oa",
+      "publishedAt": "2026-12-23T11:52:22.000Z"
+    },
+    {
+      "id": "923c4adbdbdc25e4",
+      "sourceId": "gazzetta",
+      "title": "Χρυσό διπλό στο Ντουμπάι ο Παναθηναϊκός!",
+      "summary": "Απαιτητική αποστολή στα Ηνωμένα Αραβικά Εμιράτα για τον Παναθηναϊκό, ο οποίος φιλοξενείται από την Ντουμπάι (18:00) στο πλαίσιο της 19ης αγωνιστικής της Euroleague.",
+      "url": "https://www.gazzetta.gr/basketball/2597651/hryso-diplo-sto-ntoympai-o-panathinaikos",
+      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/ntoympai_-_panathinaikos_23.12.2026_gazzetta.jpg?itok=DDBr7FgB",
+      "publishedAt": "2026-12-23T11:46:06.000Z"
+    },
+    {
+      "id": "dce20ca7b92f41dc",
+      "sourceId": "gazzetta",
+      "title": "Πασκουάλ Vs Ομπράντοβιτς: Το ντέρμπι των tacticians",
+      "summary": "Ο Παναθηναϊκός του Ζέλικο Ομπράντοβιτς φιλοξενείται στο Ντουμπάι του Τσάβι Πασκουάλ και το Gazzetta γράφει για την μεγάλη μάχη των πάγκων ανάμεσα σε δύο προπονητές οι οποίοι είναι «μετρ» της τακτικής.",
+      "url": "https://www.gazzetta.gr/basketball/euroleague/2597621/paskoyal-vs-omprantobits-ntermpi-ton-tacticians",
+      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/pascual_obradovic.jpg?itok=0VGYUuls",
+      "publishedAt": "2026-12-23T11:45:00.000Z"
+    },
+    {
+      "id": "29de518d19adc1ab",
+      "sourceId": "athletiko",
+      "title": "Η απορία του Ναν από το Ντουμπάι: «Είναι Ιούλιος;» (video)",
+      "summary": "Η Dubai BC φιλοξενεί στα Ηνωμένα Αραβικά Εμιράτα τον Παναθηναϊκό, στο πλαίσιο της 19ης αγωνιστικής της EuroLeague, σε ένα παιχνίδι που κλείνει τον ...",
+      "url": "https://www.athletiko.gr/i-aporia-toy-nan-apo-to-ntoympai-einai-ioylios-video-124469",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/download-4kjON.jpg?crop=491,276,0,15",
+      "publishedAt": "2026-12-23T11:21:00.000Z"
+    },
+    {
+      "id": "f7a022972028d5f6",
+      "sourceId": "gazzetta",
+      "title": "Κασαμπαλής στο Gazzetta: «Ο Παναθηναϊκός έχει στο DNA του αυτό που λέμε πρωταθλητής – Έχει άπειρη τρέλα ο κόσμος μας»",
+      "summary": "Ο Παναθηναϊκός πανηγύρισε την κατάκτηση του 5ου League Cup της ιστορίας του, επικρατώντας με 2-0 νίκες του Ολυμπιακού στη σειρά των τελικών.",
+      "url": "https://www.gazzetta.gr/volleyball/league-cup/2597615/kasampalis-sto-gazzetta-o-panathinaikos-ehei-sto-dna-toy-ayto-poy",
+      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/5516296.jpg?itok=mwHnMZN9",
+      "publishedAt": "2026-12-23T09:28:19.000Z"
+    },
+    {
+      "id": "4bc77d15393db8ff",
+      "sourceId": "gazzetta",
+      "title": "Παναθηναϊκός: Οι παίκτες έδειξαν το ταλέντο τους στη ζωγραφική σε πτήση 5 ωρών",
+      "summary": "Με έναν διαφορετικό τρόπο πέρασαν την πεντάωρη πτήση προς το Ντουμπάι οι παίκτες του Παναθηναϊκού, καθώς χωρίς πρόσβαση σε Wi-Fi επιστράτευσαν τη δημιουργικότητά τους.",
+      "url": "https://www.gazzetta.gr/basketball/euroleague/2597609/panathinaikos-oi-paiktes-edeixan-talento-toys-sti-zografiki-se-ptisi",
+      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/juanchoplane.jpg.png?itok=nP1ZcktN",
+      "publishedAt": "2026-12-23T08:53:48.000Z"
+    },
+    {
+      "id": "5c98eb233db49312",
+      "sourceId": "gazzetta",
+      "title": "Μπούτσκος στο Gazz Floor: «Ο Παναθηναϊκός θα πρέπει να βγάλει σκληράδα με Ντουμπάι, θα είναι μεγάλη μάχη»",
+      "summary": "Ο Παντελής Μπούτσκος μίλησε στο Gazz Floor by Novibet και στάθηκε στο δύσκολο ματς του Παναθηναϊκού κόντρα στη Ντουμπάι.",
+      "url": "https://www.gazzetta.gr/basketball/euroleague/2597550/mpoytskos-sto-gazz-floor-o-panathinaikos-tha-prepei-na-bgalei",
+      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/bou.jpg?itok=vL6LZogT",
+      "publishedAt": "2026-12-23T08:26:59.000Z"
+    },
+    {
+      "id": "fa180b8eb5439c3e",
+      "sourceId": "gazzetta",
+      "title": "Παναθηναϊκός: Τρομακτικά συνεπής την τελευταία τριετία",
+      "summary": "Ο Παναθηναϊκός μετά το Super Cup κατέκτησε και το Novibet League Cup με τον Φώτη Καρακούση να στέκεται στην τρομακτική συνέπεια των «πράσινων» την τελευταία τριετία.",
+      "url": "https://www.gazzetta.gr/volleyball/league-cup/2597552/panathinaikos-tromaktika-synepis-tin-teleytaia-trietia",
+      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/5516514_1.jpg?itok=XRHIcTg5",
+      "publishedAt": "2026-12-23T08:15:05.000Z"
     },
     {
       "id": "ddc0de9c5fc01e63",
@@ -68,69 +302,6 @@
       "publishedAt": "2026-12-23T06:26:50.000Z"
     },
     {
-      "id": "1df0653f09458e0d",
-      "sourceId": "sdna",
-      "title": "Euroleague: Στο Ντουμπάι δοκιμάζεται ο Παναθηναϊκός",
-      "summary": "Με πέντε αναμετρήσεις ολοκληρώνεται την Τετάρτη (23/12) η 19η αγωνιστική της Euroleague, με τον Παναθηναϊκό AKTOR να αντιμετωπίζει εκτός έδρας την...",
-      "url": "https://www.sdna.gr/mpasket/1499316_euroleague-sto-ntoympai-dokimazetai-o-panathinaikos",
-      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/s5426333sa21.jpg?itok=1Q46vSut",
-      "publishedAt": "2026-12-23T06:20:00.000Z"
-    },
-    {
-      "id": "2c748a7274473481",
-      "sourceId": "sdna",
-      "title": "Οι αθλητικές μεταδόσεις της ημέρας (23/12): Πού θα δούμε το Ολυμπιακός-ΑΕΚ και το Ντουμπάι-Παναθηναϊκός",
-      "summary": "Δείτε αναλυτικά το σημερινό πρόγραμμα των αθλητικών μεταδόσεων.",
-      "url": "https://www.sdna.gr/monimes-stiles/metadoseis-tv/1499500_oi-athlitikes-metadoseis-tis-imeras-23/12-poy-tha-doyme",
-      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/METADOSI-SDNA_18.jpg?itok=pC-dFN0V",
-      "publishedAt": "2026-12-23T05:14:01.000Z"
-    },
-    {
-      "id": "d243feaf38d23c45",
-      "sourceId": "athletiko",
-      "title": "Πού θα δείτε το Dubai BC - Παναθηναϊκός και την υπόλοιπη δράση της EuroLeague",
-      "summary": "Ο Παναθηναϊκός βρίσκεται σε ανοδική πορεία και δείχνει αποφασισμένος συνεχίσει με τον ίδιο ρυθμό. Πέρασε νικηφόρα από το Μόναχο στη «διαβολοβδομάδα» ...",
-      "url": "https://www.athletiko.gr/poy-tha-deite-dubai-bc-panathinaikos-kai-tin-ypoloipi-drasi-tis-euroleague-124322",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/48/5492915.jpg?crop=2048,1152,0,0",
-      "publishedAt": "2026-12-23T05:00:00.000Z"
-    },
-    {
-      "id": "7bb932f0fd110e24",
-      "sourceId": "athletiko",
-      "title": "Τζουλιάνι: «Δεν διανύουμε την καλύτερη περίοδο, ανυπομονούμε να αντιμετωπίσουμε ξανά τους αντιπάλους μας»",
-      "summary": "Ο Ολυμπιακός γνώρισε τη δεύτερη διαδοχική ήττα στους τελικούς του Novibet League Cup «Νίκος Σαμαράς» από τον Παναθηναϊκό και δεν μπόρεσε να κατακτήσει...",
-      "url": "https://www.athletiko.gr/tzoyliani-den-dianyoyme-tin-kalyteri-periodo-anypomonoyme-na-antimetopisoyme-xana-toys-antipaloys-mas-124408",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/7217861.JPG?crop=2049,1152,0,41",
-      "publishedAt": "2026-12-22T23:05:00.000Z"
-    },
-    {
-      "id": "2053e352b34a54c8",
-      "sourceId": "athletiko",
-      "title": "Καρλ στο Athletiko: «Ο Παναθηναϊκός είναι ιστορική ομάδα, πρέπει να κατακτάμε τίτλους»",
-      "summary": "Ο Παναθηναϊκός κατέκτησε το Novibet League Cup «Νίκος Σαμαράς» με νίκες στους δύο τελικούς με τον Ολυμπιακό και η απονομή έγινε στο κλειστό ...",
-      "url": "https://www.athletiko.gr/karl-sto-athletiko-fantastiko-oti-panigyrizoyme-me-ton-kosmo-mas-meiname-enomenoi-ki-ayto-ekane-ti-diafora-124399",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/5516444.jpg?crop=2048,1152,0,108",
-      "publishedAt": "2026-12-22T21:55:00.000Z"
-    },
-    {
-      "id": "879ff468d0404e29",
-      "sourceId": "athletiko",
-      "title": "Ρερς στο Athletiko: «Στα κρίσιμα σημεία ο Παναθηναϊκός ήταν καλύτερος από εμάς»",
-      "summary": "Ο Ολυμπιακός γνώρισε την ήττα από τον Παναθηναϊκό στον δεύτερο τελικό του Novibet League Cup «Νίκος Σαμαράς», με τους «πράσινους» να κατακτούν ...",
-      "url": "https://www.athletiko.gr/rers-sto-athletiko-sta-krisima-simia-o-panathinaikos-itan-kalyteros-apo-emas-124398",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/7217859.JPG?crop=2048,1152,0,0",
-      "publishedAt": "2026-12-22T21:44:00.000Z"
-    },
-    {
-      "id": "27792a72d36e54e5",
-      "sourceId": "athletiko",
-      "title": "MVP του δεύτερου τελικού του Novibet League Cup «Νίκος Σαμαράς» ο Τιμοτέ Καρλ",
-      "summary": "Ο Παναθηναϊκός επικράτησε του Ολυμπιακού και στον δεύτερο τελικό του Novibet League Cup «Νίκος Σαμαράς» με 3-1 σετ, κατακτώντας έτσι τον δεύτερο ...",
-      "url": "https://www.athletiko.gr/mvp-toy-deyteroy-telikoy-toy-novibet-league-cup-nikos-samaras-o-timote-karl-124388",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/7218120.JPG?crop=2048,1152,0,0",
-      "publishedAt": "2026-12-22T21:18:00.000Z"
-    },
-    {
       "id": "80b2fb3a93f7d3d2",
       "sourceId": "monobala",
       "title": "Παναθηναϊκός: Στεφάν Ντε Φράι – 684 λεπτά με σπασμένο καρπό!",
@@ -138,15 +309,6 @@
       "url": "https://monobala.gr/panathinaikos-stefan-nte-frai-684-lepta-me-spasmeno-karpo/",
       "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/de-frai-2.jpg",
       "publishedAt": "2026-12-22T21:05:13.000Z"
-    },
-    {
-      "id": "2e0b15e4eccf5bfb",
-      "sourceId": "athletiko",
-      "title": "Η απονομή του Novibet League Cup «Νίκος Σαμαράς» στον Παναθηναϊκό (video)",
-      "summary": "Ο Παναθηναϊκός σήκωσε το πέμπτο του Novibet League Cup «Νίκος Σαμαράς» με τον κόσμο στο πλευρό του, στη Λεωφόρο και συγκεκριμένα στο κλειστό «Π. ...",
-      "url": "https://www.athletiko.gr/i-aponomi-toy-novibet-league-cup-nikos-samaras-ston-panathinaiko-124392",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/7218141.JPG",
-      "publishedAt": "2026-12-22T20:48:00.000Z"
     },
     {
       "id": "bf3ea35633de41ee",
@@ -392,15 +554,6 @@
       "publishedAt": "2026-12-22T06:30:00.000Z"
     },
     {
-      "id": "2c46283fb5b1ee18",
-      "sourceId": "gazzetta",
-      "title": "O άθλος του Παναθηναϊκού, η μεταγραφική ευστοχία και το Ολυμπιακός - ΑΕΚ",
-      "summary": "Ο Γιάννης Σερέτης γράφει για τα εμπόδια που ήδη έχει περάσει ο Παναθηναϊκός, για τα μεταγραφικά ζητούμενα, αλλά και για το τι θα... ήθελε ως αποτέλεσμα στο Ολυμπιακός - ΑΕΚ.",
-      "url": "https://www.gazzetta.gr/football/superleague/2597240/o-athlos-toy-panathinaikoy-i-metagrafiki-eystohia-kai-olympiakos-aek",
-      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/pao_panigiriko.jpg?itok=j6CoQ2p1",
-      "publishedAt": "2026-12-21T22:07:57.000Z"
-    },
-    {
       "id": "6e3d2ee533254713",
       "sourceId": "monobala",
       "title": "Παναθηναϊκός: Κίνηση που δείχνει πολλά από τον Φαν Ντρόνγκελεν",
@@ -417,33 +570,6 @@
       "url": "https://monobala.gr/o-panathinaikos-kerdizei-kai-oi-alloi-tsitsirizontai/",
       "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/5513463.jpg",
       "publishedAt": "2026-12-21T21:12:06.000Z"
-    },
-    {
-      "id": "5537464746078ab4",
-      "sourceId": "gazzetta",
-      "title": "Μεξικανικά σενάρια συνδέουν τον Αλί Άβιλα με ΑΕΚ και Παναθηναϊκό",
-      "summary": "Την περίπτωση του 23χρονου επιθετικού της Κερέταρο, Αλί Άβιλα συνδέουν με την ΑΕΚ και τον Παναθηναϊκό οι Μεξικανοί, ωστόσο κάτι τέτοιο δεν προκύπτει από το ρεπορτάζ.",
-      "url": "https://www.gazzetta.gr/football/superleague/2597231/mexikanika-senaria-syndeoyn-ton-ali-abila-me-aek-kai-panathinaiko",
-      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/avila.jpg?itok=4Qegi1XE",
-      "publishedAt": "2026-12-21T20:45:20.000Z"
-    },
-    {
-      "id": "903496b4dbfb643a",
-      "sourceId": "gazzetta",
-      "title": "Ντε Φράι: Ο Παναθηναϊκός αποθέωσε τον Ολλανδό",
-      "summary": "Η ανάρτηση του τριφυλλιού για τον Στέφαν ντε Φράι.",
-      "url": "https://www.gazzetta.gr/football/superleague/2597230/nte-frai-o-panathinaikos-apotheose-ton-ollando",
-      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/nte_frai_2.jpg?itok=yaaQkYSW",
-      "publishedAt": "2026-12-21T20:43:53.000Z"
-    },
-    {
-      "id": "b001b90390fd9ed5",
-      "sourceId": "gazzetta",
-      "title": "Παναθηναϊκός: Το ταξίδι στο Ντουμπάι μέσα από vintage κάμερα",
-      "summary": "Ο Παναθηναϊκός πέταξε σήμερα (21/10) για Ντουμπάι και κατέγραψε όλο το ταξίδι από την Αθήνα, μέσα από μία vintage κάμερα.",
-      "url": "https://www.gazzetta.gr/basketball/euroleague/2597224/panathinaikos-taxidi-sto-ntoympai-mesa-apo-mia-vintage-kamera",
-      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/fransisco_badio_instagram_paobcgr.jpg?itok=HfHrruvC",
-      "publishedAt": "2026-12-21T20:10:39.000Z"
     },
     {
       "id": "6d6adf97d8409626",
@@ -464,24 +590,6 @@
       "publishedAt": "2026-12-21T19:57:51.000Z"
     },
     {
-      "id": "567a95bf85ffa089",
-      "sourceId": "gazzetta",
-      "title": "Παναθηναϊκός: Ο Γιάγκουσιτς παρέλαβε το βραβείο του",
-      "summary": "Η βράβευση του μεσοεπιθετικού του Παναθηναϊκού Αντριάνο Γιάγκουσιτς.",
-      "url": "https://www.gazzetta.gr/football/superleague/2597202/panathinaikos-o-giagkoysits-parelabe-brabeio-toy",
-      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/giagkoysits.jpg?itok=1RlDwg4N",
-      "publishedAt": "2026-12-21T18:21:31.000Z"
-    },
-    {
-      "id": "4096ff297e95c31c",
-      "sourceId": "gazzetta",
-      "title": "Παναθηναϊκός - Δόξα Λευκάδας ELABET: Η «πράσινη» παρακάμερα",
-      "summary": "Η ΚΑΕ Παναθηναϊκός ανάρτησε την καθιερωμένη παρακάμερα μετά από κάθε νίκη των «πρασίνων.",
-      "url": "https://www.gazzetta.gr/basketball/basket-league/2597200/panathinaikos-doxa-leykadas-elabet-i-prasini-parakamera",
-      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/moraitis_intime.jpg?itok=itRGRcg_",
-      "publishedAt": "2026-12-21T18:18:12.000Z"
-    },
-    {
       "id": "a74fbdb4f54eaa69",
       "sourceId": "monobala",
       "title": "Παναθηναϊκός: Ποιες μεταγραφές θα κάνει άμεσα ενόψει Γενάρη (video)",
@@ -491,33 +599,6 @@
       "publishedAt": "2026-12-21T18:13:35.000Z"
     },
     {
-      "id": "f79dda8986883040",
-      "sourceId": "gazzetta",
-      "title": "Νίστρουπ: Ο Τόμας Φρανκ τον αποθέωσε και τον βλέπει προπονητή στην Premier League",
-      "summary": "Με ιδιαίτερα κολακευτικά λόγια αναφέρθηκε στον Τζέικομπ Νίστρουπ ο Δανός τεχνικός της Κρίσταλ Πάλας, Τόμας Φρανκ, εκφράζοντας την πεποίθηση πως ο προπονητής του Παναθηναϊκού έχει τις δυνατότητες να εργαστεί στο μέλλον στην Premier League.",
-      "url": "https://www.gazzetta.gr/football/superleague/2597195/nistroyp-o-tomas-frank-ton-apotheose-kai-ton-blepei-proponiti-stin",
-      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/nistroup_0.jpg?itok=a-U_vPFk",
-      "publishedAt": "2026-12-21T17:51:36.000Z"
-    },
-    {
-      "id": "0b3201d7d16ea30c",
-      "sourceId": "gazzetta",
-      "title": "Τσιριβέγια: «Οι τελευταίοι έξι μήνες ήταν δύσκολοι για μένα»",
-      "summary": "Ο Πέδρο Τσιριβέγια έκανε μία απολογιστική ανάρτηση για το έτος που φεύγει και παραδέχθηκε τις δυσκολίες που βιώνει τους τελευταίους μήνες στον Παναθηναϊκό.",
-      "url": "https://www.gazzetta.gr/football/superleague/2597185/tsiribegia-oi-teleytaioi-exi-mines-itan-dyskoloi-gia-mena",
-      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/chirivella_intime.jpg?itok=UoJR9Gsw",
-      "publishedAt": "2026-12-21T17:01:51.000Z"
-    },
-    {
-      "id": "6145cb24035cf5fd",
-      "sourceId": "gazzetta",
-      "title": "Παναθηναϊκός: Η αποθέωση σε Νίστρουπ, Πελίστρι, Φαν Ντρόνγκελεν",
-      "summary": "Η παρακάμερα του Παναθηναϊκού για το ματς με τον Ηρακλή.",
-      "url": "https://www.gazzetta.gr/football/superleague/2597145/panathinaikos-i-apotheosi-se-nistroyp-pelistri-fan-ntrongkelen",
-      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/nistroyp_4.jpg?itok=yWo7na2J",
-      "publishedAt": "2026-12-21T16:20:56.000Z"
-    },
-    {
       "id": "9803fa0f04f43031",
       "sourceId": "monobala",
       "title": "Παναθηναϊκός: Υποβλήθηκε σε επέμβαση ο Ντε Φράι",
@@ -525,42 +606,6 @@
       "url": "https://monobala.gr/panathinaikos-ypovlithike-se-epemvasi-o-nte-frai/",
       "imageUrl": "https://monobala.gr/wp-content/uploads/2026/09/DE-VRIJ.jpg",
       "publishedAt": "2026-12-21T16:08:25.000Z"
-    },
-    {
-      "id": "fe0768dfbbe14040",
-      "sourceId": "gazzetta",
-      "title": "Ντε Φράι: Μπήκε στο χειρουργείο για τον καρπό ο Ολλανδός στόπερ",
-      "summary": "Ο άσος του Παναθηναϊκού Στέφαν ντε Φράι έπαιζε έναν μήνα με σπασμένο καρπό και σήμερα πέρασε την πόρτα του χειρουργείου.",
-      "url": "https://www.gazzetta.gr/football/superleague/2597139/nte-frai-mpike-sto-heiroyrgeio-o-ollandos-stoper",
-      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/nte_frai_4.jpg?itok=gVdUDyCc",
-      "publishedAt": "2026-12-21T16:04:09.000Z"
-    },
-    {
-      "id": "01de9d90b6073207",
-      "sourceId": "gazzetta",
-      "title": "Αντωνιάδης: «Άγγιξα τις κολώνες στον Βοτανικό κι έκανα πέντε λεπτά να συνέλθω»",
-      "summary": "Οι ατάκες του Αντώνη Αντωνιάδη για τον Παναθηναϊκό, τον Βοτανικό και τον Μίμη Δομάζο.",
-      "url": "https://www.gazzetta.gr/football/superleague/2597130/antoniadis-aggixa-tis-kolones-ston-botaniko-ki-ekana-pente-lepta-na",
-      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/antoniadis.jpg?itok=XicgDm9N",
-      "publishedAt": "2026-12-21T15:41:26.000Z"
-    },
-    {
-      "id": "88c454a0b956fbd1",
-      "sourceId": "gazzetta",
-      "title": "Παναθηναϊκός: Τα συγχαρητήρια στον Ομπράντοβιτς",
-      "summary": "Η ΚΑΕ Παναθηναϊκός συνεχάρη τον Ζέλικο Ομπράντοβιτς για την επιλογή του στο «Hall of Fame» της FIBA, για το 2027.",
-      "url": "https://www.gazzetta.gr/basketball/euroleague/2597103/panathinaikos-ta-sygharitiria-ston-omprantobits",
-      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/panathinaikos_bc_1.jpg?itok=SdfuMOKt",
-      "publishedAt": "2026-12-21T14:52:12.000Z"
-    },
-    {
-      "id": "86188c15c21238c4",
-      "sourceId": "gazzetta",
-      "title": "Παναθηναϊκός: Μοίρασαν δώρα και χαμόγελα Χουάντσο και Μωραΐτης σε μικρούς και μεγάλους",
-      "summary": "Χούαντσο Ερνγανγκόμεθ και Δημήτρης Μωραΐτης μοίρασαν χαμόγελα και δώρα σε μικρούς και μεγάλους με αφορμή το EuroLeague One Team.",
-      "url": "https://www.gazzetta.gr/basketball/euroleague/2597100/panathinaikos-moirasan-dora-kai-hamogela-hoyantso-kai-moraitis-se",
-      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/ernagomez_moaitis_xpaobcgr.jpg?itok=rpRdb4Nw",
-      "publishedAt": "2026-12-21T14:43:51.000Z"
     },
     {
       "id": "4463a58d7192e79b",
@@ -741,24 +786,6 @@
       "url": "https://monobala.gr/pou-tha-deite-to-panathinaikos-iraklis/",
       "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/PANATHINAIKOS-IRAKLIS.jpg",
       "publishedAt": "2026-12-20T00:25:01.000Z"
-    },
-    {
-      "id": "0c410d9933538cfe",
-      "sourceId": "monobala",
-      "title": "«ΑΕΚ και Παναθηναϊκός για Τσέρνικοφ» – Τι αναφέρουν οι Ρώσοι για τον χαφ της Κράσνονταρ",
-      "summary": "Στο μεταγραφικό στόχαστρο των δύο ελληνικών ομάδων ο Ρώσος μέσος",
-      "url": "https://monobala.gr/aek-kai-panathinaikos-gia-tsernikof-ti-anaferoun-oi-rosoi-gia-ton-chaf-tis-krasnontar/",
-      "imageUrl": "https://monobala.gr/wp-content/uploads/2026/06/%CE%A4%CF%83%CE%B5%CF%81%CE%BD%CE%AF%CE%BA%CE%BF%CF%86.jpg",
-      "publishedAt": "2026-12-19T20:45:10.000Z"
-    },
-    {
-      "id": "869116cb691d50f3",
-      "sourceId": "monobala",
-      "title": "Παναθηναϊκός: Νέο πρόστιμο από την UEFA – Στις 100.500 ευρώ το φετινό ποσό",
-      "summary": "Η UEFA επέβαλε δύο νέες οικονομικές ποινές στους «πράσινους»",
-      "url": "https://monobala.gr/panathinaikos-neo-prostimo-apo-tin-uefa-stis-100-500-evro-to-fetino-poso/",
-      "imageUrl": "https://monobala.gr/wp-content/uploads/2026/08/%CE%A0%CE%91%CE%9F-%CE%9A%CE%9F%CE%A3%CE%9C%CE%9F%CE%A3.jpg",
-      "publishedAt": "2026-12-19T18:51:26.000Z"
     }
   ]
 }
