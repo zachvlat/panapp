@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T01:25:34.139Z",
+  "generatedAt": "2026-12-24T07:52:31.251Z",
   "generator": "scripts/build-news.mjs",
   "notice": "Generated file. Do not edit by hand; run the build:news npm script to refresh.",
   "sources": [
@@ -7,28 +7,28 @@
       "id": "gazzetta",
       "name": "Gazzetta",
       "url": "https://www.gazzetta.gr",
-      "items": 39,
+      "items": 38,
       "ok": true
     },
     {
       "id": "sdna",
       "name": "SDNA",
       "url": "https://www.sdna.gr",
-      "items": 1,
+      "items": 2,
       "ok": true
     },
     {
       "id": "athletiko",
       "name": "Athletiko",
       "url": "https://www.athletiko.gr",
-      "items": 8,
+      "items": 5,
       "ok": true
     },
     {
       "id": "monobala",
       "name": "Monobala",
       "url": "https://monobala.gr",
-      "items": 36,
+      "items": 35,
       "ok": true
     },
     {
@@ -41,13 +41,40 @@
   ],
   "items": [
     {
-      "id": "20e31e1c7c93ae74",
+      "id": "afcf2e3371cde04c",
       "sourceId": "sdna",
-      "title": "FMD: Στο 64% οι πιθανότητες τίτλου για τον Παναθηναϊκό μετά το Χ στο Ολυμπιακός-ΑΕΚ",
-      "summary": "Το εξ αναβολής ντέρμπι του Ολυμπιακού με την ΑΕΚ στο «Γ. Καραϊσκάκης» βρήκε τις δύο ομάδες ισόπαλες (1-1), με μεγάλο κερδισμένο τον Παναθηναϊκό, που...",
-      "url": "https://www.sdna.gr/podosfairo/1499810_fmd-sto-64-oi-pithanotites-titloy-gia-ton-panathinaiko-meta-h-sto-olympiakos-aek",
-      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/7216070_090504_144605%5B1%5D.jpg?itok=NED6IMZg",
-      "publishedAt": "2026-12-24T00:13:00.000Z"
+      "title": "Φρουκ: «Ενδιαφέρον, αλλά όχι επίσημη πρόταση από τον Παναθηναϊκό»",
+      "summary": "Ο Τόνι Φρουκ επιβεβαίωσε πως υπήρξε ενδιαφέρον του Παναθηναϊκού για την απόκτησή του, αλλά όχι πρόταση.",
+      "url": "https://www.sdna.gr/podosfairo/1499893_froyk-endiaferon-alla-ohi-episimi-protasi-apo-ton-panathinaiko",
+      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/fruk242.jpg?itok=eICV1jtZ",
+      "publishedAt": "2026-12-24T07:41:22.000Z"
+    },
+    {
+      "id": "2db048c0a48533aa",
+      "sourceId": "athletiko",
+      "title": "Οι τρεις μεταγραφές που θέλει να κάνει ο Παναθηναϊκός τον Ιανουάριο - Τι ισχύει με Βάργκας και Κρίστενσεν",
+      "summary": "Ο Παναθηναϊκός ετοιμάζεται να μπει δυναμικά στη χειμερινή μεταγραφική περίοδο, με στόχο να καλύψει τις ανάγκες του ρόστερ του και να ενισχύσει ακόμη ...",
+      "url": "https://www.athletiko.gr/oi-treis-metagrafes-poy-thelei-na-kanei-o-panathinaikos-ton-ianoyario-ti-ischyei-me-vargkas-kai-kristensen-124616",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/5512280.jpg?crop=2048,1152,0,0",
+      "publishedAt": "2026-12-24T07:05:00.000Z"
+    },
+    {
+      "id": "c6c476a17ff1119f",
+      "sourceId": "sdna",
+      "title": "Στο -6, στο -8, στο -14, αλλά ο Παναθηναϊκός δεν κοιτάει πίσω, μόνο ψηλότερα!",
+      "summary": "Άγιος Βασίλης είναι αυτός που πληρώνει, αυτός που βρίσκει και φέρνει τους παίκτες, αυτός που δουλεύει την ομάδα, εκείνοι που φορούν την φανέλα. Οι...",
+      "url": "https://www.sdna.gr/podosfairo/1499878_sto-6-sto-8-sto-14-alla-o-panathinaikos-den-koitaei-piso-mono-psilotera",
+      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/panatha047.jpg?itok=vPsxtkvk",
+      "publishedAt": "2026-12-24T07:01:01.000Z"
+    },
+    {
+      "id": "fd2b76be060c5bcc",
+      "sourceId": "gazzetta",
+      "title": "Παναθηναϊκός: Όταν δέχεσαι 73 πόντους, δεν γίνεται να χάνεις...",
+      "summary": "Ο Γιώργος Κούβαρης γράφει για την ήττα του Παναθηναϊκού από την Ντουμπάι BC στα Ηνωμένα Αραβικά Εμιράτα και στέκεται στην κακή επιθετική λειτουργία των «πρασίνων» οι οποίοι παρουσιάστηκαν παντελώς ασύνδετοι και με λάθος νοοτροπία.",
+      "url": "https://www.gazzetta.gr/basketball/euroleague/2597815/panathinaikos-otan-dehesai-73-pontoys-den-ginetai-na-haneis",
+      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/nunn_intime_1_0.jpg?itok=SOLThE1W",
+      "publishedAt": "2026-12-24T06:45:00.000Z"
     },
     {
       "id": "680a86d6fa83b18f",
@@ -158,15 +185,6 @@
       "publishedAt": "2026-12-23T19:09:29.000Z"
     },
     {
-      "id": "196cbf739ef8e624",
-      "sourceId": "athletiko",
-      "title": "Ο κόσμος του Παναθηναϊκού περίμενε την αποστολή έξω από το γήπεδο παρά την ήττα στο Ντουμπάι",
-      "summary": "Το παιχνίδι στο Ντουμπάι ήταν ντέρμπι ως το τέλος. Ο Παναθηναϊκός αν και στο δεύτερο δεκάλεπτο παραδόθηκε στο ρυθμό της Ντουμπάι έδειξε σημάδια ...",
-      "url": "https://www.athletiko.gr/o-kosmos-toy-panathinaikoy-perimene-tin-apostoli-exo-apo-to-gipedo-para-tin-itta-sto-ntoympai-124566",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/7219896.JPG?crop=2048,1152,0,0",
-      "publishedAt": "2026-12-23T19:06:00.000Z"
-    },
-    {
       "id": "0cabef066794b2f1",
       "sourceId": "gazzetta",
       "title": "Ομπράντοβιτς: «Πρέπει να έχουμε τον στόχο στο μυαλό μας, να καταλάβουμε ότι υπάρχουν κάποια πράγματα που πρέπει να αλλάξουμε»",
@@ -176,15 +194,6 @@
       "publishedAt": "2026-12-23T19:00:57.000Z"
     },
     {
-      "id": "7bbebba1a7dca7a5",
-      "sourceId": "athletiko",
-      "title": "Ο ΠΑΟΚ κόντρα στον Παναθηναϊκό στα προημιτελικά του Superbet Κυπέλλου Ελλάδας",
-      "summary": "Τον χαρακτηρισμό του φαβορί απέναντι στην ΑΕΛ επιβεβαίωσε ο ΠΑΟΚ. Επικράτησε 4-0 στο γήπεδο της Τούμπας για τα playoffs του Superbet Κυπέλλου Ελλάδας ...",
-      "url": "https://www.athletiko.gr/o-paok-kontra-ston-panathinaiko-sta-proimitelika-toy-superbet-kypelloy-elladas-124563",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/pao5498634.jpg?crop=2048,1152,1,0",
-      "publishedAt": "2026-12-23T18:57:00.000Z"
-    },
-    {
       "id": "11c5b10c9c9158e7",
       "sourceId": "gazzetta",
       "title": "Προημιτελικά Κυπέλλου: Παναθηναϊκός - ΠΑΟΚ και στο βάθος Ολυμπιακός",
@@ -192,24 +201,6 @@
       "url": "https://www.gazzetta.gr/football/kypello-elladas/2597795/proimitelika-kypelloy-panathinaikos-paok-kai-sto-bathos-olympiakos",
       "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/panathinaikos_-_paok_1.jpg?itok=04cF6f82",
       "publishedAt": "2026-12-23T18:55:05.000Z"
-    },
-    {
-      "id": "3029167f338bae7d",
-      "sourceId": "athletiko",
-      "title": "Ομπράντοβιτς: «Πρέπει να καταλάβουμε ότι υπάρχουν πράγματα που πρέπει να αλλάξουμε»",
-      "summary": "Ο Ζέλικο Ομπράντοβιτς μίλησε στη Συνέντευξη Τύπου μετά το παιχνίδι του Παναθηναϊκού με την Dubai Basketball (23/12, 73-70) για τις χαμένες βολές της ...",
-      "url": "https://www.athletiko.gr/omprantovits-prepei-na-katalavoyme-oti-yparchoyn-pragmata-poy-prepei-na-allaxoyme-124565",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/7219893.JPG?crop=2048,1152,0,0",
-      "publishedAt": "2026-12-23T18:54:00.000Z"
-    },
-    {
-      "id": "ca2539f5f2742ad6",
-      "sourceId": "athletiko",
-      "title": "Πασκουάλ: «Δεν ήταν το καλύτερό μας ματς, αλλά είναι σημαντική νίκη λόγω της ποιότητας του Παναθηναϊκού»",
-      "summary": "Παιχνίδι για... γερά νεύρα ανάμεσα σε Dubai BC και Παναθηναϊκό στην Coca-Cola Arena, για τη 19η αγωνιστική της EuroLeague. Οι «πράσινοι» ...",
-      "url": "https://www.athletiko.gr/paskoyal-den-itan-to-kalytero-mas-mats-alla-einai-simantiki-niki-logo-tis-poiotitas-toy-panathinaikoy-124557",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/29/6830256.jpg?crop=2048,1152,0,0",
-      "publishedAt": "2026-12-23T18:37:00.000Z"
     },
     {
       "id": "1ff4e50009800b02",
@@ -500,24 +491,6 @@
       "publishedAt": "2026-12-22T20:01:14.000Z"
     },
     {
-      "id": "5099d27ed3305a1b",
-      "sourceId": "gazzetta",
-      "title": "Ολυμπιακός - Παναθηναϊκός 1-3: Τα highlights του αγώνα",
-      "summary": "Ο Παναθηναϊκός επικράτησε και στο Ρέντη του Ολυμπιακού με 3-1 και κατέκτησε το Novibet League Cup. Στο βίντεο που ακολουθεί δείτε τις καλύτερες στιγμές του αγώνα.",
-      "url": "https://www.gazzetta.gr/volleyball/league-cup/2597505/olympiakos-panathinaikos-1-3-ta-highlights-toy-agona",
-      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/5516511_1.jpg?itok=4ktDDPtu",
-      "publishedAt": "2026-12-22T19:21:18.000Z"
-    },
-    {
-      "id": "da92da6833aa74e0",
-      "sourceId": "gazzetta",
-      "title": "Παναθηναϊκός: Απονομή στη Λεωφόρο για τους θριαμβευτές",
-      "summary": "Ο Παναθηναϊκός θριάμβευσε με 3-1 επί του Ολυμπιακού στον δεύτερο τελικό του Novibet League Cup με την απονομή της κούπας να γίνει σε λίγη ώρα στην Λεωφόρο όπου και θα υπάρχει υποδοχή από τον κόσμο των «πρασίνων».",
-      "url": "https://www.gazzetta.gr/volleyball/league-cup/2597501/panathinaikos-aponomi-stin-leoforo-gia-toys-thriambeytes",
-      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/5516358_1.jpg?itok=lQSGGUPR",
-      "publishedAt": "2026-12-22T19:08:07.000Z"
-    },
-    {
       "id": "c7cff57a157e528f",
       "sourceId": "monobala",
       "title": "Παναθηναϊκός: Τι ισχύει με τα μεταγραφικά και η περίπτωση Τσερνίκοφ (video)",
@@ -786,15 +759,6 @@
       "url": "https://monobala.gr/panathinaikos-sto-7-kai-tora-echei-tin-efkairia-na-tous-valei-akomi-megalyteri-piesi/",
       "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/Panathinaikos-11-2.jpg",
       "publishedAt": "2026-12-20T11:43:47.000Z"
-    },
-    {
-      "id": "569beb68b04f3481",
-      "sourceId": "monobala",
-      "title": "Αντίνο: «Δεν δίστασα ούτε δευτερόλεπτο να έρθω στον Παναθηναϊκό»",
-      "summary": "Μια πιο προσωπική εικόνα για τη ζωή του μακριά από το χορτάρι έδωσε ο Αργεντίνος",
-      "url": "https://monobala.gr/antino-den-distasa-oute-defterolepto-na-ertho-ston-panathinaiko/",
-      "imageUrl": "https://monobala.gr/wp-content/uploads/2026/11/%CE%A3%CE%91%CE%9D%CE%A4%CE%99%CE%9D%CE%9F-%CE%91%CE%9D%CE%A4%CE%99%CE%9D%CE%9F.jpg",
-      "publishedAt": "2026-12-20T07:57:31.000Z"
     }
   ]
 }
