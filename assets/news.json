@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T20:55:00.844Z",
+  "generatedAt": "2026-12-24T01:25:34.139Z",
   "generator": "scripts/build-news.mjs",
   "notice": "Generated file. Do not edit by hand; run the build:news npm script to refresh.",
   "sources": [
@@ -14,14 +14,14 @@
       "id": "sdna",
       "name": "SDNA",
       "url": "https://www.sdna.gr",
-      "items": 2,
+      "items": 1,
       "ok": true
     },
     {
       "id": "athletiko",
       "name": "Athletiko",
       "url": "https://www.athletiko.gr",
-      "items": 12,
+      "items": 8,
       "ok": true
     },
     {
@@ -40,6 +40,24 @@
     }
   ],
   "items": [
+    {
+      "id": "20e31e1c7c93ae74",
+      "sourceId": "sdna",
+      "title": "FMD: Στο 64% οι πιθανότητες τίτλου για τον Παναθηναϊκό μετά το Χ στο Ολυμπιακός-ΑΕΚ",
+      "summary": "Το εξ αναβολής ντέρμπι του Ολυμπιακού με την ΑΕΚ στο «Γ. Καραϊσκάκης» βρήκε τις δύο ομάδες ισόπαλες (1-1), με μεγάλο κερδισμένο τον Παναθηναϊκό, που...",
+      "url": "https://www.sdna.gr/podosfairo/1499810_fmd-sto-64-oi-pithanotites-titloy-gia-ton-panathinaiko-meta-h-sto-olympiakos-aek",
+      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/7216070_090504_144605%5B1%5D.jpg?itok=NED6IMZg",
+      "publishedAt": "2026-12-24T00:13:00.000Z"
+    },
+    {
+      "id": "680a86d6fa83b18f",
+      "sourceId": "athletiko",
+      "title": "«Πάγωσαν» όλοι στην EuroLeague με τον Μπολμάρο - Τα μηνύματα στήριξης από Ολυμπιακό και Παναθηναϊκό",
+      "summary": "Ο Λεάντρο Μπολμάρο έμεινε για αρκετή ώρα καθηλωμένος στο παρκέ του Μιλάνου, μετά από μία σοκαριστική πτώση που «πάγωσε» τους πάντες. Οι φωτογραφίες ...",
+      "url": "https://www.athletiko.gr/pagosan-oloi-stin-euroleague-me-ton-mpolmaro-ta-minymata-stirixis-apo-olympiako-kai-panathinaiko-124597",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/imago1087494636h.jpg?crop=2048,1151,0,168",
+      "publishedAt": "2026-12-23T21:19:00.000Z"
+    },
     {
       "id": "58c79deb6c960212",
       "sourceId": "athletiko",
@@ -75,24 +93,6 @@
       "url": "https://www.gazzetta.gr/basketball/euroleague/2597818/ntoympai-bc-panathinaikos-73-70-ta-highlighs-tis-prasinis-ittas",
       "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/shengelia_intime_1.jpg?itok=MpUgPAj7",
       "publishedAt": "2026-12-23T20:04:03.000Z"
-    },
-    {
-      "id": "5722879880eaf32d",
-      "sourceId": "sdna",
-      "title": "Βαθμολογία Stoiximan Super League: Ισόπαλο το ντέρμπι με νικητή τον... Παναθηναϊκό!",
-      "summary": "To 1-1 στο Γεώργιος Καραϊσκάκης που διαμορφώθηκε με γκολ του Ρότα στις καθυστερήσεις άφησε δεύτερο και στο -6 τον Ολυμπιακό και τρίτη στο -8 από την...",
-      "url": "https://www.sdna.gr/podosfairo/1499736_bathmologia-stoiximan-super-league-isopalo-ntermpi-me-nikiti-ton-panathinaiko",
-      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/5518835.jpg?itok=C5mLjIfw",
-      "publishedAt": "2026-12-23T20:02:26.000Z"
-    },
-    {
-      "id": "6a4a697a33490afb",
-      "sourceId": "sdna",
-      "title": "Ολυμπιακός - ΑΕΚ 1-1",
-      "summary": "Η ΑΕΚ δεν άξιζε να χάσει στο Καραϊσκάκη και ο Ρότα απέδωσε δικαιοσύνη με μπάζερ μπίτερ! Το 1-1 αφήνει ζωντανή την Ένωση και στέλνει τον Παναθηναϊκό...",
-      "url": "https://www.sdna.gr/podosfairo/1499747_olympiakos-aek-1-1",
-      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/5519376.jpg?itok=1Ng1IhA7",
-      "publishedAt": "2026-12-23T20:01:00.000Z"
     },
     {
       "id": "647396fba03dbdd8",
@@ -239,15 +239,6 @@
       "publishedAt": "2026-12-23T18:25:30.000Z"
     },
     {
-      "id": "78d350b35c29814b",
-      "sourceId": "athletiko",
-      "title": "Λακωνικός ο Ομπράντοβιτς: «Κάναμε λάθη και πήραμε κακές αποφάσεις»",
-      "summary": "Δύσκολα τα βρήκε ο Παναθηναϊκός στα Ηνωμένα Αραβικά Εμιράτα εναντίον της Dubai BC για την 19η αγωνιστική της EuroLeague. Οι «πράσινοι» εμφάνισαν ...",
-      "url": "https://www.athletiko.gr/omprantovits-124546",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/5504837.jpg",
-      "publishedAt": "2026-12-23T18:22:00.000Z"
-    },
-    {
       "id": "f916cbba85aafd00",
       "sourceId": "gazzetta",
       "title": "Ντουμπάι BC: Ο Γουόκαπ πέτυχε season high κόντρα στον Παναθηναϊκό",
@@ -273,42 +264,6 @@
       "url": "https://www.gazzetta.gr/basketball/euroleague/2597737/euroleague",
       "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/rogkavopoulos_eurokinisi_1.jpg?itok=nBqRX7we",
       "publishedAt": "2026-12-23T18:08:10.000Z"
-    },
-    {
-      "id": "2bce0ca5e748ea30",
-      "sourceId": "athletiko",
-      "title": "Η βαθμολογία της EuroLeague μετά την ήττα του Παναθηναϊκού από την Dubai BC",
-      "summary": "Παιχνίδι για... γερά νεύρα ανάμεσα σε Dubai BC και Παναθηναϊκό στην Coca-Cola Arena, για τη 19η αγωνιστική της EuroLeague. Οι «πράσινοι» ...",
-      "url": "https://www.athletiko.gr/i-vathmologia-tis-euroleague-meta-to-paichnidi-toy-panathinaikoy-me-tin-dubai-bc-124509",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/7219821.JPG?crop=2048,1151,0,107",
-      "publishedAt": "2026-12-23T18:07:00.000Z"
-    },
-    {
-      "id": "5d453cf5ac6555ab",
-      "sourceId": "athletiko",
-      "title": "Πότε είναι το επόμενο ματς του Παναθηναϊκού στην EuroLeague",
-      "summary": "Μετά τον αγώνα με την Dubai Basketball (73-70, 23/12), ο Παναθηναϊκός συνεχίζει την εκτός συνόρων... περιοδεία του, όσον αφορά τα παιχνίδια της ...",
-      "url": "https://www.athletiko.gr/pote-einai-to-epomeno-mats-toy-panathinaikoy-stin-euroleague-124504",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/7113745.JPG?crop=2048,1152,0,0",
-      "publishedAt": "2026-12-23T18:07:00.000Z"
-    },
-    {
-      "id": "40f4ad95b852d738",
-      "sourceId": "athletiko",
-      "title": "Ένας Ναν δεν αρκούσε για τον Παναθηναϊκό, λάθη και αστοχία των υποχρέωσαν σε ήττα στο Ντουμπάι",
-      "summary": "Το παιχνίδι στο Ντουμπάι ήταν ντέρμπι ως το τέλος. Ο Παναθηναϊκός αν και στο δεύτερο δεκάλεπτο παραδόθηκε στο ρυθμό της Ντουμπάι έδειξε σημάδια ...",
-      "url": "https://www.athletiko.gr/enas-nan-den-arkoyse-gia-ton-panathinaiko-lathi-kai-astochia-ton-ypochreosan-se-itta-sto-ntoympai-124515",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/5518571.jpg",
-      "publishedAt": "2026-12-23T18:05:00.000Z"
-    },
-    {
-      "id": "900aa4c939471cee",
-      "sourceId": "athletiko",
-      "title": "Χωρίς Μπαρτόλο ο Αστέρας AKTOR κόντρα στον Παναθηναϊκό",
-      "summary": "Ένας από τους μεγάλους πρωταγωνιστές της νίκης - πρόκρισης του Αστέρα AKTOR επί του ΟΦΗ για τα προημιτελικά του Superbet Κυπέλλου Ελλάδας ήταν ο ...",
-      "url": "https://www.athletiko.gr/choris-mpartolo-o-asteras-aktor-kontra-ston-panathinaiko-124542",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/7214586.JPG?crop=2048,1151,0,107",
-      "publishedAt": "2026-12-23T17:45:00.000Z"
     },
     {
       "id": "b4c3505a361edbbd",
