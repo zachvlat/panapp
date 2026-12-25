@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T15:41:33.398Z",
+  "generatedAt": "2026-12-25T20:52:27.476Z",
   "generator": "scripts/build-news.mjs",
   "notice": "Generated file. Do not edit by hand; run the build:news npm script to refresh.",
   "sources": [
@@ -7,14 +7,14 @@
       "id": "gazzetta",
       "name": "Gazzetta",
       "url": "https://www.gazzetta.gr",
-      "items": 38,
+      "items": 39,
       "ok": true
     },
     {
       "id": "sdna",
       "name": "SDNA",
       "url": "https://www.sdna.gr",
-      "items": 3,
+      "items": 1,
       "ok": true
     },
     {
@@ -28,7 +28,7 @@
       "id": "monobala",
       "name": "Monobala",
       "url": "https://monobala.gr",
-      "items": 33,
+      "items": 31,
       "ok": true
     },
     {
@@ -40,6 +40,87 @@
     }
   ],
   "items": [
+    {
+      "id": "aec1fbfc63299cad",
+      "sourceId": "monobala",
+      "title": "Τσερνίκοφ, Νταβιντασβίλι, Νάνασι – Όλα όσα ισχύουν στην πράσινη μεταγραφολογία",
+      "summary": "Ο Παναθηναϊκός ετοιμάζεται για τα πρώτα μεταγραφικά του «χτυπήματα»",
+      "url": "https://monobala.gr/tsernikof-ntavintasvili-nanasi-ola-osa-ischyoun-stin-prasini-metagrafologia/",
+      "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/Panathinaikos-16.jpg",
+      "publishedAt": "2026-12-25T19:40:14.000Z"
+    },
+    {
+      "id": "12dbefdcb449cbb9",
+      "sourceId": "athletiko",
+      "title": "Ο Γερεμέγεφ πετά «φωτιές» με την Περσίγια - Πρώτος σκόρερ στο πρωτάθλημα Ινδονησίας",
+      "summary": "Επειτα από 3,5 χρόνια καριέρας στη χώρα μας με τις φανέλες των Λεβαδειακού, Παναθηναϊκού και ΠΑΟΚ ο Αλεξάντερ Γερεμέγεφ αποχώρησε και συνεχίζει την ...",
+      "url": "https://www.athletiko.gr/o-geremegef-peta-foties-me-tin-persigia-protos-skorer-sto-protathlima-indonisias-124809",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/jeremejevhywpbbxldarhvyuukngw.jpg?crop=2048,1152,0,192",
+      "publishedAt": "2026-12-25T19:32:00.000Z"
+    },
+    {
+      "id": "a5a8ef6a283a13e5",
+      "sourceId": "athletiko",
+      "title": "Οταν ο Νάνασι έκανε τη ζημιά στον ΠΑΟΚ – Τα τρία γκολ του Σουηδού που εξετάζει ο Παναθηναϊκός",
+      "summary": "Μία από τις περιπτώσεις ποδοσφαιριστών που έχουν προταθεί και εξετάζονται από τους ανθρώπους του Παναθηναϊκού ενόψει της χειμερινής μεταγραφικής ...",
+      "url": "https://www.athletiko.gr/otan-o-nanasi-ekane-ti-zimia-ston-paok-ta-tria-gkol-toy-soyidoy-poy-exetazei-o-panathinaikos-124808",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/4353177.jpg?crop=2048,1152,0,56",
+      "publishedAt": "2026-12-25T18:44:00.000Z"
+    },
+    {
+      "id": "df9bda88fcdd2bc2",
+      "sourceId": "sdna",
+      "title": "Secret Santa στον Παναθηναϊκό και το δώρο… σκάκι του Μπόνγκα (vid)",
+      "summary": "Σε χριστουγεννιάτικη και εορταστική διάθεση παίκτες και σταφ του Παναθηναϊκού!",
+      "url": "https://www.sdna.gr/mpasket/1500237_secret-santa-ston-panathinaiko-kai-doro-skaki-toy-mpongka-vid",
+      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/5346462.jpg?itok=d0Cl6oBm",
+      "publishedAt": "2026-12-25T18:40:03.000Z"
+    },
+    {
+      "id": "c548a30ca4889a55",
+      "sourceId": "gazzetta",
+      "title": "ΠΑΟΚ: Σε φουλ ρυθμούς εν όψει Παναθηναϊκού",
+      "summary": "Ο ΠΑΟΚ δεν χαλαρώνει ούτε μέσα στις γιορτές, καθώς προετοιμάζεται ανήμερα των Χριστουγέννων για την αναμέτρηση με τον Παναθηναϊκό (27/12, 17:30).",
+      "url": "https://www.gazzetta.gr/basketball/basket-league/2598186/paok-se-foyl-rythmoys-en-opsei-panathinaikoy",
+      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/paokpost.jpg?itok=TTT6sg2h",
+      "publishedAt": "2026-12-25T18:37:46.000Z"
+    },
+    {
+      "id": "de2eaf8422deb9ff",
+      "sourceId": "athletiko",
+      "title": "Ο Παναθηναϊκός έχει «ανοιχτά ραντάρ» για τον Νάνασι - Το προφίλ του και η... ανάγκη του Στρασβούργου",
+      "summary": "Ο Παναθηναϊκός συνεχίζει τις... μεταγραφικές διεργασίες, ενόψει και της χειμερινής περιόδου, με την ενίσχυση της μεσοεπιθετικής γραμμής να βρίσκεται ...",
+      "url": "https://www.athletiko.gr/o-panathinaikos-echei-anoichta-rantar-gia-ton-nanasi-to-profil-toy-kai-i-anagki-toy-strasvoyrgoy-124805",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/4353261.jpg?crop=2048,1152,1,86",
+      "publishedAt": "2026-12-25T18:23:00.000Z"
+    },
+    {
+      "id": "1ce53e75ddda807c",
+      "sourceId": "gazzetta",
+      "title": "Παναθηναϊκός: Ο secret Santa του Ομπράντοβιτς ήταν ο Διαμαντίδης!",
+      "summary": "Ο Παναθηναϊκός έβαλε τους παίκτες και τους ανθρώπους του σε χριστουγεννιάτικο κλίμα, ζητώντας τους να αποκαλύψουν τι δώρο θα επέλεγαν λόγω... secret Santa.",
+      "url": "https://www.gazzetta.gr/basketball/euroleague/2598183/panathinaikos-o-secret-santa-toy-omprantobits-itan-o-diamantidis",
+      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/diamantidis_screen.jpg?itok=u4oLKdXc",
+      "publishedAt": "2026-12-25T18:12:08.000Z"
+    },
+    {
+      "id": "48cc3807ddb54fd2",
+      "sourceId": "athletiko",
+      "title": "Το Secret Santa του Παναθηναϊκού: Η ιδιαίτερη επιλογή του Ναν και το σκυλάκι στον... papi (video)",
+      "summary": "Στο πνεύμα των Χριστουγέννων μπήκε ο Παναθηναϊκός , με τους παίκτες και τα μέλη του προπονητικού επιτελείου να αποκαλύπτουν ποια δώρα θα επέλεγαν για ...",
+      "url": "https://www.athletiko.gr/to-secret-santa-toy-panathinaikoy-i-ferrrari-toy-fransisko-kai-to-skylaki-ston-papi-video-124804",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/47955.JPG?crop=2048,1152,0,0",
+      "publishedAt": "2026-12-25T17:44:00.000Z"
+    },
+    {
+      "id": "863f7f34c73f7108",
+      "sourceId": "gazzetta",
+      "title": "Παναθηναϊκός: «Ενδιαφέρον για τον Νταβιτασβίλι», σύμφωνα με τους Κροάτες",
+      "summary": "Δημοσίευμα από την Κροατία υποστηρίζει πως ο Παναθηναϊκός είναι μία από τις ομάδες που βρίσκονται στο «παιχνίδι» της απόκτησης του Ζούρικο Νταβιτασβίλι.",
+      "url": "https://www.gazzetta.gr/football/superleague/2598179/panathinaikos-endiaferon-gia-ton-ntabitasbili-symfona-me-toys-kroates",
+      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-07/zuriko_davitashvili.jpg?itok=mcoeuYB2",
+      "publishedAt": "2026-12-25T17:02:57.000Z"
+    },
     {
       "id": "2a0a85be3dc8d2a2",
       "sourceId": "monobala",
@@ -53,7 +134,7 @@
       "id": "883b816841e87ca5",
       "sourceId": "gazzetta",
       "title": "Παναθηναϊκός: Αψήφησε την κατάρα των τραυματισμών",
-      "summary": "Η σπουδαία πορεία του Παναθηναϊκού στο πρώτο μισό της σεζόν παίρνει ακόμη μεγαλύτερα αξία λόγω των απωλειών που ήρθαν κατά τη διάρκειά της.",
+      "summary": "Η σπουδαία πορεία του Παναθηναϊκού στο πρώτο μισό της σεζόν παίρνει ακόμη μεγαλύτερα αξία λόγω των απωλειών που ήρθαν κατά τη διάρκειά του.",
       "url": "https://www.gazzetta.gr/football/superleague/2598013/panathinaikos-apsifise-tin-katara-ton-traymatismon",
       "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/no7andino_unahi.jpg?itok=pib3SDIH",
       "publishedAt": "2026-12-25T15:00:00.000Z"
@@ -77,24 +158,6 @@
       "publishedAt": "2026-12-25T13:55:00.000Z"
     },
     {
-      "id": "f8908adb8031106f",
-      "sourceId": "sdna",
-      "title": "ΜΜΕ Ισπανίας: «Αυτό το ποσό είναι διατεθειμένος να δώσει για τον Ντομίνγκες ο Παναθηναϊκός»",
-      "summary": "Όλα όσα αναφέρουν τα ισπανικά μέσα για την περίπτωση του Σέρτζι Ντομίνγκες και το ενδιαφέρον του Παναθηναϊκού",
-      "url": "https://www.sdna.gr/podosfairo/1500197_mme-ispanias-ayto-poso-einai-diatetheimenos-na-dosei-gia-ton-ntomingkes-o",
-      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/Stigmiotypo%202026-12-25%2C%203.02.25%20mm.png?itok=70lvmwRg",
-      "publishedAt": "2026-12-25T13:03:00.000Z"
-    },
-    {
-      "id": "07bcbfbe903bcde1",
-      "sourceId": "sdna",
-      "title": "Ζέκα: «Κανείς δεν περίμενε ότι θα ήμασταν πρώτοι»",
-      "summary": "Ο Κάρλος Ζέκα μίλησε για τη φετινή πορεία του Παναθηναϊκού, τις μεγάλες αλλαγές στον σύλλογο, την προσπάθεια που γίνεται για επιστροφή στους τίτλους,...",
-      "url": "https://www.sdna.gr/podosfairo/1500194_zeka-kaneis-den-perimene-oti-tha-imastan-protoi",
-      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/Stigmiotypo%202026-12-25%2C%202.52.58%20mm.png?itok=4wkbekMf",
-      "publishedAt": "2026-12-25T12:52:00.000Z"
-    },
-    {
       "id": "d0c582d006d7a90f",
       "sourceId": "monobala",
       "title": "«Η Ντιναμό ζητά 10 εκατ. ευρώ στον Παναθηναϊκό για τον Ντομίνγκες»",
@@ -102,15 +165,6 @@
       "url": "https://monobala.gr/panathinaikos-i-ntinamo-zita-10-ekat-evro-gia-ton-ntomingkes/",
       "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/dominguez.jpg",
       "publishedAt": "2026-12-25T12:43:45.000Z"
-    },
-    {
-      "id": "a67f280cc2baf1de",
-      "sourceId": "sdna",
-      "title": "Στα χαρτιά έμοιαζαν αταίριαστοι: Η έμπνευση του Νίστρουπ που άλλαξε τον Παναθηναϊκό!",
-      "summary": "Μια απόφαση που άλλαξε την σεζόν του τριφυλλιού.",
-      "url": "https://www.sdna.gr/genikes-eidiseis/1500195_sta-hartia-emoiazan-atairiastoi-i-empneysi-toy-nistroyp-poy-allaxe-ton",
-      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/neestrup3014_1.jpg?itok=7qXjlDWV",
-      "publishedAt": "2026-12-25T12:35:00.000Z"
     },
     {
       "id": "4adfa1a9db411fb0",
@@ -185,24 +239,6 @@
       "publishedAt": "2026-12-25T09:30:52.000Z"
     },
     {
-      "id": "91a62b69e7ac10eb",
-      "sourceId": "athletiko",
-      "title": "«Φαβορί για κατάκτηση της Euroleague ο Ολυμπιακός, ακολουθούν Φενέρμπαχτσε και Παναθηναϊκός»",
-      "summary": "Ο Ολυμπιακός βρίσκεται στην κορυφή της κατάταξης της Euroleague και μαζί έχει τον πρώτο λόγο για κατάκτηση της διοργάνωσης για ακόμα μια σεζόν.Το ...",
-      "url": "https://www.athletiko.gr/favori-gia-kataktisi-tis-euroleague-o-olympiakos-akoloythoyn-fenermpachtse-kai-panathinaikos-124746",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/48/5496369.jpg?crop=2048,1152,1,58",
-      "publishedAt": "2026-12-25T09:16:00.000Z"
-    },
-    {
-      "id": "dec0c1fd5b9bdaa4",
-      "sourceId": "athletiko",
-      "title": "Τι θα γινόταν αν τελείωνε τώρα η Euroleague και με ποιους θα έπαιζαν Ολυμπιακός και Παναθηναϊκός στα playoffs",
-      "summary": "H Euroleague ετοιμάζεται να μπει στην 20η αγωνιστική της. Ο πρώτος γύρος της regular season έφτασε στο τέλος του, με τα μεγάλα παιχνίδια, τις κρίσιμες...",
-      "url": "https://www.athletiko.gr/ti-tha-ginotan-an-teleione-tora-i-euroleague-kai-me-poioys-tha-epaizan-olympiakos-kai-panathinaikos-sta-playoffs-124744",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/7201567.JPG?crop=2048,1152,0,0",
-      "publishedAt": "2026-12-25T08:51:00.000Z"
-    },
-    {
       "id": "f3930d9fe2031a09",
       "sourceId": "monobala",
       "title": "«Ο Ολυμπιακός μπαίνει δυνατά στη διεκδίκηση του Τσέρνικοφ»",
@@ -230,15 +266,6 @@
       "publishedAt": "2026-12-25T08:30:00.000Z"
     },
     {
-      "id": "42dee8c86f6b0ab8",
-      "sourceId": "athletiko",
-      "title": "«Ο Ολυμπιακός μπαίνει σφήνα στην υπόθεση του Τσέρνικοφ»",
-      "summary": "Σφήνα στην υπόθεση του Αλεξάντερ Τσέρνικοφ, ο οποίος βρίσκεται στο μεταγραφικό στόχαστρο του Παναθηναϊκού, φέρεται να μπαίνει ο Ολυμπιακός, σύμφωνα με...",
-      "url": "https://www.athletiko.gr/o-olympiakos-mpainei-sfina-stin-ypothesi-toy-tsernikof-124741",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/35/imago1070109984.jpg?crop=2048,1152,0,40",
-      "publishedAt": "2026-12-25T08:21:00.000Z"
-    },
-    {
       "id": "97f1ab409f35a15a",
       "sourceId": "gazzetta",
       "title": "Παναθηναϊκός: Οικογενειακό γεύμα και Χριστουγεννιάτικες ευχές",
@@ -246,15 +273,6 @@
       "url": "https://www.gazzetta.gr/basketball/euroleague/2598098/panathinaikos-oikogeneiako-geyma-kai-hristoygenniatikes-eyhes",
       "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/zoc_2.jpg?itok=a-z5PKC0",
       "publishedAt": "2026-12-25T08:20:43.000Z"
-    },
-    {
-      "id": "725e9320cfe6fb8b",
-      "sourceId": "athletiko",
-      "title": "Οι ευχές του Παναθηναϊκού για τα Χριστούγεννα (video)",
-      "summary": "Τις δικές της ευχές για τις άγιες ημέρες των Χριστουγέννων έδωσε η ΚΑΕ Παναθηναϊκός, με έναν ξεχωριστό τρόπο.Η «πράσινη» ΚΑΕ ετοίμασε ένα δείπνο για ...",
-      "url": "https://www.athletiko.gr/oi-eyches-toy-panathinaikoy-gia-ta-christoygenna-video-124742",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/obradovic1.jpg",
-      "publishedAt": "2026-12-25T08:17:00.000Z"
     },
     {
       "id": "3fb3bb8efbd01347",
@@ -590,24 +608,6 @@
       "publishedAt": "2026-12-23T16:15:06.000Z"
     },
     {
-      "id": "69d184c7a34ed39d",
-      "sourceId": "gazzetta",
-      "title": "Ντουμπάι BC - Παναθηναϊκός: Sold out η αναμέτρηση",
-      "summary": "Η Ντουμπάι BC ανακοίνωσε sold out για την αναμέτρηση με τον Παναθηναϊκό (23/12, 18:00, LIVE στο Gazzetta).",
-      "url": "https://www.gazzetta.gr/basketball/euroleague/2597742/ntoympai-bc-panathinaikos-sold-out-i-anametrisi",
-      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/dubai_bc_1.jpg?itok=FeJmp6At",
-      "publishedAt": "2026-12-23T16:04:56.000Z"
-    },
-    {
-      "id": "5672cd5148e0785a",
-      "sourceId": "gazzetta",
-      "title": "ΑΕΚ - Παναθηναϊκός 3-0: Φοβερές «κιτρινόμαυρες» έσπασαν το αήττητο των «πράσινων»",
-      "summary": "Μια φοβερή και τρομερή ΑΕΚ, πραγματοποιώντας την καλύτερη φετινή της εμφάνιση επικράτησε με 3-0 του Παναθηναϊκού και τον υποχρέωσε στην πρώτη φετινή του ήττα.",
-      "url": "https://www.gazzetta.gr/volleyball/volley-league-gynaikon/2597732/aek-panathinaikos-3-0-foberes-kitrinomayres-espasan",
-      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/5517991_1.jpg?itok=DH_gCgAD",
-      "publishedAt": "2026-12-23T15:51:47.000Z"
-    },
-    {
       "id": "8f749577a8fe64d7",
       "sourceId": "monobala",
       "title": "Η ΔΕΑΒ κάλεσε σε ακρόαση Παναθηναϊκό και Ηρακλή",
@@ -741,33 +741,6 @@
       "url": "https://monobala.gr/panathinaikos-poies-metagrafes-tha-kanei-amesa-enopsei-genari-video/",
       "imageUrl": "https://monobala.gr/wp-content/uploads/2026/11/nistroup.jpg",
       "publishedAt": "2026-12-21T18:13:35.000Z"
-    },
-    {
-      "id": "9803fa0f04f43031",
-      "sourceId": "monobala",
-      "title": "Παναθηναϊκός: Υποβλήθηκε σε επέμβαση ο Ντε Φράι",
-      "summary": "Σε χειρουργείο αποκατάστασης του κατάγματος στον καρπό του, υποβλήθηκε ο Στέφαν Ντε Φράι.",
-      "url": "https://monobala.gr/panathinaikos-ypovlithike-se-epemvasi-o-nte-frai/",
-      "imageUrl": "https://monobala.gr/wp-content/uploads/2026/09/DE-VRIJ.jpg",
-      "publishedAt": "2026-12-21T16:08:25.000Z"
-    },
-    {
-      "id": "4463a58d7192e79b",
-      "sourceId": "monobala",
-      "title": "Παναθηναϊκός: Μετά τον Τσερνίκοφ και νέο όνομα στη λίστα – Στα υπόψη ο Νορβηγός Νταλ",
-      "summary": "Σε προσεκτική αξιολόγηση των επιλογών που προσφέρει η μεταγραφική αγορά βρίσκεται ο Παναθηναϊκός",
-      "url": "https://monobala.gr/panathinaikos-meta-ton-tsernikof-kai-neo-onoma-sti-lista-sta-ypopsi-o-norvigos-ntal/",
-      "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/imago1087113673h-1.jpg",
-      "publishedAt": "2026-12-21T10:53:58.000Z"
-    },
-    {
-      "id": "ec66271cdc80ff23",
-      "sourceId": "monobala",
-      "title": "Χάθηκε η μπάλα από τον ασταμάτητο Παναθηναϊκό του Νίστρουπ!",
-      "summary": "Αυτός ο Παναθηναϊκός δείχνει να μη σταματάει πουθενά!",
-      "url": "https://monobala.gr/chathike-i-bala-apo-ton-astamatito-panathinaiko-tou-nistroup/",
-      "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/5513382.jpg",
-      "publishedAt": "2026-12-21T09:21:36.000Z"
     }
   ]
 }
