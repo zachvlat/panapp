@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T01:17:32.614Z",
+  "generatedAt": "2026-12-25T08:06:17.117Z",
   "generator": "scripts/build-news.mjs",
   "notice": "Generated file. Do not edit by hand; run the build:news npm script to refresh.",
   "sources": [
@@ -21,14 +21,14 @@
       "id": "athletiko",
       "name": "Athletiko",
       "url": "https://www.athletiko.gr",
-      "items": 4,
+      "items": 5,
       "ok": true
     },
     {
       "id": "monobala",
       "name": "Monobala",
       "url": "https://monobala.gr",
-      "items": 35,
+      "items": 34,
       "ok": true
     },
     {
@@ -41,13 +41,22 @@
   ],
   "items": [
     {
-      "id": "a99d41fc1c06551c",
+      "id": "96236b7300c98bdc",
+      "sourceId": "athletiko",
+      "title": "Ο Μόρο που έχει συνδεθεί με ΑΕΚ, Παναθηναϊκό και Ολυμπιακό πήρε θέση για το μέλλον του",
+      "summary": "Ανοιχτό παραμένει το μέλλον του Νίκολα Μόρο στην Μπολόνια, με τον Κροάτη μέσο να βρίσκεται μεταξύ των ποδοσφαιριστών που ενδέχεται να αποχωρήσουν από ...",
+      "url": "https://www.athletiko.gr/o-moro-poy-echei-syndethei-me-aek-panathinaiko-kai-olympiako-pire-thesi-gia-to-mellon-toy-124735",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/47/imago1083418986h.jpg?crop=2049,1153,0,0",
+      "publishedAt": "2026-12-25T07:29:00.000Z"
+    },
+    {
+      "id": "24e92cac04f52b7b",
       "sourceId": "sdna",
-      "title": "Μπίλιτς για Γιάγκουσιτς: «Μου αρέσει πολύ, ίσως περισσότερο απ' όλους»",
-      "summary": "Ο τεχνικός της εθνικής Κροατίας Σλάβεν Μπίλιτς μίλησε με κολακευτικά λόγια για τον μέσο του Παναθηναϊκού, Αντριάνο Γιάγκουσιτς ενώ αναφέρθηκε και...",
-      "url": "https://www.sdna.gr/podosfairo/1500065_mpilits-gia-giagkoysits-moy-aresei-poly-isos-perissotero-ap-oloys",
-      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/jagusic.jpg?itok=32owGWjQ",
-      "publishedAt": "2026-12-24T21:46:46.000Z"
+      "title": "«Η σημαντικότερη είδηση για το μπάσκετ το 2026»: Η Ευρώπη με ανοιχτό το στόμα για τη συμφωνία Αλαφούζου - Εuroleague",
+      "summary": "Παναθηναϊκός και Ολυμπιακός σε πρωταγωνιστικό ρόλο, ΠΑΟΚ και Άρης έρχονται δυναμικά, συν ένα τηλεοπτικό συμβόλαιο το οποίο δεν μπορούν να ονειρευτούν...",
+      "url": "https://www.sdna.gr/mpasket/1499901_i-simantikoteri-eidisi-gia-mpasket-2026-i-eyropi-me-anoihto-stoma-gia-ti-symfonia",
+      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/32edd352-c996514c-euroleague-ball-oaka_1.jpg?itok=MUxVNZ0w",
+      "publishedAt": "2026-12-25T07:28:05.000Z"
     },
     {
       "id": "ced82cca10888ae9",
@@ -714,15 +723,6 @@
       "url": "https://monobala.gr/stoiximan-super-league-i-vathmologia-meta-tis-nikes-olybiakou-kai-panathinaikou/",
       "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/panathinaikos-1-1.jpg",
       "publishedAt": "2026-12-20T17:23:45.000Z"
-    },
-    {
-      "id": "672102b66153a7a8",
-      "sourceId": "monobala",
-      "title": "Παναθηναϊκός – Ηρακλής 3-1: Εννιά σερί νίκες, σόου Ντέσερς και φινάλε με τριάρα στο 2026!",
-      "summary": "Με ένα επιβλητικό δεύτερο ημίχρονο, ο Παναθηναϊκός έκαμψε την αντίσταση του Ηρακλή και έκλεισε με ακόμη μία νίκη το 2026!",
-      "url": "https://monobala.gr/panathinaikos-iraklis-3-1-okto-seri-nikes-soou-ntesers-kai-finale-me-triara-sto-2026/",
-      "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/5513232-1.jpg",
-      "publishedAt": "2026-12-20T17:22:38.000Z"
     }
   ]
 }
