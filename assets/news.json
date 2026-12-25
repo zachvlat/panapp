@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T20:51:46.250Z",
+  "generatedAt": "2026-12-25T01:17:32.614Z",
   "generator": "scripts/build-news.mjs",
   "notice": "Generated file. Do not edit by hand; run the build:news npm script to refresh.",
   "sources": [
@@ -14,14 +14,14 @@
       "id": "sdna",
       "name": "SDNA",
       "url": "https://www.sdna.gr",
-      "items": 0,
+      "items": 1,
       "ok": true
     },
     {
       "id": "athletiko",
       "name": "Athletiko",
       "url": "https://www.athletiko.gr",
-      "items": 3,
+      "items": 4,
       "ok": true
     },
     {
@@ -40,6 +40,33 @@
     }
   ],
   "items": [
+    {
+      "id": "a99d41fc1c06551c",
+      "sourceId": "sdna",
+      "title": "Μπίλιτς για Γιάγκουσιτς: «Μου αρέσει πολύ, ίσως περισσότερο απ' όλους»",
+      "summary": "Ο τεχνικός της εθνικής Κροατίας Σλάβεν Μπίλιτς μίλησε με κολακευτικά λόγια για τον μέσο του Παναθηναϊκού, Αντριάνο Γιάγκουσιτς ενώ αναφέρθηκε και...",
+      "url": "https://www.sdna.gr/podosfairo/1500065_mpilits-gia-giagkoysits-moy-aresei-poly-isos-perissotero-ap-oloys",
+      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/jagusic.jpg?itok=32owGWjQ",
+      "publishedAt": "2026-12-24T21:46:46.000Z"
+    },
+    {
+      "id": "ced82cca10888ae9",
+      "sourceId": "athletiko",
+      "title": "Οι... 22 λόγοι που δικαιώνουν τον Νίστρουπ για το δίδυμο Ντέσερς - Τεττέη",
+      "summary": "Μία από τις πιο ενδιαφέρουσες αγωνιστικές προσεγγίσεις του Τζέικομπ Νίστρουπ κατά το πρώτο εξάμηνο της παρουσίας του στον Παναθηναϊκό είναι αναμφίβολα...",
+      "url": "https://www.athletiko.gr/oi-22-logoi-poy-dikaionoyn-ton-nistroyp-gia-to-didymo-ntesers-tettei-124165",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/5513463.jpg?crop=2048,1152,0,58",
+      "publishedAt": "2026-12-24T21:26:00.000Z"
+    },
+    {
+      "id": "3fb3bb8efbd01347",
+      "sourceId": "gazzetta",
+      "title": "Γιάγκουσιτς: Ο Μπίλιτς αποθέωσε τον άσο του Παναθηναϊκού",
+      "summary": "Ο τεχνικός της εθνικής Κροατίας Σλάβεν Μπίλιτς μίλησε με κολακευτικά λόγια για τον μέσο του Παναθηναϊκού Αντριάνο Γιάγκουσιτς και τον άσο της ΑΕΚ Λόβρο Μάγερ.",
+      "url": "https://www.gazzetta.gr/football/superleague/2598061/giagkoysits-o-mpilits-apotheose-ton-aso-toy-panathinaikoy",
+      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/giagkoysits_0.jpg?itok=cPUaPcHH",
+      "publishedAt": "2026-12-24T20:57:49.000Z"
+    },
     {
       "id": "47b6a67f0f576421",
       "sourceId": "athletiko",
@@ -480,15 +507,6 @@
       "url": "https://www.gazzetta.gr/basketball/kypello-elladas-mpasket/2597670/panathinaikos-panserraikos-89-63-eykola-ti-niki-kai",
       "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/arica_carter_intime.jpg?itok=OvHTRaJg",
       "publishedAt": "2026-12-23T13:01:34.000Z"
-    },
-    {
-      "id": "dbbaf565af21597c",
-      "sourceId": "gazzetta",
-      "title": "Παναθηναϊκός: Η... ζεστή καλημέρα του Ναν από το Ντουμπάι",
-      "summary": "Ο Κέντρικ Ναν είχε μία απολαυστική αντίδραση στις υψηλές θερμοκρασίες που συνάντησε στο Ντουμπάι εν όψει της αναμέτρησης του Παναθηναϊκού.",
-      "url": "https://www.gazzetta.gr/basketball/euroleague/2597652/panathinaikos-i-zesti-kalimera-toy-nan-apo-ntoympai",
-      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/nunn1111.jpg?itok=M2SH29oa",
-      "publishedAt": "2026-12-23T11:52:22.000Z"
     },
     {
       "id": "80b2fb3a93f7d3d2",
