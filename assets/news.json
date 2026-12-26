@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T01:08:16.448Z",
+  "generatedAt": "2026-12-26T07:14:41.874Z",
   "generator": "scripts/build-news.mjs",
   "notice": "Generated file. Do not edit by hand; run the build:news npm script to refresh.",
   "sources": [
@@ -7,14 +7,14 @@
       "id": "gazzetta",
       "name": "Gazzetta",
       "url": "https://www.gazzetta.gr",
-      "items": 39,
+      "items": 38,
       "ok": true
     },
     {
       "id": "sdna",
       "name": "SDNA",
       "url": "https://www.sdna.gr",
-      "items": 1,
+      "items": 0,
       "ok": true
     },
     {
@@ -41,13 +41,13 @@
   ],
   "items": [
     {
-      "id": "0d0c8f49f5d13446",
-      "sourceId": "sdna",
-      "title": "Ανδρεόπουλος-Παναθηναϊκός: Κάτι σαν... θρησκεία",
-      "summary": "Ο Χρήστος Κυρογλάνης γράφει για τη ζωή... ολόκληρη του Δημήτρη Ανδρεόπουλου στον Παναθηναϊκό και εκείνη τη νύχτα στο Αιγίνιο που θα αποτελεί ΠΑΝΤΑ...",
-      "url": "https://www.sdna.gr/bolei/1500205_andreopoylos-panathinaikos-kati-san-thriskeia",
-      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/andreopoulos-960x640.jpg?itok=hut4kdG0",
-      "publishedAt": "2026-12-25T21:34:44.000Z"
+      "id": "a6475e1f082778ac",
+      "sourceId": "athletiko",
+      "title": "Η ασφάλεια της συνεργασίας Κοτσόλη και Νίστρουπ στα μεταγραφικά του Παναθηναϊκού",
+      "summary": "Αν υπάρχει μία μεγάλη σταθερά γύρω απ’ το πώς θα κινηθεί ο Παναθηναϊκός (και) σ’ αυτό το μεταγραφικό «παράθυρο», αυτή δεν είναι άλλη απ’ την ...",
+      "url": "https://www.athletiko.gr/i-asfaleia-tis-sinerghasias-kotsoli-kai-nistroyp-sta-metaghrafika-toy-panathinaikou-124441",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/47/5282569.jpg?crop=2048,1152,0,61",
+      "publishedAt": "2026-12-26T06:25:00.000Z"
     },
     {
       "id": "ceec6b6e59921e74",
@@ -156,15 +156,6 @@
       "url": "https://monobala.gr/panathinaikos-nea-senaria-apo-to-exoteriko-gia-ntavitasvili/",
       "imageUrl": "https://monobala.gr/wp-content/uploads/2026/05/DAVITASVILI.jpg",
       "publishedAt": "2026-12-25T14:40:38.000Z"
-    },
-    {
-      "id": "fdb6bd6ca4656b01",
-      "sourceId": "athletiko",
-      "title": "«Ο Παναθηναϊκός ξανά για Νταβιτασβίλι - Αυτές είναι οι απαιτήσεις της Σεντ Ετιέν»",
-      "summary": "Ο 25χρονος Γεωργιανός εξτρέμ της Σεντ Ετιέν, Ζουρίκο Νταβιτασβίλι ο οποίος έχει απασχολήσει και στο παρελθόν το «τριφύλλι», συνδέεται εκ νέου με τους ...",
-      "url": "https://www.athletiko.gr/o-panathinaikos-xana-gia-ntavitasvili-aytes-einai-oi-apaitiseis-tis-sent-etien-124775",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/33/imago1075879089.jpg",
-      "publishedAt": "2026-12-25T13:55:00.000Z"
     },
     {
       "id": "d0c582d006d7a90f",
@@ -579,15 +570,6 @@
       "url": "https://www.gazzetta.gr/basketball/euroleague/2597758/ntoympai-bc-panathinaikos-o-nan-eystohise-se-triponto-apo-kentro",
       "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/nunn_x_euroleague.jpg?itok=x1RCryq9",
       "publishedAt": "2026-12-23T16:59:11.000Z"
-    },
-    {
-      "id": "769cfb34d97d1cc1",
-      "sourceId": "gazzetta",
-      "title": "Ντουμπάι BC - Παναθηναϊκός: Το ασύλληπτο πρώτο δεκάλεπτο του Καμπενγκέλε (vid)",
-      "summary": "Ο Καμπενγκέλε ήταν ασύλληπτος στο πρώτο δεκάλεπτο του αγώνα της Ντουμπάι BC με τον Παναθηναϊκό και στις δύο πλευρές του παρκέ.",
-      "url": "https://www.gazzetta.gr/basketball/euroleague/2597749/ntoympai-bc-panathinaikos-asyllipto-proto-dekalepto-toy-kampengkele",
-      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/gettyimages-2307608742_1.jpg?itok=v9ifLm82",
-      "publishedAt": "2026-12-23T16:33:03.000Z"
     },
     {
       "id": "8f749577a8fe64d7",
