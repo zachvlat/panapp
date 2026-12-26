@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T20:52:27.476Z",
+  "generatedAt": "2026-12-26T01:08:16.448Z",
   "generator": "scripts/build-news.mjs",
   "notice": "Generated file. Do not edit by hand; run the build:news npm script to refresh.",
   "sources": [
@@ -21,7 +21,7 @@
       "id": "athletiko",
       "name": "Athletiko",
       "url": "https://www.athletiko.gr",
-      "items": 7,
+      "items": 5,
       "ok": true
     },
     {
@@ -41,13 +41,31 @@
   ],
   "items": [
     {
+      "id": "0d0c8f49f5d13446",
+      "sourceId": "sdna",
+      "title": "Ανδρεόπουλος-Παναθηναϊκός: Κάτι σαν... θρησκεία",
+      "summary": "Ο Χρήστος Κυρογλάνης γράφει για τη ζωή... ολόκληρη του Δημήτρη Ανδρεόπουλου στον Παναθηναϊκό και εκείνη τη νύχτα στο Αιγίνιο που θα αποτελεί ΠΑΝΤΑ...",
+      "url": "https://www.sdna.gr/bolei/1500205_andreopoylos-panathinaikos-kati-san-thriskeia",
+      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/andreopoulos-960x640.jpg?itok=hut4kdG0",
+      "publishedAt": "2026-12-25T21:34:44.000Z"
+    },
+    {
+      "id": "ceec6b6e59921e74",
+      "sourceId": "gazzetta",
+      "title": "Παναθηναϊκός: Τώρα «απαγορεύεται» ν' αποτύχει",
+      "summary": "Ο Γιώργος Σακελλαρίου γράφει στο Gazzetta για την υπέρμετρη αισιοδοξία που προκαλεί η βαθμολογία και η εικόνα της ομάδας στον Παναθηναϊκό οργανισμό, γεγονός που δεν... επιτρέπει πισωγύρισμα.",
+      "url": "https://www.gazzetta.gr/football/superleague/2598017/panathinaikos-tora-apagoreyetai-n-apotyhei",
+      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/panathinaikos_17.jpg?itok=EIgGyG3l",
+      "publishedAt": "2026-12-25T21:22:10.000Z"
+    },
+    {
       "id": "aec1fbfc63299cad",
       "sourceId": "monobala",
       "title": "Τσερνίκοφ, Νταβιντασβίλι, Νάνασι – Όλα όσα ισχύουν στην πράσινη μεταγραφολογία",
       "summary": "Ο Παναθηναϊκός ετοιμάζεται για τα πρώτα μεταγραφικά του «χτυπήματα»",
       "url": "https://monobala.gr/tsernikof-ntavintasvili-nanasi-ola-osa-ischyoun-stin-prasini-metagrafologia/",
       "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/Panathinaikos-16.jpg",
-      "publishedAt": "2026-12-25T19:40:14.000Z"
+      "publishedAt": "2026-12-25T19:41:14.000Z"
     },
     {
       "id": "12dbefdcb449cbb9",
@@ -66,15 +84,6 @@
       "url": "https://www.athletiko.gr/otan-o-nanasi-ekane-ti-zimia-ston-paok-ta-tria-gkol-toy-soyidoy-poy-exetazei-o-panathinaikos-124808",
       "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/4353177.jpg?crop=2048,1152,0,56",
       "publishedAt": "2026-12-25T18:44:00.000Z"
-    },
-    {
-      "id": "df9bda88fcdd2bc2",
-      "sourceId": "sdna",
-      "title": "Secret Santa στον Παναθηναϊκό και το δώρο… σκάκι του Μπόνγκα (vid)",
-      "summary": "Σε χριστουγεννιάτικη και εορταστική διάθεση παίκτες και σταφ του Παναθηναϊκού!",
-      "url": "https://www.sdna.gr/mpasket/1500237_secret-santa-ston-panathinaiko-kai-doro-skaki-toy-mpongka-vid",
-      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/5346462.jpg?itok=d0Cl6oBm",
-      "publishedAt": "2026-12-25T18:40:03.000Z"
     },
     {
       "id": "c548a30ca4889a55",
@@ -174,24 +183,6 @@
       "url": "https://www.gazzetta.gr/football/superleague/2598131/panathinaikos-poso-poy-mporei-na-dosei-i-elliniki-omada-symfona-me",
       "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/dominguez_getty.jpg?itok=1rtq12a1",
       "publishedAt": "2026-12-25T12:14:30.000Z"
-    },
-    {
-      "id": "f015bc5255163de0",
-      "sourceId": "athletiko",
-      "title": "«Αγαπημένε Aγιε Βασίλη, θέλω μεταγραφές» – Τα «δώρα» που περιμένουν ΑΕΚ, Παναθηναϊκός και Ολυμπιακός",
-      "summary": "Παναθηναϊκός, Ολυμπιακός και ΑΕΚ, έκαναν τις ευχές τους ενόψει της χειμερινής μεταγραφικής περιόδου με σκοπό να παρουσιαστούν πιο δυνατοί από το ...",
-      "url": "https://www.athletiko.gr/agapimene-agie-vasili-thelo-metagrafes-ta-dora-poy-perimenoyn-aek-panathinaikos-kai-olympiakos-124748",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/gettyimages-1190080900.jpg?crop=2046,1151,0,108",
-      "publishedAt": "2026-12-25T12:00:00.000Z"
-    },
-    {
-      "id": "c293d09650567bff",
-      "sourceId": "athletiko",
-      "title": "«Ο Παναθηναϊκός μπορεί να δώσει 7-8 εκατομμύρια ευρώ για Ντομίνγκες»",
-      "summary": "Το όνομα του Σέρχι Ντομίνγκες με τον Παναθηναϊκό συνδέουν στην Κροατία και στην Ισπανία με την «Sport» να γράφει για το ενδιαφέρον των ...",
-      "url": "https://www.athletiko.gr/o-panathinaikos-mporei-na-dosei-7-8-ekatommyria-eyro-gia-ntomingkes-124761",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/stighmiotipo-othonis-2026-12-25-134236.png?crop=1327,746,0,0",
-      "publishedAt": "2026-12-25T11:49:00.000Z"
     },
     {
       "id": "7519dcf8787ef6cd",
@@ -597,15 +588,6 @@
       "url": "https://www.gazzetta.gr/basketball/euroleague/2597749/ntoympai-bc-panathinaikos-asyllipto-proto-dekalepto-toy-kampengkele",
       "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/gettyimages-2307608742_1.jpg?itok=v9ifLm82",
       "publishedAt": "2026-12-23T16:33:03.000Z"
-    },
-    {
-      "id": "2611f62fe7a319b1",
-      "sourceId": "gazzetta",
-      "title": "Ντουμπάι BC - Παναθηναϊκός: Ο Καμπενγκέλε Κάρφωσε μπροστά στον Λεσόρ!",
-      "summary": "Ο Μφιόντου Καμπενγκέλε ξεκίνησε... κεφάτος την αναμέτρηση της Ντουμπάι BC κόντρα στον Παναθηναϊκό, κάνοντας poster τον Ματίας Λεσόρ.",
-      "url": "https://www.gazzetta.gr/basketball/euroleague/2597745/ntoympai-bc-panathinaikos-o-kampengkele-karfose-mprosta-ston-lesor",
-      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/kabengele_x_euroleague.jpg?itok=BIRxY3tZ",
-      "publishedAt": "2026-12-23T16:15:06.000Z"
     },
     {
       "id": "8f749577a8fe64d7",
